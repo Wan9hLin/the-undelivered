@@ -60,7 +60,7 @@ namespace ImPossible.Editor.Localization
                 var scene = SceneManager.GetSceneByPath(path);
                 var alreadyLoaded = scene.IsValid() && scene.isLoaded;
                 if (!alreadyLoaded)
-                    scene = EditorSceneManager.OpenPreviewScene(path);
+                    scene = EditorSceneManager.OpenScene(path, OpenSceneMode.Additive);
 
                 try
                 {
@@ -73,7 +73,7 @@ namespace ImPossible.Editor.Localization
                 finally
                 {
                     if (!alreadyLoaded)
-                        EditorSceneManager.ClosePreviewScene(scene);
+                        EditorSceneManager.CloseScene(scene, true);
                 }
             }
         }
