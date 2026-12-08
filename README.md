@@ -11,8 +11,9 @@
 
    ```powershell
    git lfs install
-   git clone https://github.com/Wan9hLin/the-undelivered-portfolio.git
+   git clone --no-checkout https://github.com/Wan9hLin/the-undelivered-portfolio.git
    cd the-undelivered-portfolio
+   git checkout main
    git lfs pull
    ```
 
