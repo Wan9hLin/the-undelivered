@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ac6d6e9d2c4f324ab616bf68df53b86, type: 3}
+  m_Name: FE_Emilia_Smile
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterFaceExpression
+  displayName: "\uBBF8\uC18C Smile"
+  weights:
+  - name: eyeSquintLeft
+    value: 0.5
+  - name: eyeSquintRight
+    value: 0.5
+  - name: mouthSmileLeft
+    value: 0.75
+  - name: mouthSmileRight
+    value: 0.75
+  - name: browInnerUp
+    value: 0.2
+  - name: cheekSquintLeft
+    value: 0.6
+  - name: cheekSquintRight
+    value: 0.6
+  holdBlink: 0

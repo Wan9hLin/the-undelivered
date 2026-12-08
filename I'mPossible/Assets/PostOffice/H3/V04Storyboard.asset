@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b3924d2ca3dfe24f9086cf32df89cab, type: 3}
+  m_Name: V04Storyboard
+  m_EditorClassIdentifier: Assembly-CSharp::ImPossible.PostOffice.H3.PostOfficeStoryboardTimeline
+  sequenceId: V04
+  frames:
+  - start: 0
+    end: 4
+    image: {fileID: 2800000, guid: 0aa9aaa90781e2442af53937054c1728, type: 3}
+    aspectRatio: 1.7768332
+  - start: 4
+    end: 7
+    image: {fileID: 2800000, guid: 7ca6c4dbe22f9724aa6baf989694acd2, type: 3}
+    aspectRatio: 1.7768332
+  - start: 7
+    end: 12
+    image: {fileID: 2800000, guid: 9b031f5def5171544acd318ae7f2f1a0, type: 3}
+    aspectRatio: 1.7768332
+  - start: 12
+    end: 14
+    image: {fileID: 2800000, guid: 99c807abe4fa4c54b929f17da0d502dc, type: 3}
+    aspectRatio: 1.7768332
+  - start: 14
+    end: 17
+    image: {fileID: 2800000, guid: 9428118555d9fbe40b383679cb467e8c, type: 3}
+    aspectRatio: 1.7768332
+  - start: 17
+    end: 25
+    image: {fileID: 2800000, guid: 30a8779b3de8e6d4db7ca21c73f85864, type: 3}
+    aspectRatio: 1.7768332
+  - start: 25
+    end: 42
+    image: {fileID: 2800000, guid: 0dfc3274ee7d48a4a9a054e15b8813e4, type: 3}
+    aspectRatio: 1.7768332
+  - start: 42
+    end: 48
+    image: {fileID: 2800000, guid: 3bbd888e2ad42ff4b9f065e5eeb2b78f, type: 3}
+    aspectRatio: 1.7728238
+  - start: 48
+    end: 50
+    image: {fileID: 2800000, guid: c3dae2c1d69a02342996601089c22229, type: 3}
+    aspectRatio: 1.7768332
+  - start: 50
+    end: 55
+    image: {fileID: 2800000, guid: b0925770816209148958262d0050a536, type: 3}
+    aspectRatio: 1.7768332

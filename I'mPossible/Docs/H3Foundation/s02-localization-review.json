@@ -1,0 +1,42 @@
+[
+  {
+    "language": "en",
+    "oldEntries": 30,
+    "addedEntries": 12,
+    "oldValuesPreserved": true,
+    "addedKeys": [
+      "DLG_S02_01",
+      "DLG_S02_02",
+      "DLG_S02_03",
+      "DLG_S02_04",
+      "DLG_S02_05",
+      "DLG_S02_06",
+      "DLG_S02_07",
+      "DLG_S02_08",
+      "DLG_S02_09",
+      "DLG_S02_10",
+      "OST_S02_ENVELOPE",
+      "OST_S02_MSG"
+    ]
+  },
+  {
+    "language": "zh",
+    "oldEntries": 29,
+    "addedEntries": 12,
+    "oldValuesPreserved": true,
+    "addedKeys": [
+      "DLG_S02_01",
+      "DLG_S02_02",
+      "DLG_S02_03",
+      "DLG_S02_04",
+      "DLG_S02_05",
+      "DLG_S02_06",
+      "DLG_S02_07",
+      "DLG_S02_08",
+      "DLG_S02_09",
+      "DLG_S02_10",
+      "OST_S02_ENVELOPE",
+      "OST_S02_MSG"
+    ]
+  }
+]

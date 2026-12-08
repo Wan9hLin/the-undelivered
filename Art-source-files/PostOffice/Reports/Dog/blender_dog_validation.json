@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "bones": 14,
+  "vertices": 1518,
+  "triangles": 2832,
+  "weighted_vertices": 1518,
+  "clip": "Dog_Walk",
+  "fps": 30,
+  "duration_seconds": 0.8,
+  "loop_max_matrix_error": 1.2995518289954378e-16,
+  "root_motion": "in-place"
+}

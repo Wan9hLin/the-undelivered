@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "source": "PostOffice_WithWalkingDog.blend",
+  "fps": 30,
+  "frames": 237,
+  "walk_nla_repeats": 12,
+  "path_length_m": 0.85,
+  "speed_mps": 0.3,
+  "turn_seconds": 1.1
+}

@@ -1,0 +1,240 @@
+{
+  "scope": "V05 protected path comparison",
+  "runtimeVerified": false,
+  "changedPaths": [
+    "Assets/Scenes/PostOffice.unity"
+  ],
+  "missingBeforeAndNow": [
+    "Assets/Scenes/CompactDistrict.unity"
+  ],
+  "files": [
+    {
+      "path": "Assets/Scenes/CompactDistrict.unity",
+      "existedAtBaseline": false,
+      "existsNow": false,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scenes/PostOffice.unity",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": true
+    },
+    {
+      "path": "Assets/Scripts/CompactDistrict/CompactDistrictLanguageHotkeys.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/CompactDistrict/CompactDistrictTestPlayer.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/CompactDistrict/Q1/Q1DeliveryController.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/CompactDistrict/Q1/Q1InteractionTarget.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/CompactDistrict/Q1/Q1NavigationPresenter.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/PostOffice/Common\\IPostOfficeDesk.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/PostOffice/Common\\PostOfficeAutomaticWork.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/PostOffice/Common\\PostOfficeMailDeck.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/PostOffice/Common\\PostOfficeMailReadMemory.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/PostOffice/S1/S1OpeningController.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/PostOffice/S1/S1PrototypeContent.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/PostOffice/S1/S1RunState.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Audio/SharedAudioRouter.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Capture/MemoryCaptureService.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Dialogue/DialogueLine.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Dialogue/DialogueSequencePlayer.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Dialogue/SharedDialogueAdapter.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Dialogue/SharedDialogueDefinition.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Dialogue/SubtitlePresenter.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/InspectionInputAdapter.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/InteractionZone.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/ObjectInspectionPresenter.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/PlayerControlGate.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/SharedInspectableTarget.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/SharedInteractionController.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/SharedPlayerAdapter.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/WorldInteractionQuery.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Presentation/ConditionalUIBinding.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Presentation/ConditionalWorldMarker.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Presentation/SequenceHudVisibility.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Presentation/SharedSequenceDefinition.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Presentation/SharedSequencePresenter.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Samples/H1SampleDriver.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Session/GameSessionState.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/State/SharedGameSession.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/State/SharedStateStore.cs",
+      "existedAtBaseline": true,
+      "existsNow": true,
+      "changed": false
+    }
+  ]
+}

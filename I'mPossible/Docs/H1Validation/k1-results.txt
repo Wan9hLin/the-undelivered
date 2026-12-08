@@ -1,0 +1,12 @@
+PASS Original street has no H1 sample drivers or player adapter
+PASS Original spawn anchor exists
+INFO walking (0.00, 1.04, -27.00) -> (0.00, 0.99, -25.19) timeScale=1
+PASS Original walking responds
+PASS Horizontal look remains level with nonzero pitch
+PASS Standing pitch clamps at 80 degrees
+PASS Original Escape releases cursor
+PASS Original click restores cursor
+PASS Original Chinese signs refresh
+PASS Original English signs refresh
+PASS Original task doorway anchors preserved
+COMPLETE K1 compatibility

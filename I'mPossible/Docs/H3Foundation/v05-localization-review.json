@@ -1,0 +1,48 @@
+{
+  "scope": "V05 S04 dialogue append",
+  "runtimeVerified": false,
+  "languages": {
+    "en": {
+      "beforeCount": 117,
+      "afterCount": 128,
+      "previousValuesPreserved": true,
+      "changedPreviousKeys": [],
+      "duplicateKeys": [],
+      "addedKeys": [
+        "DLG_S04_01",
+        "DLG_S04_02",
+        "DLG_S04_03",
+        "DLG_S04_04",
+        "DLG_S04_05",
+        "DLG_S04_06",
+        "DLG_S04_07",
+        "DLG_S04_08",
+        "DLG_S04_09",
+        "DLG_S04_10",
+        "DLG_S04_11"
+      ],
+      "addedKeysMatchV05": true
+    },
+    "zh": {
+      "beforeCount": 116,
+      "afterCount": 127,
+      "previousValuesPreserved": true,
+      "changedPreviousKeys": [],
+      "duplicateKeys": [],
+      "addedKeys": [
+        "DLG_S04_01",
+        "DLG_S04_02",
+        "DLG_S04_03",
+        "DLG_S04_04",
+        "DLG_S04_05",
+        "DLG_S04_06",
+        "DLG_S04_07",
+        "DLG_S04_08",
+        "DLG_S04_09",
+        "DLG_S04_10",
+        "DLG_S04_11"
+      ],
+      "addedKeysMatchV05": true
+    }
+  }
+}

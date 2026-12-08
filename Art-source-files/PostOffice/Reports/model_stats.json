@@ -1,0 +1,11 @@
+{
+  "mesh_objects": 672,
+  "triangles": 32648,
+  "materials": 24,
+  "units": "meters",
+  "footprint_m": [
+    8.4,
+    6.5
+  ],
+  "render": "Blender Cycles; Unity lighting separately authored"
+}

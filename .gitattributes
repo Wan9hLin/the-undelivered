@@ -1,0 +1,48 @@
+# Preserve Unity asset and metadata bytes across checkouts.
+* -text
+
+# Binary authoring, sound, and video assets use Git LFS.
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.BLEND filter=lfs diff=lfs merge=lfs -text
+*.cubemap filter=lfs diff=lfs merge=lfs -text
+*.CUBEMAP filter=lfs diff=lfs merge=lfs -text
+*.exr filter=lfs diff=lfs merge=lfs -text
+*.EXR filter=lfs diff=lfs merge=lfs -text
+*.flac filter=lfs diff=lfs merge=lfs -text
+*.FLAC filter=lfs diff=lfs merge=lfs -text
+*.mov filter=lfs diff=lfs merge=lfs -text
+*.MOV filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.MP4 filter=lfs diff=lfs merge=lfs -text
+*.psd filter=lfs diff=lfs merge=lfs -text
+*.PSD filter=lfs diff=lfs merge=lfs -text
+*.rar filter=lfs diff=lfs merge=lfs -text
+*.RAR filter=lfs diff=lfs merge=lfs -text
+*.tga filter=lfs diff=lfs merge=lfs -text
+*.TGA filter=lfs diff=lfs merge=lfs -text
+*.tif filter=lfs diff=lfs merge=lfs -text
+*.TIF filter=lfs diff=lfs merge=lfs -text
+*.tiff filter=lfs diff=lfs merge=lfs -text
+*.TIFF filter=lfs diff=lfs merge=lfs -text
+*.unitypackage filter=lfs diff=lfs merge=lfs -text
+*.UNITYPACKAGE filter=lfs diff=lfs merge=lfs -text
+*.wav filter=lfs diff=lfs merge=lfs -text
+*.WAV filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.ZIP filter=lfs diff=lfs merge=lfs -text
+
+# Large serialized Unity assets and project files (25 MiB or larger).
+"/I'mPossible/Assets/InGameAnimation/Characters/Bodhi/Animations/A_Bodhi_FP_V02_InsertRest.anim" filter=lfs diff=lfs merge=lfs -text
+"/I'mPossible/Assets/InGameAnimation/Characters/Emilia/Models/SK_Emilia_BodyOutline.asset" filter=lfs diff=lfs merge=lfs -text
+"/I'mPossible/Assets/InGameAnimation/Characters/NPCs/BlueHouseResident/Models/SK_BlueHouseResident_BodyOutline.asset" filter=lfs diff=lfs merge=lfs -text
+"/I'mPossible/Assets/InGameAnimation/Characters/NPCs/HotelOwner/Models/SK_HotelOwner_BodyOutline.asset" filter=lfs diff=lfs merge=lfs -text
+"/I'mPossible/Assets/InGameAnimation/Characters/NPCs/LaundryOwner/Models/SK_LaundryOwner_BodyOutline.asset" filter=lfs diff=lfs merge=lfs -text
+"/I'mPossible/Assets/InGameAnimation/Characters/NPCs/Noa/Models/SK_Noa_BodyOutline.asset" filter=lfs diff=lfs merge=lfs -text
+"/I'mPossible/Assets/InGameAnimation/Characters/NPCs/OfficeWorker_1/Models/SK_OfficeWorker_1_BodyOutline.asset" filter=lfs diff=lfs merge=lfs -text
+"/I'mPossible/Assets/InGameAnimation/Characters/NPCs/OfficeWorker_2/Models/SK_OfficeWorker_2_BodyOutline.asset" filter=lfs diff=lfs merge=lfs -text
+"/I'mPossible/Assets/InGameAnimation/Characters/NPCs/OldMan/Models/SK_OldMan_BodyOutline.asset" filter=lfs diff=lfs merge=lfs -text
+"/I'mPossible/Assets/InGameAnimation/Characters/NPCs/StoreOwner/Models/SK_StoreOwner_BodyOutline.asset" filter=lfs diff=lfs merge=lfs -text
+"/I'mPossible/Assets/InGameAnimation/Characters/NPCs/TicketSeller/Models/SK_TicketSeller_BodyOutline.asset" filter=lfs diff=lfs merge=lfs -text
+"/I'mPossible/Assets/InGameAnimation/V01/A_V01_Bake.anim" filter=lfs diff=lfs merge=lfs -text
+"/I'mPossible/Assets/InGameAnimation/V02/A_V02_Bake.anim" filter=lfs diff=lfs merge=lfs -text
+"/I'mPossible/Assets/Prefabs/SeashoreEnviroment.prefab" filter=lfs diff=lfs merge=lfs -text

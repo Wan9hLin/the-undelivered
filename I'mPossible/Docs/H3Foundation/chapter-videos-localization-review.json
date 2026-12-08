@@ -1,0 +1,52 @@
+[
+  {
+    "language": "en",
+    "oldEntries": 42,
+    "newEntries": 17,
+    "oldValuesPreserved": true,
+    "newKeys": [
+      "DLG_S03_01",
+      "DLG_S03_02",
+      "DLG_S03_03",
+      "DLG_S03_04",
+      "DLG_S03_05",
+      "DLG_S03_06",
+      "DLG_S03_07",
+      "DLG_S03_08",
+      "DLG_S03_09",
+      "DLG_S03_10",
+      "DLG_S03_11",
+      "DLG_S03_12",
+      "DLG_S03_13",
+      "DLG_S03_14",
+      "DLG_S03_15",
+      "OST_S03_ENVELOPE",
+      "OST_S03_NOTE"
+    ]
+  },
+  {
+    "language": "zh",
+    "oldEntries": 41,
+    "newEntries": 17,
+    "oldValuesPreserved": true,
+    "newKeys": [
+      "DLG_S03_01",
+      "DLG_S03_02",
+      "DLG_S03_03",
+      "DLG_S03_04",
+      "DLG_S03_05",
+      "DLG_S03_06",
+      "DLG_S03_07",
+      "DLG_S03_08",
+      "DLG_S03_09",
+      "DLG_S03_10",
+      "DLG_S03_11",
+      "DLG_S03_12",
+      "DLG_S03_13",
+      "DLG_S03_14",
+      "DLG_S03_15",
+      "OST_S03_ENVELOPE",
+      "OST_S03_NOTE"
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+schema: spec-driven
+
+context: |
+  项目是 The Undelivered，Unity 工程代号 I'mPossible。
+  使用 ProjectSettings/ProjectVersion.txt 中指定的 Editor 版本。
+  玩法和叙事见 ../docs/ImPossible_TheUndelivered_GameDesign_ZH.md。
+  项目范围、依赖和里程碑见 ../docs/ImPossible_TheUndelivered_DevPlan_Simple.md。
+  按场景编号参考 ../docs/undelivered-design-bible/ 的 04a、04b、04c 文档。
+  核对当前 C#、Scene、Prefab 和正式构建配置，注明设计文件与交付状态之间的差异。
+  当前 GitHub 检出使用 Git 和 Git LFS。提交资产时一起提交对应的 .meta。
+  历史 Perforce 开单、提交和路径见 ../docs/workflow-reference/，用于解读存档。
+  由用户确认提交和推送范围。
+
+rules:
+  proposal:
+    - "参考设计和开发计划，并记录本次范围、假设和项目当前状态。"
+    - "逐一核对受影响场景与对应设计章节，注明与既有需求的冲突。"
+    - "提到 Editor、Package、渲染或 API 时核对 ProjectSettings/ProjectVersion.txt。"
+  design:
+    - "说明要复用的组件，以及需要改变的场景、脚本、资源引用或 Package。"
+  tasks:
+    - "把实现拆为可验证任务，写下实际入口和玩家可观察的结果。"
+    - "列出验证范围和提交范围。"
+
+operations:
+  apply:
+    guidance:
+      - "从用户确认的 change 读取 proposal、design、增量规格和 tasks。"
+      - "根据请求范围验证 Unity 行为，记录实测结果及待验证事项。"
+  archive:
+    guidance:
+      - "核对任务进度、验证记录和用户的主规格同步决定。"
+      - "保留归档产物和 OpenSpec 元数据，以 Git 记录路径移动。"

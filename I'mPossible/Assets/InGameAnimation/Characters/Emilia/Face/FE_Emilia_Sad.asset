@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ac6d6e9d2c4f324ab616bf68df53b86, type: 3}
+  m_Name: FE_Emilia_Sad
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterFaceExpression
+  displayName: "\uC2AC\uD514 Sad"
+  weights:
+  - name: eyeBlinkLeft
+    value: 0.4
+  - name: eyeLookDownLeft
+    value: 0.6
+  - name: eyeSquintLeft
+    value: 0.3
+  - name: eyeBlinkRight
+    value: 0.4
+  - name: eyeLookDownRight
+    value: 0.6
+  - name: eyeSquintRight
+    value: 0.3
+  - name: jawOpen
+    value: 0.12
+  - name: mouthFunnel
+    value: 0.2
+  - name: mouthFrownLeft
+    value: 1
+  - name: mouthFrownRight
+    value: 1
+  - name: mouthStretchLeft
+    value: 0.4
+  - name: mouthStretchRight
+    value: 0.4
+  - name: browInnerUp
+    value: 1
+  holdBlink: 0

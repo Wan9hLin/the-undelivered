@@ -1,0 +1,699 @@
+{
+  "asset": "S10_FifthBasket",
+  "blender": "5.2.3 LTS",
+  "parameters": {
+    "width": 0.47,
+    "depth": 0.34,
+    "back_height": 0.146,
+    "front_height": 0.098,
+    "wall": 0.006,
+    "floor": 0.01,
+    "flare": 0.1,
+    "corner_radius": 0.012,
+    "corner_segments": 2,
+    "bottom_chamfer": 0.004,
+    "inner_fillet": 0.004,
+    "rim_crown": 0.003,
+    "rim_out": 0.0035,
+    "rim_in": 0.001,
+    "rim_drop": 0.011,
+    "dent_radius": 0.065,
+    "dent_down": 0.01,
+    "dent_in": 0.008,
+    "bend_out": 0.005,
+    "bend_down": 0.007,
+    "bend_center_y": 0.0,
+    "bend_half_len": 0.09,
+    "paper_thickness": 0.0005
+  },
+  "palette": {
+    "S10_FifthBasket_Paint": {
+      "hex_srgb": "#3C5250",
+      "roughness": 0.88,
+      "unity_smoothness": 0.12
+    },
+    "S10_FifthBasket_Paint_Inner": {
+      "hex_srgb": "#2F4240",
+      "roughness": 0.9,
+      "unity_smoothness": 0.1
+    },
+    "S10_FifthBasket_Paint_Faded": {
+      "hex_srgb": "#4F625F",
+      "roughness": 0.92,
+      "unity_smoothness": 0.08
+    },
+    "S10_FifthBasket_Bare_Iron": {
+      "hex_srgb": "#585A59",
+      "roughness": 0.78,
+      "unity_smoothness": 0.22
+    },
+    "S10_FifthBasket_Rust": {
+      "hex_srgb": "#6A5143",
+      "roughness": 0.95,
+      "unity_smoothness": 0.05
+    },
+    "S10_Note_Clip_Steel": {
+      "hex_srgb": "#6E7170",
+      "roughness": 0.75,
+      "unity_smoothness": 0.25
+    },
+    "S10_Note_Emilia_Paper": {
+      "hex_srgb": "#E0CFAA",
+      "roughness": 0.95,
+      "unity_smoothness": 0.05
+    },
+    "S10_Note_Bodhi_Paper": {
+      "hex_srgb": "#E2D9C4",
+      "roughness": 0.95,
+      "unity_smoothness": 0.05
+    },
+    "S10_Note_Paper_Back": {
+      "hex_srgb": "#D2C4A6",
+      "roughness": 0.95,
+      "unity_smoothness": 0.05
+    }
+  },
+  "source_objects_blender_space": {
+    "Basket_Body": {
+      "triangles": 482,
+      "non_manifold_edges": 0,
+      "min_triangle_area_mm2": 1.3786,
+      "vertices": 243,
+      "bbox_min": [
+        -0.23131,
+        -0.1641,
+        0.0
+      ],
+      "bbox_max": [
+        0.23375,
+        0.1689,
+        0.143
+      ],
+      "size": [
+        0.46506,
+        0.333,
+        0.143
+      ],
+      "signed_volume_cm3": 2306.169,
+      "materials": [
+        "S10_FifthBasket_Paint",
+        "S10_FifthBasket_Paint_Inner",
+        "S10_FifthBasket_Paint_Faded",
+        "S10_FifthBasket_Bare_Iron",
+        "S10_FifthBasket_Rust"
+      ]
+    },
+    "Basket_Rim": {
+      "triangles": 378,
+      "non_manifold_edges": 0,
+      "min_triangle_area_mm2": 14.4577,
+      "vertices": 189,
+      "bbox_min": [
+        -0.23481,
+        -0.1676,
+        0.07506
+      ],
+      "bbox_max": [
+        0.23725,
+        0.1724,
+        0.146
+      ],
+      "size": [
+        0.47206,
+        0.34,
+        0.07094
+      ],
+      "signed_volume_cm3": 184.933,
+      "materials": [
+        "S10_FifthBasket_Paint",
+        "S10_FifthBasket_Paint_Inner",
+        "S10_FifthBasket_Bare_Iron"
+      ]
+    },
+    "Note_Emilia": {
+      "triangles": 76,
+      "non_manifold_edges": 0,
+      "min_triangle_area_mm2": 3.7499,
+      "vertices": 40,
+      "bbox_min": [
+        -0.0674,
+        -0.17014,
+        0.0436
+      ],
+      "bbox_max": [
+        0.04198,
+        -0.1613,
+        0.10041
+      ],
+      "size": [
+        0.10938,
+        0.00884,
+        0.05681
+      ],
+      "signed_volume_cm3": 2.916,
+      "materials": [
+        "S10_Note_Emilia_Paper",
+        "S10_Note_Paper_Back"
+      ]
+    },
+    "Note_Bodhi": {
+      "triangles": 44,
+      "non_manifold_edges": 0,
+      "min_triangle_area_mm2": 4.7499,
+      "vertices": 24,
+      "bbox_min": [
+        -0.03796,
+        -0.16097,
+        0.01138
+      ],
+      "bbox_max": [
+        0.03962,
+        -0.15645,
+        0.05266
+      ],
+      "size": [
+        0.07759,
+        0.00451,
+        0.04128
+      ],
+      "signed_volume_cm3": 1.444,
+      "materials": [
+        "S10_Note_Bodhi_Paper",
+        "S10_Note_Paper_Back"
+      ]
+    },
+    "Note_Clip": {
+      "triangles": 96,
+      "non_manifold_edges": 0,
+      "min_triangle_area_mm2": 1.8,
+      "vertices": 56,
+      "bbox_min": [
+        -0.001,
+        -0.1803,
+        0.088
+      ],
+      "bbox_max": [
+        0.029,
+        -0.1547,
+        0.1125
+      ],
+      "size": [
+        0.03,
+        0.0256,
+        0.0245
+      ],
+      "signed_volume_cm3": 2.494,
+      "materials": [
+        "S10_Note_Clip_Steel"
+      ]
+    }
+  },
+  "source_asset_bbox_blender": {
+    "min": [
+      -0.23481,
+      -0.1803,
+      0.0
+    ],
+    "max": [
+      0.23725,
+      0.1724,
+      0.146
+    ],
+    "size": [
+      0.47206,
+      0.3527,
+      0.146
+    ]
+  },
+  "triangles_total": 1076,
+  "inner_floor": {
+    "inner_floor_flat_half_width": 0.2082,
+    "inner_floor_flat_half_depth": 0.1456
+  },
+  "notes_uv_source": {
+    "Note_Emilia": {
+      "uv_u_range": [
+        0.0,
+        1.0
+      ],
+      "uv_v_range": [
+        0.0,
+        1.0
+      ],
+      "corr_u_worldX": 0.9999,
+      "corr_v_worldZ": 0.9987
+    },
+    "Note_Bodhi": {
+      "uv_u_range": [
+        0.0,
+        1.0
+      ],
+      "uv_v_range": [
+        0.0,
+        1.0
+      ],
+      "corr_u_worldX": 0.9997,
+      "corr_v_worldZ": 0.9968
+    }
+  },
+  "reimport_check": {
+    "objects": [
+      "Basket_Body",
+      "Basket_Rim",
+      "Note_Bodhi",
+      "Note_Clip",
+      "Note_Emilia",
+      "S10_FifthBasket"
+    ],
+    "lights": [],
+    "cameras": [],
+    "checks": {
+      "Basket_Body": {
+        "present": true,
+        "parent": "S10_FifthBasket",
+        "parent_ok": true,
+        "triangles_src": 482,
+        "triangles_fbx": 482,
+        "bbox_max_abs_diff": 0.0,
+        "volume_src_cm3": 2306.169,
+        "volume_fbx_cm3": 2306.169,
+        "materials_src": [
+          "S10_FifthBasket_Paint",
+          "S10_FifthBasket_Paint_Inner",
+          "S10_FifthBasket_Paint_Faded",
+          "S10_FifthBasket_Bare_Iron",
+          "S10_FifthBasket_Rust"
+        ],
+        "materials_fbx": [
+          "S10_FifthBasket_Paint",
+          "S10_FifthBasket_Paint_Inner",
+          "S10_FifthBasket_Paint_Faded",
+          "S10_FifthBasket_Bare_Iron",
+          "S10_FifthBasket_Rust"
+        ],
+        "rotation_deg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "non_manifold_edges_src": 0,
+        "non_manifold_edges_fbx": 0,
+        "min_triangle_area_mm2_fbx": 1.3786,
+        "pass": true
+      },
+      "Basket_Rim": {
+        "present": true,
+        "parent": "S10_FifthBasket",
+        "parent_ok": true,
+        "triangles_src": 378,
+        "triangles_fbx": 378,
+        "bbox_max_abs_diff": 0.0,
+        "volume_src_cm3": 184.933,
+        "volume_fbx_cm3": 184.933,
+        "materials_src": [
+          "S10_FifthBasket_Paint",
+          "S10_FifthBasket_Paint_Inner",
+          "S10_FifthBasket_Bare_Iron"
+        ],
+        "materials_fbx": [
+          "S10_FifthBasket_Paint",
+          "S10_FifthBasket_Paint_Inner",
+          "S10_FifthBasket_Bare_Iron"
+        ],
+        "rotation_deg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "non_manifold_edges_src": 0,
+        "non_manifold_edges_fbx": 0,
+        "min_triangle_area_mm2_fbx": 14.4577,
+        "pass": true
+      },
+      "Note_Emilia": {
+        "present": true,
+        "parent": "S10_FifthBasket",
+        "parent_ok": true,
+        "triangles_src": 76,
+        "triangles_fbx": 76,
+        "bbox_max_abs_diff": 0.0,
+        "volume_src_cm3": 2.916,
+        "volume_fbx_cm3": 2.916,
+        "materials_src": [
+          "S10_Note_Emilia_Paper",
+          "S10_Note_Paper_Back"
+        ],
+        "materials_fbx": [
+          "S10_Note_Emilia_Paper",
+          "S10_Note_Paper_Back"
+        ],
+        "rotation_deg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "non_manifold_edges_src": 0,
+        "non_manifold_edges_fbx": 0,
+        "min_triangle_area_mm2_fbx": 3.7499,
+        "pass": true,
+        "uv": {
+          "uv_u_range": [
+            0.0,
+            1.0
+          ],
+          "uv_v_range": [
+            0.0,
+            1.0
+          ],
+          "corr_u_worldX": 0.9999,
+          "corr_v_worldZ": 0.9987
+        }
+      },
+      "Note_Bodhi": {
+        "present": true,
+        "parent": "S10_FifthBasket",
+        "parent_ok": true,
+        "triangles_src": 44,
+        "triangles_fbx": 44,
+        "bbox_max_abs_diff": 0.0,
+        "volume_src_cm3": 1.444,
+        "volume_fbx_cm3": 1.444,
+        "materials_src": [
+          "S10_Note_Bodhi_Paper",
+          "S10_Note_Paper_Back"
+        ],
+        "materials_fbx": [
+          "S10_Note_Bodhi_Paper",
+          "S10_Note_Paper_Back"
+        ],
+        "rotation_deg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "non_manifold_edges_src": 0,
+        "non_manifold_edges_fbx": 0,
+        "min_triangle_area_mm2_fbx": 4.7499,
+        "pass": true,
+        "uv": {
+          "uv_u_range": [
+            0.0,
+            1.0
+          ],
+          "uv_v_range": [
+            0.0,
+            1.0
+          ],
+          "corr_u_worldX": 0.9997,
+          "corr_v_worldZ": 0.9969
+        }
+      },
+      "Note_Clip": {
+        "present": true,
+        "parent": "S10_FifthBasket",
+        "parent_ok": true,
+        "triangles_src": 96,
+        "triangles_fbx": 96,
+        "bbox_max_abs_diff": 0.0,
+        "volume_src_cm3": 2.494,
+        "volume_fbx_cm3": 2.494,
+        "materials_src": [
+          "S10_Note_Clip_Steel"
+        ],
+        "materials_fbx": [
+          "S10_Note_Clip_Steel"
+        ],
+        "rotation_deg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "non_manifold_edges_src": 0,
+        "non_manifold_edges_fbx": 0,
+        "min_triangle_area_mm2_fbx": 1.8,
+        "pass": true
+      }
+    },
+    "root_present": true,
+    "all_pass": true
+  },
+  "unity_view_from_fbx": {
+    "fbx_version": 7400,
+    "UpAxis": [
+      1
+    ],
+    "UpAxisSign": [
+      1
+    ],
+    "FrontAxis": [
+      2
+    ],
+    "FrontAxisSign": [
+      1
+    ],
+    "CoordAxis": [
+      0
+    ],
+    "CoordAxisSign": [
+      1
+    ],
+    "UnitScaleFactor": 100.0,
+    "unity_file_scale": 1.0,
+    "lights_or_cameras": [],
+    "unity_asset_bbox_min": [
+      -0.23725,
+      0.0,
+      -0.1724
+    ],
+    "unity_asset_bbox_max": [
+      0.23481,
+      0.146,
+      0.1803
+    ],
+    "unity_asset_size_xyz": [
+      0.47206,
+      0.146,
+      0.3527
+    ],
+    "objects": {
+      "Basket_Body": {
+        "type": "Mesh",
+        "lcl_translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lcl_rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lcl_scaling": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "S10_FifthBasket",
+        "unity_bbox_min": [
+          -0.23375,
+          0.0,
+          -0.1689
+        ],
+        "unity_bbox_max": [
+          0.23131,
+          0.143,
+          0.1641
+        ],
+        "unity_centroid": [
+          -0.0047,
+          0.04269,
+          0.00054
+        ]
+      },
+      "Basket_Rim": {
+        "type": "Mesh",
+        "lcl_translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lcl_rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lcl_scaling": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "S10_FifthBasket",
+        "unity_bbox_min": [
+          -0.23725,
+          0.07506,
+          -0.1724
+        ],
+        "unity_bbox_max": [
+          0.23481,
+          0.146,
+          0.1676
+        ],
+        "unity_centroid": [
+          -0.00586,
+          0.11476,
+          -0.00068
+        ]
+      },
+      "Note_Bodhi": {
+        "type": "Mesh",
+        "lcl_translation": [
+          0.0,
+          0.051,
+          0.1608
+        ],
+        "lcl_rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lcl_scaling": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "S10_FifthBasket",
+        "unity_bbox_min": [
+          -0.03962,
+          0.01138,
+          0.15645
+        ],
+        "unity_bbox_max": [
+          0.03796,
+          0.05266,
+          0.16097
+        ],
+        "unity_centroid": [
+          -0.00083,
+          0.03202,
+          0.15907
+        ]
+      },
+      "Note_Clip": {
+        "type": "Mesh",
+        "lcl_translation": [
+          0.014,
+          0.1015,
+          0.1621
+        ],
+        "lcl_rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lcl_scaling": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "S10_FifthBasket",
+        "unity_bbox_min": [
+          -0.029,
+          0.088,
+          0.1547
+        ],
+        "unity_bbox_max": [
+          0.001,
+          0.1125,
+          0.1803
+        ],
+        "unity_centroid": [
+          -0.014,
+          0.09911,
+          0.16636
+        ]
+      },
+      "Note_Emilia": {
+        "type": "Mesh",
+        "lcl_translation": [
+          -0.012,
+          0.099,
+          0.17
+        ],
+        "lcl_rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lcl_scaling": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "S10_FifthBasket",
+        "unity_bbox_min": [
+          -0.04198,
+          0.0436,
+          0.1613
+        ],
+        "unity_bbox_max": [
+          0.0674,
+          0.10041,
+          0.17014
+        ],
+        "unity_centroid": [
+          0.01267,
+          0.07326,
+          0.16639
+        ]
+      },
+      "S10_FifthBasket": {
+        "type": "Null",
+        "lcl_translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lcl_rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lcl_scaling": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null
+      }
+    }
+  },
+  "files": {
+    "blend": "D:\\p4\\depot\\etc\\projects\\2026_semester_3\\Im_Possible\\Art-source-files\\S10_FifthBasket_Draft\\S10_FifthBasket.blend",
+    "fbx": "D:\\p4\\depot\\etc\\projects\\2026_semester_3\\Im_Possible\\Art-source-files\\S10_FifthBasket_Draft\\S10_FifthBasket.fbx"
+  }
+}

@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b151ddd4d8bb5a4f86be80ca0885a99, type: 3}
+  m_Name: V05Captions
+  m_EditorClassIdentifier: Assembly-CSharp::ImPossible.PostOffice.H3.PostOfficeCaptionTimeline
+  sequenceId: V05
+  captions:
+  - start: 3
+    end: 4.3
+    key: DLG_S04_01
+  - start: 4.5
+    end: 5.8
+    key: DLG_S04_02
+  - start: 6.1
+    end: 7.3
+    key: DLG_S04_03
+  - start: 7.5
+    end: 8.8
+    key: DLG_S04_04
+  - start: 9.8
+    end: 11.4
+    key: DLG_S04_05
+  - start: 15.1
+    end: 17.3
+    key: DLG_S04_06
+  - start: 17.7
+    end: 18.5
+    key: DLG_S04_07
+  - start: 18.7
+    end: 20.1
+    key: DLG_S04_08
+  - start: 20.3
+    end: 22.3
+    key: DLG_S04_09
+  - start: 22.7
+    end: 24.5
+    key: DLG_S04_10
+  - start: 25.1
+    end: 26.1
+    key: DLG_S04_11
+  props:
+  - start: 12
+    end: 13
+    key: SHOT_CLOCK
+  - start: 13
+    end: 14
+    key: SHOT_DESK
+  - start: 14
+    end: 15
+    key: SHOT_EMILIA

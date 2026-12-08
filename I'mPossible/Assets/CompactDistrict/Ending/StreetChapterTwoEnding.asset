@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7766c6787e86334c92b0dbbd1f7d3f0, type: 3}
+  m_Name: StreetChapterTwoEnding
+  m_EditorClassIdentifier: Assembly-CSharp::ImPossible.CompactDistrict.StreetChapterTwoEndingDefinition
+  cards:
+  - image: {fileID: 2800000, guid: bd237bd77636be44b87595a9bebf1b68, type: 3}
+    aspectRatio: 1.7770005
+    seconds: 6
+    subtitleKey: street.ending.ch2.p102
+  - image: {fileID: 2800000, guid: c57612f835b05b5439c7976b75cb2bea, type: 3}
+    aspectRatio: 1.776584
+    seconds: 6
+    subtitleKey: street.ending.ch2.p103
+  - image: {fileID: 2800000, guid: 4aa29bfe67198f441b923b5189acaa4a, type: 3}
+    aspectRatio: 1.7767782
+    seconds: 5
+    subtitleKey: street.ending.ch2.p104
+  - image: {fileID: 2800000, guid: e791636752bc2af44924a77f3c47f613, type: 3}
+    aspectRatio: 1.7767782
+    seconds: 8
+    subtitleKey: street.ending.ch2.p105
+  - image: {fileID: 2800000, guid: 611538daf1e320643802a68c73f95636, type: 3}
+    aspectRatio: 1.7767857
+    seconds: 6
+    subtitleKey: street.ending.ch2.p106
+  - image: {fileID: 2800000, guid: 820b3ae88414ae84c9edebbf03882c45, type: 3}
+    aspectRatio: 1.7768747
+    seconds: 6
+    subtitleKey: street.ending.ch2.p107
+  - image: {fileID: 2800000, guid: fe636edc22c3004468f6973593adeac5, type: 3}
+    aspectRatio: 1.7767215
+    seconds: 5
+    subtitleKey: street.ending.ch2.p108
+  - image: {fileID: 2800000, guid: b7966d1b40c571e4b9b54b6e4cbdf4b7, type: 3}
+    aspectRatio: 1.554653
+    seconds: 6
+    subtitleKey: street.ending.ch2.p109
+  - image: {fileID: 2800000, guid: 24638fa0b3350d24b898f6c883c5fe59, type: 3}
+    aspectRatio: 1.572836
+    seconds: 6
+    subtitleKey: street.ending.ch2.p110
+  - image: {fileID: 2800000, guid: b958490eae391f44f81fc20c46b50bbf, type: 3}
+    aspectRatio: 1.5730706
+    seconds: 9
+    subtitleKey: street.ending.ch2.p111

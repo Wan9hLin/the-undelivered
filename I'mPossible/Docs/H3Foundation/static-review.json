@@ -1,0 +1,109 @@
+{
+  "date": "2026-10-02",
+  "kind": "Source comparison only; no Unity compilation or runtime tests",
+  "protectedFiles": 33,
+  "changedProtectedFiles": [],
+  "originalDepotRevision": 7,
+  "methods": [
+    {
+      "method": "SetInspectionRotation",
+      "unchanged": true
+    },
+    {
+      "method": "MoveLetter",
+      "unchanged": true
+    },
+    {
+      "method": "MoveStamp",
+      "unchanged": true
+    },
+    {
+      "method": "FlyLetterIntoBasket",
+      "unchanged": true
+    },
+    {
+      "method": "ApplyDeskLookRotation",
+      "unchanged": true
+    },
+    {
+      "method": "ApplyAuthoredTexture",
+      "unchanged": true
+    },
+    {
+      "method": "ApplyAutomaticTexture",
+      "unchanged": true
+    }
+  ],
+  "parameters": [
+    {
+      "parameter": "InspectionDistance",
+      "value": "private const float InspectionDistance = 0.36f;",
+      "unchanged": true
+    },
+    {
+      "parameter": "InspectionDragPixelsPerFlip",
+      "value": "private const float InspectionDragPixelsPerFlip = 420f;",
+      "unchanged": true
+    },
+    {
+      "parameter": "InspectionSnapDuration",
+      "value": "private const float InspectionSnapDuration = 0.36f;",
+      "unchanged": true
+    },
+    {
+      "parameter": "InspectionMaxTurnDegreesPerSecond",
+      "value": "private const float InspectionMaxTurnDegreesPerSecond = 240f;",
+      "unchanged": true
+    }
+  ],
+  "textureBindings": [
+    {
+      "id": "S1-L01",
+      "unstamped": "Assets/PostalOfficeART/Textures/L1.PNG",
+      "stamped": "Assets/PostalOfficeART/Textures/L1S.PNG",
+      "sceneBindingMatches": true
+    },
+    {
+      "id": "S1-L02",
+      "unstamped": "Assets/PostalOfficeART/Textures/L2.PNG",
+      "stamped": "Assets/PostalOfficeART/Textures/L2S.PNG",
+      "sceneBindingMatches": true
+    },
+    {
+      "id": "S1-L03",
+      "unstamped": "Assets/PostalOfficeART/Textures/L3.PNG",
+      "stamped": "Assets/PostalOfficeART/Textures/L3S.PNG",
+      "sceneBindingMatches": true
+    },
+    {
+      "id": "S1-L04",
+      "unstamped": "Assets/PostalOfficeART/Textures/L4.PNG",
+      "stamped": "Assets/PostalOfficeART/Textures/L4S.PNG",
+      "sceneBindingMatches": true
+    },
+    {
+      "id": "S1-L05",
+      "unstamped": "Assets/PostalOfficeART/Textures/L5.PNG",
+      "stamped": "Assets/PostalOfficeART/Textures/L5S.PNG",
+      "sceneBindingMatches": true
+    },
+    {
+      "id": "S1-L06",
+      "unstamped": "Assets/PostalOfficeART/Textures/L6.PNG",
+      "stamped": "Assets/PostalOfficeART/Textures/L6S.PNG",
+      "sceneBindingMatches": true
+    },
+    {
+      "id": "S1-L07",
+      "unstamped": "Assets/PostalOfficeART/Textures/L7.PNG",
+      "stamped": "Assets/PostalOfficeART/Textures/L7S.PNG",
+      "sceneBindingMatches": true
+    },
+    {
+      "id": "S1-L08",
+      "unstamped": "Assets/PostalOfficeART/Textures/L8.PNG",
+      "stamped": "Assets/PostalOfficeART/Textures/L8S.PNG",
+      "sceneBindingMatches": true
+    }
+  ]
+}

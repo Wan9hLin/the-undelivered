@@ -1,0 +1,171 @@
+{
+  "protectedUnchanged": 32,
+  "unexpected": [],
+  "files": [
+    {
+      "path": "Assets/Scenes/CompactDistrict.unity",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scenes/PostOffice.unity",
+      "unchanged": false,
+      "expectedSceneChange": true
+    },
+    {
+      "path": "Assets/Scripts/CompactDistrict/CompactDistrictLanguageHotkeys.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/CompactDistrict/CompactDistrictTestPlayer.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/CompactDistrict/Q1/Q1DeliveryController.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/CompactDistrict/Q1/Q1InteractionTarget.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/CompactDistrict/Q1/Q1NavigationPresenter.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/PostOffice/S1/S1PrototypeContent.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/PostOffice/S1/S1RunState.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Audio/SharedAudioRouter.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Capture/MemoryCaptureService.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Dialogue/DialogueLine.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Dialogue/DialogueSequencePlayer.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Dialogue/SharedDialogueAdapter.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Dialogue/SharedDialogueDefinition.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Dialogue/SubtitlePresenter.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/InspectionInputAdapter.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/InteractionZone.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/ObjectInspectionPresenter.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/PlayerControlGate.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/SharedInspectableTarget.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/SharedInteractionController.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/SharedPlayerAdapter.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Interaction/WorldInteractionQuery.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Presentation/ConditionalUIBinding.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Presentation/ConditionalWorldMarker.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Presentation/SequenceHudVisibility.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Presentation/SharedSequenceDefinition.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Presentation/SharedSequencePresenter.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Samples/H1SampleDriver.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/Session/GameSessionState.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/State/SharedGameSession.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    },
+    {
+      "path": "Assets/Scripts/Shared/State/SharedStateStore.cs",
+      "unchanged": true,
+      "expectedSceneChange": false
+    }
+  ]
+}

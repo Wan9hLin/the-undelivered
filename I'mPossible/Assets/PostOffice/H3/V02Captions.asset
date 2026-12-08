@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b151ddd4d8bb5a4f86be80ca0885a99, type: 3}
+  m_Name: V02Captions
+  m_EditorClassIdentifier: Assembly-CSharp::ImPossible.PostOffice.H3.PostOfficeCaptionTimeline
+  sequenceId: V02
+  captions:
+  - start: 0.6
+    end: 1.8
+    key: DLG_S02_01
+  - start: 1.9
+    end: 2.7
+    key: DLG_S02_02
+  - start: 2.8
+    end: 5.3
+    key: DLG_S02_03
+  - start: 5.7
+    end: 10
+    key: DLG_S02_04
+  - start: 10.1
+    end: 12.1
+    key: DLG_S02_05
+  - start: 12.2
+    end: 13.3
+    key: DLG_S02_06
+  - start: 13.4
+    end: 15.5
+    key: DLG_S02_07
+  - start: 16.8
+    end: 18.5
+    key: DLG_S02_08
+  - start: 18.8
+    end: 19.7
+    key: DLG_S02_09
+  - start: 20.6
+    end: 22.7
+    key: DLG_S02_10
+  props:
+  - start: 5.5
+    end: 15.5
+    key: OST_S02_ENVELOPE

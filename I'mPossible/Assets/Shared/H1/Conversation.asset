@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23369f1eab5fbe447ba9ff25af8b5d59, type: 3}
+  m_Name: Conversation
+  m_EditorClassIdentifier: Assembly-CSharp::ImPossible.Shared.SharedDialogueDefinition
+  sequenceId: H1_CONVERSATION
+  lines:
+  - textKey: DLG_H1_SAMPLE_01
+    voiceover: {fileID: 0}
+    displaySeconds: 2
+    beforeSeconds: 0
+    preCueId: 
+    afterSeconds: -1
+    cueId: 
+  - textKey: DLG_H1_SAMPLE_02
+    voiceover: {fileID: 0}
+    displaySeconds: 2
+    beforeSeconds: 0
+    preCueId: 
+    afterSeconds: 3
+    cueId: 
+  - textKey: DLG_H1_SAMPLE_03
+    voiceover: {fileID: 0}
+    displaySeconds: 2
+    beforeSeconds: 0
+    preCueId: 
+    afterSeconds: -1
+    cueId: 

@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: AOC_LaundryOwner
+  m_Controller: {fileID: 9100000, guid: 32adc718779117a47887575297dc0b83, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 4441030841997727119, guid: d5ac9d05c381a6f4ea531d8e765f050a, type: 3}
+    m_OverrideClip: {fileID: -3610167672458547339, guid: 61a400dd870ea2c499db01a4db462248, type: 3}
+  - m_OriginalClip: {fileID: 2571081563578608591, guid: 919589f1c23944edb76e57c9e83e570f, type: 3}
+    m_OverrideClip: {fileID: 6048701035611563356, guid: 6f2f17a5242e38648b83ee303844b46c, type: 3}
+  - m_OriginalClip: {fileID: -5537798054637084322, guid: e5ef32924fe7a9c4f886a86907aaacf2, type: 3}
+    m_OverrideClip: {fileID: 0}

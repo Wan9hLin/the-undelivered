@@ -1,0 +1,92 @@
+[
+  {
+    "path": "Assets/Scenes/CompactDistrict.unity",
+    "expected": "A76C7941D98862C87A55530F94721D60A1ABA24D7875395FB08FE331F77A6E1C",
+    "actual": "A76C7941D98862C87A55530F94721D60A1ABA24D7875395FB08FE331F77A6E1C",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scripts/CompactDistrict/CompactDistrictTestPlayer.cs",
+    "expected": "4131211E3B6A1D7D81DF70831FC64AA00434C07CD9FD5ED1EC15C6B66096D5A3",
+    "actual": "4131211E3B6A1D7D81DF70831FC64AA00434C07CD9FD5ED1EC15C6B66096D5A3",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scripts/CompactDistrict\\CompactDistrictLanguageHotkeys.cs",
+    "expected": "567839EB95C5B3467CB689556E2D76F2157B377B35F852E4559BDF5F70531341",
+    "actual": "567839EB95C5B3467CB689556E2D76F2157B377B35F852E4559BDF5F70531341",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scripts/CompactDistrict\\CompactDistrictTestPlayer.cs",
+    "expected": "4131211E3B6A1D7D81DF70831FC64AA00434C07CD9FD5ED1EC15C6B66096D5A3",
+    "actual": "4131211E3B6A1D7D81DF70831FC64AA00434C07CD9FD5ED1EC15C6B66096D5A3",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scripts/CompactDistrict\\Q1\\Q1DeliveryController.cs",
+    "expected": "8D2697F8C87E673F79F01557EEF3858EEED2DC230CC9F252B3ACF52CE84F64BE",
+    "actual": "8D2697F8C87E673F79F01557EEF3858EEED2DC230CC9F252B3ACF52CE84F64BE",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scripts/CompactDistrict\\Q1\\Q1InteractionTarget.cs",
+    "expected": "01213D76494C2BA08A43206E2ED132EEA5CECD2199A4E5BF67F98A488603F4A7",
+    "actual": "01213D76494C2BA08A43206E2ED132EEA5CECD2199A4E5BF67F98A488603F4A7",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scripts/CompactDistrict\\Q1\\Q1NavigationPresenter.cs",
+    "expected": "5C0C949C2E01EF4E636F0E8216AD08FAA05F69AF50CB05B01173C7D7A3C61E6B",
+    "actual": "5C0C949C2E01EF4E636F0E8216AD08FAA05F69AF50CB05B01173C7D7A3C61E6B",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scripts/Shared/Capture/MemoryCaptureService.cs",
+    "expected": "A551ABA8482924B6E3A8848C7ED1A721CCB056FA2149C72FBCD3F92C473E2DBD",
+    "actual": "A551ABA8482924B6E3A8848C7ED1A721CCB056FA2149C72FBCD3F92C473E2DBD",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scripts/Shared/Dialogue/DialogueLine.cs",
+    "expected": "38D7D47D821DD04FF218A7CABB51B46DAFD9C630DAC9C932C22008E265FD3C8F",
+    "actual": "38D7D47D821DD04FF218A7CABB51B46DAFD9C630DAC9C932C22008E265FD3C8F",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scripts/Shared/Dialogue/DialogueSequencePlayer.cs",
+    "expected": "996961FB92B45F13697C9E586A0FF51A761A628CF9EE57654D03B4F3C00B18F8",
+    "actual": "996961FB92B45F13697C9E586A0FF51A761A628CF9EE57654D03B4F3C00B18F8",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scripts/Shared/Dialogue/SubtitlePresenter.cs",
+    "expected": "19A7A98503732C9B6680DD55BBD41D91EE98AA01E6C17FC141E5000F256797E4",
+    "actual": "19A7A98503732C9B6680DD55BBD41D91EE98AA01E6C17FC141E5000F256797E4",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scripts/Shared/Interaction/InspectionInputAdapter.cs",
+    "expected": "14459CF157457FD6E8320409388A75E15122BEE643A414BC6C6D5ED6C734F1E8",
+    "actual": "14459CF157457FD6E8320409388A75E15122BEE643A414BC6C6D5ED6C734F1E8",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scripts/Shared/Interaction/ObjectInspectionPresenter.cs",
+    "expected": "5491AD224DAAB3736C7E03269A4D127AB675F0214C66E08B969617C21C4CBB73",
+    "actual": "5491AD224DAAB3736C7E03269A4D127AB675F0214C66E08B969617C21C4CBB73",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scripts/Shared/Interaction/WorldInteractionQuery.cs",
+    "expected": "C1F15FFDAAF39B225FD63BF9E5F73502ED78B87F5E750571BAB046F7B97EE5FB",
+    "actual": "C1F15FFDAAF39B225FD63BF9E5F73502ED78B87F5E750571BAB046F7B97EE5FB",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scripts/Shared/Session/GameSessionState.cs",
+    "expected": "B148730A3E28D3218FF58D9EBCD701DEBA2201A89EB7845A9CD9D2F547AF6102",
+    "actual": "B148730A3E28D3218FF58D9EBCD701DEBA2201A89EB7845A9CD9D2F547AF6102",
+    "unchanged": true
+  }
+]

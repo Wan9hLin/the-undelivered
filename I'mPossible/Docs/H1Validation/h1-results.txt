@@ -1,0 +1,64 @@
+PASS New run clears legacy and extension flags
+PASS Same value does not duplicate notifications; H1 writes visible to Kx
+PASS Kx writes visible to H1 and notify once
+PASS Finite integer and route validation
+PASS Unknown, wrong type and invalid integer fail explicitly
+PASS Current target visible
+PASS Temporary hide
+PASS Cleared target does not reappear
+PASS Multiple marker owners
+PASS Last owner restores valid target
+PASS Beyond 3m cannot select
+PASS Outside 5 degrees cannot select
+PASS Wall occludes selection
+PASS Near centered mailbox selectable
+PASS Inspection opens
+PASS Early close queued; minimum 1s not bypassed
+PASS Inspection blocks movement look and interaction
+PASS Minimum hold complete once, fixed world pose restored
+PASS Inspection unlocks controls and conditionally reveals door
+PASS Emphasis can be disabled
+PASS Escape closes without unlocking player cursor
+PASS Movable visual centered near camera
+PASS Cancel movable inspection restores exact visual
+PASS Inspection can display supplied still
+PASS Dialogue starts automatically and hides next target
+PASS Dialogue language refresh does not restart
+PASS Default interline gap clears text while playing
+PASS Second line after 1.5s
+PASS Long gap begins
+PASS 3s gap has not been shortened
+PASS Third line follows 3s gap
+PASS Dialogue completion does not restore removed target
+PASS Interruption distinct from completion
+PASS Subtitle remains during 0.3s clear
+PASS Interrupted subtitle cleared
+PASS Old delayed clear cannot erase immediate replay
+PASS New run cancels old dialogue and clears its text
+PASS Real trigger starts dialogue while facing away
+PASS Leaving real zone interrupts
+PASS Once consumed zone does not restart branch
+PASS Dwell independent of gaze
+PASS Sequence hides HUD and locks input
+PASS Sequence text refresh
+PASS Ending video does not release other owner
+PASS Last control owner releases
+PASS Long frame prepares once before completion
+PASS Static frame uses supplied texture
+PASS Cancel and immediate replay do not finish old run
+PASS Restart cancels sequence and restores HUD
+PASS Inspection release cannot unlock active sequence
+PASS Inspection localized without reopening
+PASS Existing Chinese fallback to English
+PASS Missing English key diagnosed
+PASS Mixer has five configured buses and MUSIC mute
+PASS Mixer independently controls MUSIC
+PASS Mixer independently controls AMBIENT
+PASS Mixer independently controls SFX
+PASS Mixer independently controls VO
+PASS Mixer independently controls PA
+PASS Music stays mute
+PASS No temporary sounds assigned
+PASS Continuation keeps same run and values
+PASS Continuation new run clears both stores repeatedly
+COMPLETE H1 integration

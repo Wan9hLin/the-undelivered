@@ -1,0 +1,8 @@
+{
+  "name": "ImPossible.Localization",
+  "rootNamespace": "ImPossible.Localization",
+  "references": [
+    "Unity.TextMeshPro"
+  ],
+  "autoReferenced": true
+}

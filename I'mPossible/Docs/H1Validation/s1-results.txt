@@ -1,0 +1,64 @@
+PASS Restart creates shared new run and V00 starts once
+PASS V00 preserved: 18 seconds, direct cut, team-logo opening
+PASS V00 complete unlocks original desk
+PASS Entity letter remains centered at current inspection distance
+PASS E close eligibility remains locked before back/archive
+PASS Per-letter archive read survives put-down/reopen
+PASS Selected stamp suppresses reading
+PASS Manual correct stamp commits S1-L01
+PASS Manual stamped atlas matches authored ID
+PASS Wrong basket does not process letter
+PASS Letter processing waits for basket animation S1-L01
+PASS Letter accepted after animation S1-L01
+PASS Manual correct stamp commits S1-L02
+PASS Manual stamped atlas matches authored ID
+PASS Letter processing waits for basket animation S1-L02
+PASS Letter accepted after animation S1-L02
+PASS Manual correct stamp commits S1-L03
+PASS Manual stamped atlas matches authored ID
+PASS Letter processing waits for basket animation S1-L03
+PASS Letter accepted after animation S1-L03
+PASS Manual correct stamp commits S1-L04
+PASS Manual stamped atlas matches authored ID
+PASS Letter processing waits for basket animation S1-L04
+PASS Letter accepted after animation S1-L04
+PASS Manual correct stamp commits S1-L05
+PASS Manual stamped atlas matches authored ID
+PASS Letter processing waits for basket animation S1-L05
+PASS Tutorial flag not set before fifth drop completes
+PASS Letter accepted after animation S1-L05
+PASS Fifth completed drop writes tutorial flag exactly once
+PASS Manual correct stamp commits S1-L08
+PASS Manual stamped atlas matches authored ID
+PASS Letter processing waits for basket animation S1-L08
+PASS Letter accepted after animation S1-L08
+PASS Manual correct stamp commits S1-L07
+PASS Manual stamped atlas matches authored ID
+PASS Letter processing waits for basket animation S1-L07
+PASS Letter accepted after animation S1-L07
+PASS Manual correct stamp commits S1-L06
+PASS Manual stamped atlas matches authored ID
+PASS Letter processing waits for basket animation S1-L06
+PASS Letter accepted after animation S1-L06
+PASS Eight authored letters do not repeat and fast path enters time card
+PASS Time card keeps existing table and no automatic letters
+PASS Crane and V01 start automatically without click
+PASS V01 preserved 10s and 1.5s fade
+PASS BeforeReveal prepares table while cover still opaque
+PASS V01 completion starts automatic phase once
+PASS Automatic stamped atlas L01
+PASS Automatic letter flies into matching basket 0
+PASS Automatic stamped atlas L02
+PASS Automatic letter flies into matching basket 1
+PASS Automatic stamped atlas L03
+PASS Automatic letter flies into matching basket 2
+PASS S01 reaches real endpoint
+PASS Endpoint event exactly once
+PASS Duplicate endpoint call ignored
+PASS Restart clears tutorial and cancels old sequence
+PASS 20s expiry does not cut active inspection
+PASS Safe return enters time card; remaining letters preserved
+PASS Empty 20s route automatically enters time card
+PASS Final reset restores original unstamped L01 and hides crane
+COMPLETE S01 integration
+EVENTS NEW -> START V00 -> END V00 -> TUTORIAL -> START V01 -> END V01 -> COMPLETE -> NEW -> START V00 -> END V00 -> TUTORIAL -> NEW -> START V00 -> END V00 -> TUTORIAL -> NEW -> START V00

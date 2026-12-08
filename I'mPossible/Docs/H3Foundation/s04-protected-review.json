@@ -1,0 +1,11 @@
+{
+  "generatedUtc": "2026-10-03T17:55:30.5531580Z",
+  "baseline": "Docs/H3Foundation/s04-protected-baseline.json",
+  "total": 38,
+  "intendedSceneEdit": "Assets/Scenes/PostOffice.unity",
+  "unchangedProtectedCount": 37,
+  "changedProtected": [],
+  "sceneChanged": true,
+  "alreadyAbsentAtBaseline": "Assets/Scenes/CompactDistrict.unity",
+  "runtimeVerified": false
+}

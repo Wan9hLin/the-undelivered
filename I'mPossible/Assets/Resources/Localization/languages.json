@@ -1,0 +1,7 @@
+{
+  "defaultLanguage": "en",
+  "languages": [
+    { "language": "en", "resourcePath": "Localization/en" },
+    { "language": "zh", "resourcePath": "Localization/zh" }
+  ]
+}

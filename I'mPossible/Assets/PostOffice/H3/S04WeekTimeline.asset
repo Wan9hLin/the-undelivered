@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b16adf8e80cb4d4fb80a12b02148e1ca, type: 3}
+  m_Name: S04WeekTimeline
+  m_EditorClassIdentifier: Assembly-CSharp::ImPossible.PostOffice.H3.PostOfficeWeekTimeline
+  days:
+  - key: OST_S04_MON
+    start: 0
+    end: 8
+  - key: OST_S04_TUE
+    start: 8
+    end: 20
+  - key: OST_S04_WED
+    start: 20
+    end: 29
+  - key: OST_S04_THU
+    start: 29
+    end: 39
+  - key: OST_S04_FRI
+    start: 39
+    end: 49
+  events:
+  - key: TUE
+    start: 11.2
+    end: 14.7
+  - key: WED
+    start: 20
+    end: 29
+  - key: THU
+    start: 31.2
+    end: 37.4
+  - key: FRI
+    start: 39
+    end: 44
+  - key: VIBRATION
+    start: 39
+    end: 41
+  - key: VOICEMAIL
+    start: 41
+    end: 49
+  duration: 49
+  exitCoverSeconds: 0.25

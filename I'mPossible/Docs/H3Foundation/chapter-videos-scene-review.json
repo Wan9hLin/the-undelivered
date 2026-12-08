@@ -1,0 +1,209 @@
+{
+  "scene": "Assets/Scenes/PostOffice.unity",
+  "saved": true,
+  "playing": false,
+  "runtimeVerified": false,
+  "bindings": [
+    {
+      "field": "chapter",
+      "valid": true,
+      "name": "H3 Chapter Flow"
+    },
+    {
+      "field": "opening",
+      "valid": true,
+      "name": "S1 Opening"
+    },
+    {
+      "field": "modes",
+      "valid": true,
+      "name": "H3 Chapter Flow"
+    },
+    {
+      "field": "evening",
+      "valid": true,
+      "name": "H3 Chapter Flow"
+    },
+    {
+      "field": "controlGate",
+      "valid": true,
+      "name": "S1 Opening"
+    },
+    {
+      "field": "presenter",
+      "valid": true,
+      "name": "H3 Chapter Flow"
+    },
+    {
+      "field": "video03",
+      "valid": true,
+      "name": "V03"
+    },
+    {
+      "field": "video04",
+      "valid": true,
+      "name": "V04"
+    },
+    {
+      "field": "video04Captions",
+      "valid": true,
+      "name": "V04Captions"
+    },
+    {
+      "field": "backdrop",
+      "valid": true,
+      "name": "Chapter Video Backdrop"
+    },
+    {
+      "field": "caption",
+      "valid": true,
+      "name": "S03 Absolute Subtitle"
+    },
+    {
+      "field": "propText",
+      "valid": true,
+      "name": "Address Or Note"
+    },
+    {
+      "field": "propPanel",
+      "valid": true,
+      "name": "S03 Prop Overlay"
+    }
+  ],
+  "video03": {
+    "id": "V03",
+    "seconds": 20,
+    "fade": 2,
+    "noDialogue": true,
+    "formalClipAssigned": false
+  },
+  "video04": {
+    "id": "V04",
+    "seconds": 55,
+    "fade": 2,
+    "preparationSeconds": 53,
+    "uniformSubtitlesEmpty": true,
+    "formalClipAssigned": false
+  },
+  "timeline": {
+    "sequence": "V04",
+    "captions": [
+      {
+        "start": 4,
+        "end": 6,
+        "key": "DLG_S03_01"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "key": "DLG_S03_02"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "key": "DLG_S03_03"
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "key": "DLG_S03_04"
+      },
+      {
+        "start": 19,
+        "end": 21,
+        "key": "DLG_S03_05"
+      },
+      {
+        "start": 21,
+        "end": 24,
+        "key": "DLG_S03_06"
+      },
+      {
+        "start": 24,
+        "end": 25,
+        "key": "DLG_S03_07"
+      },
+      {
+        "start": 25,
+        "end": 26,
+        "key": "DLG_S03_08"
+      },
+      {
+        "start": 26,
+        "end": 27.5,
+        "key": "DLG_S03_09"
+      },
+      {
+        "start": 27.5,
+        "end": 32,
+        "key": "DLG_S03_10"
+      },
+      {
+        "start": 32,
+        "end": 34.5,
+        "key": "DLG_S03_11"
+      },
+      {
+        "start": 34.5,
+        "end": 38,
+        "key": "DLG_S03_12"
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "key": "DLG_S03_13"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "key": "DLG_S03_14"
+      },
+      {
+        "start": 46,
+        "end": 48,
+        "key": "DLG_S03_15"
+      }
+    ],
+    "props": [
+      {
+        "start": 16,
+        "end": 19,
+        "key": "OST_S03_ENVELOPE"
+      },
+      {
+        "start": 48,
+        "end": 53,
+        "key": "OST_S03_NOTE"
+      }
+    ]
+  },
+  "presentation": {
+    "backdropInitiallyHidden": true,
+    "backdropBlackOpaque": true,
+    "sameCanvas": true,
+    "backdropBehindVideo": true,
+    "fullScreen": true,
+    "newCaptionSeparate": true,
+    "newPropSeparate": true,
+    "nonInteractive": true
+  },
+  "cameraCount": 1,
+  "listenerCount": 1,
+  "sharedReferences": {
+    "sameDesk": true,
+    "sameGate": true,
+    "sameModes": true,
+    "samePresenter": true
+  },
+  "compileStatus": "up_to_date",
+  "automaticTestsRun": false,
+  "compilationFailed": false,
+  "compiling": false,
+  "retainedConsoleErrors": {
+    "count": 443,
+    "lastUtc": "2026-10-02T20:42:29.2449173Z",
+    "source": "S1OpeningController.Update:304",
+    "runtimeRetestPerformed": false,
+    "resolved": false
+  }
+}

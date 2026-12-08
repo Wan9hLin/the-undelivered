@@ -1,0 +1,9 @@
+PASS Available world target receives slight highlight
+PASS Actual centered mouse click opens inspection once
+PASS Actual mouse click closes once without cursor relock side effect
+PASS First overlapping presenter cannot reveal HUD owned by second
+PASS Last presenter restores original HUD and controls
+PASS Multiple colliders count player enter once
+PASS First collider exit does not exit player
+PASS Last collider exit sends one exit
+COMPLETE H1 supplement

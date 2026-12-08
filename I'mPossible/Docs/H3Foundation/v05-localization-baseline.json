@@ -1,0 +1,948 @@
+{
+  "en": {
+    "path": "Assets/Resources/Localization/en.json",
+    "sha256": "8EB420A4870E0D6CFECE0BA194B11A9F512B16781E59F5E8A90D4AFFD4ECFF31",
+    "count": 117,
+    "entries": [
+      {
+        "key": "localization.language.english",
+        "text": "English"
+      },
+      {
+        "key": "localization.language.chinese",
+        "text": "Chinese"
+      },
+      {
+        "key": "k1.sign.convenience_store",
+        "text": "Convenience Store"
+      },
+      {
+        "key": "k1.sign.old_theatre_site",
+        "text": "Former Central Theatre"
+      },
+      {
+        "key": "k1.sign.apartment",
+        "text": "Old Apartment Building"
+      },
+      {
+        "key": "k1.sign.mailbox",
+        "text": "Central Theatre — Projection Room / Room 302"
+      },
+      {
+        "key": "k1.sign.laundromat",
+        "text": "Laundromat"
+      },
+      {
+        "key": "k1.sign.alley",
+        "text": "Alley"
+      },
+      {
+        "key": "k1.sign.bus_stop",
+        "text": "Bus Stop"
+      },
+      {
+        "key": "OST_Q1_MEMO",
+        "text": "Behind the old Central Theatre. The building may have a different name now."
+      },
+      {
+        "key": "OST_Q1_MAILBOX",
+        "text": "CENTRAL THEATRE\nPROJECTION ROOM / ROOM 302"
+      },
+      {
+        "key": "DLG_Q1_01",
+        "text": "Central Theatre? It's been gone twenty years. The old projectionist still lives in that apartment."
+      },
+      {
+        "key": "DLG_Q1_02",
+        "text": "Do you... know this name?"
+      },
+      {
+        "key": "DLG_Q1_03",
+        "text": "...I remember her."
+      },
+      {
+        "key": "DLG_Q1_04",
+        "text": "We worked together at the theatre. I was in the projection room, she was at the ticket booth."
+      },
+      {
+        "key": "DLG_Q1_05",
+        "text": "The theatre is gone, but I never took the nameplate down. It was the only name she knew to find me by."
+      },
+      {
+        "key": "DLG_Q1_06",
+        "text": "You made it at last."
+      },
+      {
+        "key": "OST_Q1_COMPLETE",
+        "text": "QUEST COMPLETE"
+      },
+      {
+        "key": "q1.prompt.inspect",
+        "text": "E — Inspect"
+      },
+      {
+        "key": "q1.prompt.talk",
+        "text": "E — Talk"
+      },
+      {
+        "key": "q1.prompt.knock",
+        "text": "E — Knock"
+      },
+      {
+        "key": "OST_H1_SAMPLE_INSTRUCTIONS",
+        "text": "H1 DEVELOPMENT SAMPLE | WASD + mouse: walk/look | Click: inspect | Click/Esc: close after 1s | F1: tools. Mailbox ahead; NPC zone beyond; still left; blocked object right."
+      },
+      {
+        "key": "OST_H1_SAMPLE_MAILBOX",
+        "text": "Development mailbox. Closing after the minimum hold records inspection and reveals the door marker. Click or Esc to return."
+      },
+      {
+        "key": "DLG_H1_SAMPLE_01",
+        "text": "Development dialogue. You may turn away and keep listening."
+      },
+      {
+        "key": "DLG_H1_SAMPLE_02",
+        "text": "The next line follows a three-second pause. Leaving the zone interrupts this sequence."
+      },
+      {
+        "key": "DLG_H1_SAMPLE_03",
+        "text": "The sequence is complete. The currently valid next target can reappear."
+      },
+      {
+        "key": "DLG_H1_SAMPLE_REPLAY",
+        "text": "This is a new sequence. The previous delayed clear must not erase this subtitle."
+      },
+      {
+        "key": "OST_H1_SAMPLE_VIDEO",
+        "text": "Development video placeholder. The scene is prepared while the cover is still opaque."
+      },
+      {
+        "key": "OST_H1_SAMPLE_STILL",
+        "text": "Development static frame supplied by the scene. This does not capture a story memory."
+      },
+      {
+        "key": "OST_H1_SAMPLE_FALLBACK",
+        "text": "Development fallback: this key intentionally has no Chinese entry."
+      },
+      {
+        "key": "DLG_S02_01",
+        "text": "Nearly finished?"
+      },
+      {
+        "key": "DLG_S02_02",
+        "text": "Almost."
+      },
+      {
+        "key": "DLG_S02_03",
+        "text": "I said 'almost' earlier."
+      },
+      {
+        "key": "DLG_S02_04",
+        "text": "The temporary housing on East Third Street. The delivery system can't find the address."
+      },
+      {
+        "key": "DLG_S02_05",
+        "text": "There's no official address."
+      },
+      {
+        "key": "DLG_S02_06",
+        "text": "No address..."
+      },
+      {
+        "key": "DLG_S02_07",
+        "text": "That doesn't mean there's no one there."
+      },
+      {
+        "key": "DLG_S02_08",
+        "text": "You could go tomorrow."
+      },
+      {
+        "key": "DLG_S02_09",
+        "text": "Maybe so."
+      },
+      {
+        "key": "DLG_S02_10",
+        "text": "I'll just take a look."
+      },
+      {
+        "key": "OST_S02_ENVELOPE",
+        "text": "NO KNOWN ADDRESS"
+      },
+      {
+        "key": "OST_S02_MSG",
+        "text": "Emilia: Found it. Someone's there."
+      },
+      {
+        "key": "DLG_S03_01",
+        "text": "That's mine."
+      },
+      {
+        "key": "DLG_S03_02",
+        "text": "It was abandoned."
+      },
+      {
+        "key": "DLG_S03_03",
+        "text": "That's theft."
+      },
+      {
+        "key": "DLG_S03_04",
+        "text": "Report it."
+      },
+      {
+        "key": "DLG_S03_05",
+        "text": "Is that your address?"
+      },
+      {
+        "key": "DLG_S03_06",
+        "text": "If you know where the blue house is."
+      },
+      {
+        "key": "DLG_S03_07",
+        "text": "Do you?"
+      },
+      {
+        "key": "DLG_S03_08",
+        "text": "No."
+      },
+      {
+        "key": "DLG_S03_09",
+        "text": "Perfect."
+      },
+      {
+        "key": "DLG_S03_10",
+        "text": "An old dock worker said there was a house beyond the breakwater."
+      },
+      {
+        "key": "DLG_S03_11",
+        "text": "'Was'? Past tense."
+      },
+      {
+        "key": "DLG_S03_12",
+        "text": "So I have to go. Sunday?"
+      },
+      {
+        "key": "DLG_S03_13",
+        "text": "After this review."
+      },
+      {
+        "key": "DLG_S03_14",
+        "text": "Then next Sunday. Promise?"
+      },
+      {
+        "key": "DLG_S03_15",
+        "text": "Promise."
+      },
+      {
+        "key": "OST_S03_ENVELOPE",
+        "text": "The blue house behind the old breakwater"
+      },
+      {
+        "key": "OST_S03_NOTE",
+        "text": "Sunday. Drag Bodhi along if you have to."
+      },
+      {
+        "key": "OST_Q2_MEMO",
+        "text": "Visit after 6 p.m. Lives alone."
+      },
+      {
+        "key": "OST_Q3_MEMO",
+        "text": "Marin — a letter from eight years ago."
+      },
+      {
+        "key": "OST_Q3_MEMO_b",
+        "text": "Don't push her."
+      },
+      {
+        "key": "district.letter.1.label",
+        "text": "Letter 1 · Old Central Theatre"
+      },
+      {
+        "key": "district.letter.2.label",
+        "text": "Letter 2 · Her sister"
+      },
+      {
+        "key": "district.letter.3.label",
+        "text": "Letter 3 · Marin"
+      },
+      {
+        "key": "district.letter.1.front",
+        "text": "CENTRAL THEATRE\nProjection Room / Room 302"
+      },
+      {
+        "key": "district.letter.1.back",
+        "text": "Letter for the former projectionist.\n[Letter body and handwritten artwork pending]"
+      },
+      {
+        "key": "district.letter.2.front",
+        "text": "A letter from her sister\nHOLD · Three years ago"
+      },
+      {
+        "key": "district.letter.2.back",
+        "text": "A letter from her sister.\n[Letter body and handwritten artwork pending]"
+      },
+      {
+        "key": "district.letter.3.front",
+        "text": "MARIN\nFrom her father · Eight years ago\nUnstamped"
+      },
+      {
+        "key": "district.letter.3.back",
+        "text": "A letter addressed to Marin.\n[Letter body and handwritten artwork pending]"
+      },
+      {
+        "key": "district.inspect.letter",
+        "text": "Letter"
+      },
+      {
+        "key": "district.inspect.note",
+        "text": "Emilia's note"
+      },
+      {
+        "key": "district.inspect.front",
+        "text": "Front"
+      },
+      {
+        "key": "district.inspect.back",
+        "text": "Back"
+      },
+      {
+        "key": "district.inspect.close",
+        "text": "Close · Esc"
+      },
+      {
+        "key": "district.inspect.copy",
+        "text": "Archive copy"
+      },
+      {
+        "key": "district.inspect.original",
+        "text": "Original letter"
+      },
+      {
+        "key": "district.status.pending",
+        "text": "Pending"
+      },
+      {
+        "key": "district.status.delivered",
+        "text": "Delivered"
+      },
+      {
+        "key": "district.status.return",
+        "text": "Letter awaiting return to bag"
+      },
+      {
+        "key": "district.status.not_delivered",
+        "text": "Handled · Not delivered"
+      },
+      {
+        "key": "district.hub.inspect",
+        "text": "Inspect"
+      },
+      {
+        "key": "district.prompt.handover",
+        "text": "E — Hand over letter"
+      },
+      {
+        "key": "district.prompt.return_bag",
+        "text": "E — Put letter back in satchel"
+      },
+      {
+        "key": "OST_Q2_STAMP",
+        "text": "HOLD · Three years ago"
+      },
+      {
+        "key": "OST_Q2_COMPLETE",
+        "text": "QUEST COMPLETE"
+      },
+      {
+        "key": "OST_Q3_COMPLETE",
+        "text": "QUEST COMPLETE"
+      },
+      {
+        "key": "DLG_Q2_01",
+        "text": "It's from my sister."
+      },
+      {
+        "key": "DLG_Q2_02",
+        "text": "...Three years ago."
+      },
+      {
+        "key": "DLG_Q2_03",
+        "text": "We last spoke three years ago. We argued over nothing in particular."
+      },
+      {
+        "key": "DLG_Q2_04",
+        "text": "I felt that calling first would mean I'd lost."
+      },
+      {
+        "key": "DLG_Q2_LEAVE",
+        "text": "Oh, you're busy. Thank you."
+      },
+      {
+        "key": "DLG_Q2_05",
+        "text": "She probably felt the same."
+      },
+      {
+        "key": "DLG_Q2_06",
+        "text": "...She was the first to reach out."
+      },
+      {
+        "key": "DLG_Q2_07",
+        "text": "Three years... I thought she hadn't."
+      },
+      {
+        "key": "DLG_Q2_08",
+        "text": "I thought we had plenty of time."
+      },
+      {
+        "key": "DLG_Q2_09",
+        "text": "Sorry. I'm rambling."
+      },
+      {
+        "key": "DLG_Q2_10",
+        "text": "It's all right."
+      },
+      {
+        "key": "DLG_Q3_01",
+        "text": "I don't need it."
+      },
+      {
+        "key": "DLG_Q3_02",
+        "text": "The address is correct."
+      },
+      {
+        "key": "DLG_Q3_03",
+        "text": "I know."
+      },
+      {
+        "key": "DLG_Q3_04",
+        "text": "Your father sent—"
+      },
+      {
+        "key": "DLG_Q3_05",
+        "text": "I know."
+      },
+      {
+        "key": "DLG_Q3_06",
+        "text": "Still... perhaps you could see what it says—"
+      },
+      {
+        "key": "DLG_Q3_07",
+        "text": "It's been eight years."
+      },
+      {
+        "key": "DLG_Q3_08",
+        "text": "For him, it's an apology. For me, it starts all over again."
+      },
+      {
+        "key": "DLG_Q3_09",
+        "text": "Just because he wants to feel better doesn't mean I have to bring it all up again."
+      },
+      {
+        "key": "DLG_Q3_10",
+        "text": "I won't accept it."
+      },
+      {
+        "key": "DLG_Q3_11",
+        "text": "...Don't throw it away."
+      },
+      {
+        "key": "OST_S04_MON",
+        "text": "Monday."
+      },
+      {
+        "key": "OST_S04_TUE",
+        "text": "Tuesday."
+      },
+      {
+        "key": "OST_S04_WED",
+        "text": "Wednesday."
+      },
+      {
+        "key": "OST_S04_THU",
+        "text": "Thursday."
+      },
+      {
+        "key": "OST_S04_FRI",
+        "text": "Friday."
+      },
+      {
+        "key": "DLG_S04_VM",
+        "text": "Bodhi, I met someone very strange today. I will tell you later. No, not later, today. I will forget again."
+      },
+      {
+        "key": "OST_S04_VM_UI",
+        "text": "Voicemail · Emilia"
+      }
+    ]
+  },
+  "zh": {
+    "path": "Assets/Resources/Localization/zh.json",
+    "sha256": "279A2C5D3A71DD6F056056300D8BA1692DC2269FBB10CBF0C91EF0E5ACD620F5",
+    "count": 116,
+    "entries": [
+      {
+        "key": "localization.language.english",
+        "text": "英语"
+      },
+      {
+        "key": "localization.language.chinese",
+        "text": "中文"
+      },
+      {
+        "key": "k1.sign.convenience_store",
+        "text": "便利店"
+      },
+      {
+        "key": "k1.sign.old_theatre_site",
+        "text": "旧中央剧院原址"
+      },
+      {
+        "key": "k1.sign.apartment",
+        "text": "旧公寓楼"
+      },
+      {
+        "key": "k1.sign.mailbox",
+        "text": "中央剧院——放映室／302 室"
+      },
+      {
+        "key": "k1.sign.laundromat",
+        "text": "洗衣店"
+      },
+      {
+        "key": "k1.sign.alley",
+        "text": "小巷"
+      },
+      {
+        "key": "k1.sign.bus_stop",
+        "text": "公交站"
+      },
+      {
+        "key": "OST_Q1_MEMO",
+        "text": "老中央剧院后面。建筑物名称可能已更改。"
+      },
+      {
+        "key": "OST_Q1_MAILBOX",
+        "text": "中央剧院\n放映室／302 室"
+      },
+      {
+        "key": "DLG_Q1_01",
+        "text": "中央剧院？已经消失二十年了。以前的放映员还住在那栋公寓里。"
+      },
+      {
+        "key": "DLG_Q1_02",
+        "text": "如果……您知道这个名字吗？"
+      },
+      {
+        "key": "DLG_Q1_03",
+        "text": "……我还记得她。"
+      },
+      {
+        "key": "DLG_Q1_04",
+        "text": "我们在剧院一起工作。我在放映室，她在售票处。"
+      },
+      {
+        "key": "DLG_Q1_05",
+        "text": "剧院已经没了，但我没取下那块名牌。她只认得那个名字，才找得到我。"
+      },
+      {
+        "key": "DLG_Q1_06",
+        "text": "总算来了。"
+      },
+      {
+        "key": "OST_Q1_COMPLETE",
+        "text": "任务完成"
+      },
+      {
+        "key": "q1.prompt.inspect",
+        "text": "E — 查看"
+      },
+      {
+        "key": "q1.prompt.talk",
+        "text": "E — 交谈"
+      },
+      {
+        "key": "q1.prompt.knock",
+        "text": "E — 敲门"
+      },
+      {
+        "key": "OST_H1_SAMPLE_INSTRUCTIONS",
+        "text": "H1 开发示例｜WASD＋鼠标：移动／环顾｜点击：检查｜点击／Esc：展示满 1 秒后关闭｜F1：工具。前方信箱，更前方 NPC 范围；左边静帧，右边遮挡物。"
+      },
+      {
+        "key": "OST_H1_SAMPLE_MAILBOX",
+        "text": "开发信箱。达到最短展示时间后关闭，会记录检查并显示门标记。点击或 Esc 返回。"
+      },
+      {
+        "key": "DLG_H1_SAMPLE_01",
+        "text": "开发对白。转身后仍可继续倾听。"
+      },
+      {
+        "key": "DLG_H1_SAMPLE_02",
+        "text": "下一句前停顿三秒。离开范围会中断本段。"
+      },
+      {
+        "key": "DLG_H1_SAMPLE_03",
+        "text": "本段完成。仍然有效的下一目标可以恢复显示。"
+      },
+      {
+        "key": "DLG_H1_SAMPLE_REPLAY",
+        "text": "这是新的一段。上一段延迟清理不能擦掉这句字幕。"
+      },
+      {
+        "key": "OST_H1_SAMPLE_VIDEO",
+        "text": "开发视频占位。场景在遮挡仍不透明时完成准备。"
+      },
+      {
+        "key": "OST_H1_SAMPLE_STILL",
+        "text": "由场景传入的开发静帧。本示例不捕获剧情回忆。"
+      },
+      {
+        "key": "DLG_S02_01",
+        "text": "很快就会结束吗？"
+      },
+      {
+        "key": "DLG_S02_02",
+        "text": "几乎。"
+      },
+      {
+        "key": "DLG_S02_03",
+        "text": "我之前就说过差不多了。"
+      },
+      {
+        "key": "DLG_S02_04",
+        "text": "东三街的临时安置住所。投递系统找不到地址。"
+      },
+      {
+        "key": "DLG_S02_05",
+        "text": "没有官方地址。"
+      },
+      {
+        "key": "DLG_S02_06",
+        "text": "没有地址，"
+      },
+      {
+        "key": "DLG_S02_07",
+        "text": "不代表那里没有人。"
+      },
+      {
+        "key": "DLG_S02_08",
+        "text": "明天再去吧。"
+      },
+      {
+        "key": "DLG_S02_09",
+        "text": "可能是这样。"
+      },
+      {
+        "key": "DLG_S02_10",
+        "text": "我先去看看。"
+      },
+      {
+        "key": "OST_S02_ENVELOPE",
+        "text": "无已知地址"
+      },
+      {
+        "key": "OST_S02_MSG",
+        "text": "Emilia：找到了。那里有人。"
+      },
+      {
+        "key": "DLG_S03_01",
+        "text": "那是我的。"
+      },
+      {
+        "key": "DLG_S03_02",
+        "text": "它被遗弃了。"
+      },
+      {
+        "key": "DLG_S03_03",
+        "text": "这是盗窃。"
+      },
+      {
+        "key": "DLG_S03_04",
+        "text": "报告一下。"
+      },
+      {
+        "key": "DLG_S03_05",
+        "text": "这是你的地址吗？"
+      },
+      {
+        "key": "DLG_S03_06",
+        "text": "如果你知道蓝色房子在哪里。"
+      },
+      {
+        "key": "DLG_S03_07",
+        "text": "知道？"
+      },
+      {
+        "key": "DLG_S03_08",
+        "text": "不。"
+      },
+      {
+        "key": "DLG_S03_09",
+        "text": "太完美了。"
+      },
+      {
+        "key": "DLG_S03_10",
+        "text": "一位老码头工人说，防波堤那边有一栋房子。"
+      },
+      {
+        "key": "DLG_S03_11",
+        "text": "有？已经是过去式了。"
+      },
+      {
+        "key": "DLG_S03_12",
+        "text": "所以我得走了。星期日？"
+      },
+      {
+        "key": "DLG_S03_13",
+        "text": "等这次审核结束。"
+      },
+      {
+        "key": "DLG_S03_14",
+        "text": "然后下周日。承诺？"
+      },
+      {
+        "key": "DLG_S03_15",
+        "text": "承诺。"
+      },
+      {
+        "key": "OST_S03_ENVELOPE",
+        "text": "旧防波堤后面的蓝屋"
+      },
+      {
+        "key": "OST_S03_NOTE",
+        "text": "周日。必要的话把 Bodhi 拽去。"
+      },
+      {
+        "key": "OST_Q2_MEMO",
+        "text": "晚上六点后去。独居。"
+      },
+      {
+        "key": "OST_Q3_MEMO",
+        "text": "Marin——八年前的信。"
+      },
+      {
+        "key": "OST_Q3_MEMO_b",
+        "text": "别勉强她。"
+      },
+      {
+        "key": "district.letter.1.label",
+        "text": "信件 1 · 旧中央剧院"
+      },
+      {
+        "key": "district.letter.2.label",
+        "text": "信件 2 · 姐妹来信"
+      },
+      {
+        "key": "district.letter.3.label",
+        "text": "信件 3 · Marin"
+      },
+      {
+        "key": "district.letter.1.front",
+        "text": "中央剧院\n放映室／302 室"
+      },
+      {
+        "key": "district.letter.1.back",
+        "text": "寄给旧剧院放映员的信。\n【信件正文及正式手写素材待交付】"
+      },
+      {
+        "key": "district.letter.2.front",
+        "text": "姐妹来信\nHOLD／暂放 · 三年前"
+      },
+      {
+        "key": "district.letter.2.back",
+        "text": "姐妹寄来的信。\n【信件正文及正式手写素材待交付】"
+      },
+      {
+        "key": "district.letter.3.front",
+        "text": "MARIN\n父亲寄来 · 八年前\n未盖章"
+      },
+      {
+        "key": "district.letter.3.back",
+        "text": "寄给 Marin 的信。\n【信件正文及正式手写素材待交付】"
+      },
+      {
+        "key": "district.inspect.letter",
+        "text": "信件"
+      },
+      {
+        "key": "district.inspect.note",
+        "text": "Emilia 的便条"
+      },
+      {
+        "key": "district.inspect.front",
+        "text": "正面"
+      },
+      {
+        "key": "district.inspect.back",
+        "text": "背面"
+      },
+      {
+        "key": "district.inspect.close",
+        "text": "关闭 · Esc"
+      },
+      {
+        "key": "district.inspect.copy",
+        "text": "存档副本"
+      },
+      {
+        "key": "district.inspect.original",
+        "text": "原信"
+      },
+      {
+        "key": "district.status.pending",
+        "text": "待处理"
+      },
+      {
+        "key": "district.status.delivered",
+        "text": "已交付"
+      },
+      {
+        "key": "district.status.return",
+        "text": "信待收回"
+      },
+      {
+        "key": "district.status.not_delivered",
+        "text": "已处理·未送达"
+      },
+      {
+        "key": "district.hub.inspect",
+        "text": "查看"
+      },
+      {
+        "key": "district.prompt.handover",
+        "text": "E — 交出信件"
+      },
+      {
+        "key": "district.prompt.return_bag",
+        "text": "E — 把信放回挎包"
+      },
+      {
+        "key": "OST_Q2_STAMP",
+        "text": "HOLD／暂放 · 三年前"
+      },
+      {
+        "key": "OST_Q2_COMPLETE",
+        "text": "任务完成"
+      },
+      {
+        "key": "OST_Q3_COMPLETE",
+        "text": "任务完成"
+      },
+      {
+        "key": "DLG_Q2_01",
+        "text": "这是我姐姐寄来的。"
+      },
+      {
+        "key": "DLG_Q2_02",
+        "text": "……三年前。"
+      },
+      {
+        "key": "DLG_Q2_03",
+        "text": "我们上次说话已经是三年前了。我们没因为什么特别的事吵架。"
+      },
+      {
+        "key": "DLG_Q2_04",
+        "text": "我觉得先打电话就像认输。"
+      },
+      {
+        "key": "DLG_Q2_LEAVE",
+        "text": "噢，你忙。谢谢你。"
+      },
+      {
+        "key": "DLG_Q2_05",
+        "text": "姐姐大概也这么想吧。"
+      },
+      {
+        "key": "DLG_Q2_06",
+        "text": "……姐姐先迈出了那一步。"
+      },
+      {
+        "key": "DLG_Q2_07",
+        "text": "三年了……我还以为姐姐没有。"
+      },
+      {
+        "key": "DLG_Q2_08",
+        "text": "我还以为我们有的是时间。"
+      },
+      {
+        "key": "DLG_Q2_09",
+        "text": "对不起。我说了这么多。"
+      },
+      {
+        "key": "DLG_Q2_10",
+        "text": "没关系。"
+      },
+      {
+        "key": "DLG_Q3_01",
+        "text": "不需要。"
+      },
+      {
+        "key": "DLG_Q3_02",
+        "text": "地址是对的。"
+      },
+      {
+        "key": "DLG_Q3_03",
+        "text": "我知道。"
+      },
+      {
+        "key": "DLG_Q3_04",
+        "text": "你父亲寄来的——"
+      },
+      {
+        "key": "DLG_Q3_05",
+        "text": "我知道。"
+      },
+      {
+        "key": "DLG_Q3_06",
+        "text": "还是……看看信里写了什么——"
+      },
+      {
+        "key": "DLG_Q3_07",
+        "text": "已经八年了。"
+      },
+      {
+        "key": "DLG_Q3_08",
+        "text": "对他，这是道歉。对我，是整件事再来一遍。"
+      },
+      {
+        "key": "DLG_Q3_09",
+        "text": "他想让自己好受些，不代表我必须把这一切再翻出来。"
+      },
+      {
+        "key": "DLG_Q3_10",
+        "text": "我不会收。"
+      },
+      {
+        "key": "DLG_Q3_11",
+        "text": "……别把它扔掉。"
+      },
+      {
+        "key": "OST_S04_MON",
+        "text": "周一。"
+      },
+      {
+        "key": "OST_S04_TUE",
+        "text": "周二。"
+      },
+      {
+        "key": "OST_S04_WED",
+        "text": "周三。"
+      },
+      {
+        "key": "OST_S04_THU",
+        "text": "周四。"
+      },
+      {
+        "key": "OST_S04_FRI",
+        "text": "周五。"
+      },
+      {
+        "key": "DLG_S04_VM",
+        "text": "博迪，我今天遇到了一个很奇怪的人。我稍后告诉你。不，不晚，就今天。我又会忘记。"
+      },
+      {
+        "key": "OST_S04_VM_UI",
+        "text": "语音留言·艾米莉亚"
+      }
+    ]
+  }
+}

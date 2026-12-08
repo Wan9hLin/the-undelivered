@@ -1,0 +1,88 @@
+schema: spec-driven
+
+githubCopilot:
+  cloudAgent: true
+
+context: |
+  项目名称：I'mPossible / The Undelivered
+  项目类型：Unity 游戏项目
+
+  Unity：
+    - 项目的权威 Unity Editor 版本为 6000.3.23f1，以 `ProjectSettings/ProjectVersion.txt` 中的 `m_EditorVersion` 为准。
+    - 提议或实施与版本相关的变更前，必须先读取 `ProjectSettings/ProjectVersion.txt`。
+    - 除非用户明确要求，否则不得升级或更改 Unity Editor 版本。
+    - 提议的 API、Package、渲染功能和工具必须兼容项目当前的 Unity Editor 版本。
+
+  版本管理：
+    - Perforce 是本项目的权威版本管理系统。
+    - 项目父目录 `..` 是 Perforce 工作区和配置的根目录。
+    - 使用 Perforce 术语，不要默认采用 Git 工作流。
+    - 用户负责审核改动，并亲自处理 Perforce 提交。
+    - 所有 Perforce 版本管理操作统一使用 `p4` 命令行；不得使用 Computer Use、鼠标键盘模拟或 P4V 图形界面自动化。该要求仅指定操作方式，不扩大已有授权范围。
+    - 调用 OpenSpec propose 或 archive 即授权处理该工作流新增、移动或删除文件所必需的 Perforce 文件跟踪操作。新增文件使用 `p4 add`（Mark for Add），删除已纳入 depot 的文件使用 `p4 delete`（Mark for Delete）；不得仅在文件系统中完成这些操作。
+    - 移动文件（包括归档）时，对已纳入 depot 的旧路径执行 `p4 delete`，对新目标路径执行 `p4 add`。必须覆盖所有受影响文件，包括 `.openspec.yaml` 以及同步 specs 时新增或删除的文件。
+    - 删除已纳入 depot 的文件前，先执行 `p4 delete`（由该命令移除本地副本）。若源文件仅处于 pending add 状态，先使用 `p4 revert` 取消其新增开单，再删除或移动，并对新目标路径执行 `p4 add`；未跟踪的源文件不执行 `p4 delete`。
+    - 使用 `p4 opened` 或 `p4 fstat` 核对受影响文件的待提交状态，交付时列出 add/delete 路径。如果 `p4` 命令行不可用或操作失败，明确报告尚未完成的文件跟踪步骤，不得宣称工作流已全部完成。
+    - 允许按父目录 `../AGENTS.md` 执行只读 Perforce 状态查询。除上述 propose/archive 范围内的文件跟踪操作外，除非用户明确授权具体操作，否则不得更改文件或 changelist 的 Perforce 状态，包括自动 checkout。不得自动提交改动。
+
+  验证与交付：
+    - OpenSpec apply 阶段只实施变更，不主动运行 Unity 编译、EditMode/PlayMode 自动化测试或 Player 构建。
+    - 在任何 OpenSpec 工作流中，除非用户明确要求 Windows Player 构建，否则不得运行该构建。
+    - apply 结束后，提供简洁的 Unity Editor 手动测试步骤及可观察的验收标准。
+    - 列出改动文件和未验证事项；由用户在 Editor 中运行、审核改动并完成 Perforce 提交。
+
+  项目文档：
+    - 项目文档根目录是 `..\docs`。
+    - 游戏设计文档：`..\docs\ImPossible_TheUndelivered_GameDesign_ZH.md`。
+    - 开发计划：`..\docs\ImPossible_TheUndelivered_DevPlan_Simple.md`。
+    - 补充场景设计文档：`..\docs\undelivered-design-bible`。
+    - 游戏设计文档是玩家体验、玩法系统、叙事和产品行为的主要依据。
+    - 开发计划是项目范围、里程碑、优先级、依赖关系和实施顺序的主要依据。
+    - 每次创建 OpenSpec proposal 时都必须参考这两份文档。
+
+rules:
+  proposal:
+    - "编写 proposal 前，阅读 `..\\docs\\ImPossible_TheUndelivered_GameDesign_ZH.md`。"
+    - "编写 proposal 前，阅读 `..\\docs\\ImPossible_TheUndelivered_DevPlan_Simple.md`。"
+    - "propose 阶段，如果开发计划对受影响场景的描述不够明确，查阅 `..\\docs\\undelivered-design-bible` 中对应的场景文档以澄清。"
+    - "按场景 ID 逐一匹配每个受影响场景：S01-S04 使用 `04a_scenes_ch1.zh-CN.md`；S05-S07 和 Q1-Q3 使用 `04b_scenes_ch2.zh-CN.md`；S08-S10 使用 `04c_scenes_ch3_epilogue.zh-CN.md`。在 proposal 中引用所查阅的文件和场景章节，并明确指出与游戏设计文档或开发计划的任何冲突。"
+    - "提出与 Unity 版本相关的 API、Package 或工具方案前，从 `ProjectSettings\\ProjectVersion.txt` 确认 Unity Editor 版本。"
+    - "Proposal 必须与上述两份项目文档保持一致。"
+    - "如果用户需求、游戏设计文档和开发计划存在冲突，明确指出。"
+    - "清楚标记假设或缺失的信息，不得编造项目需求。"
+    - "根据变更内容，考虑其对玩法、叙事、资源、Scene、Prefab、脚本、Package、测试及构建配置的影响。"
+    - "propose 阶段对每个新增的 OpenSpec 文件使用 `p4 add`（Mark for Add），包括 `.openspec.yaml`、proposal、design、specs 和 tasks。若涉及文件移动或删除，遵循版本管理规则；核对待提交状态，并列出受影响文件供用户审核。"
+    - "除非用户明确要求，否则不得将 Windows Player 构建、Unity 编译或自动化测试列为必需步骤。"
+    - "除非用户明确要求，否则 proposal 阶段不得修改引用的项目文档。"
+
+  design:
+    - "根据 `ProjectSettings\\ProjectVersion.txt` 中的 Editor 版本，采用与 Unity 兼容的实现方案。"
+    - "引入新系统或依赖前，先参考项目现有架构与 Unity 实现模式。"
+    - "说明设计如何符合游戏设计文档和开发计划。"
+
+  tasks:
+    - "将任务拆分为规模较小、可验证的实施步骤。"
+    - "为受影响的玩法、Scene、资源及 UI 写出 Unity Editor 手动测试步骤和可观察的验收标准。"
+    - "除非用户明确要求，否则不得加入自动运行 Unity 编译、EditMode/PlayMode 测试或 Player 构建的任务。"
+    - "默认不得加入 Windows Player 构建任务；仅在用户明确要求该构建时加入。"
+    - "加入供用户审核的改动文件清单，不加入由代理执行的 Perforce 任务。"
+
+operations:
+  apply:
+    guidance:
+      - "使用 `ProjectSettings\\ProjectVersion.txt` 中声明的准确 Unity Editor 版本。"
+      - "允许按父目录 `../AGENTS.md` 使用 `p4` 命令行执行只读状态查询。修改已跟踪文件前必须确认已 checkout；除非用户明确授权具体操作，否则不得自动 checkout 或更改 Perforce 状态。禁止 Computer Use 和 P4V 图形界面自动化；用户亲自审核并提交改动。"
+      - "除非已批准的变更明确要求，否则不得升级 Unity 或项目 Package。"
+      - "实施内容必须符合已批准的 proposal、游戏设计文档和开发计划。"
+      - "聚焦用户要求的功能，避免无关实现或重复验证。"
+      - "不得主动运行 Unity 编译、自动化测试或 Player 构建；特别是除非用户明确要求，否则不得运行 Windows Player 构建。"
+      - "结束时列出改动文件、Unity Editor 手动测试步骤、可观察的验收标准及未验证事项。"
+
+  archive:
+    guidance:
+      - "归档前确认实施已完成，且已向用户提供手动测试步骤、验收标准及未验证事项。"
+      - "总结相对于游戏设计文档、开发计划或已批准 proposal 的任何偏差。"
+      - "archive 阶段对已纳入 depot 的旧路径使用 `p4 delete`（Mark for Delete），对归档后的目标路径使用 `p4 add`（Mark for Add），包括 `.openspec.yaml`。处于 pending add 状态的源文件按版本管理规则处理。"
+      - "将 delta specs 同步到主 specs 时，新增或删除的文件同样遵循 `p4 add` / `p4 delete` 规则；删除已跟踪文件使用 `p4 delete`，由该命令移除本地副本。"
+      - "使用 `p4 opened` 或 `p4 fstat` 核对受影响文件的待提交状态，列出源路径的 delete 和目标路径的 add 供用户审核。明确报告未完成的文件跟踪步骤，提交由用户负责。"
+      - "除非用户明确要求，否则不得运行 Windows Player 构建。"

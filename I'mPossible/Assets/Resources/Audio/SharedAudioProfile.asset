@@ -1,0 +1,291 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b82d314928ee584caa317f2b9562d26, type: 3}
+  m_Name: SharedAudioProfile
+  m_EditorClassIdentifier: Assembly-CSharp::ImPossible.Shared.SharedAudioProfile
+  mixer: {fileID: 24100000, guid: 6807fc387c1a447488f1dcbfe7cb2446, type: 2}
+  music: {fileID: -2632182107651554961, guid: 6807fc387c1a447488f1dcbfe7cb2446, type: 2}
+  ambient: {fileID: 700805578030772490, guid: 6807fc387c1a447488f1dcbfe7cb2446, type: 2}
+  sfx: {fileID: 9027896411394303281, guid: 6807fc387c1a447488f1dcbfe7cb2446, type: 2}
+  vo: {fileID: 920642991289354606, guid: 6807fc387c1a447488f1dcbfe7cb2446, type: 2}
+  pa: {fileID: 7519652182677298184, guid: 6807fc387c1a447488f1dcbfe7cb2446, type: 2}
+  buses:
+  - name: MASTER
+    decibels: 0
+    muted: 0
+  - name: MUSIC
+    decibels: 0
+    muted: 1
+  - name: AMBIENT
+    decibels: 0
+    muted: 0
+  - name: SFX
+    decibels: 0
+    muted: 0
+  - name: VO
+    decibels: 0
+    muted: 0
+  - name: PA
+    decibels: 0
+    muted: 0
+  cues:
+  - id: player.walk
+    description: Player walking and sprint rate
+    scenes: Ch2_Dev,Ch3_Dev
+    clip: {fileID: 8300000, guid: c0d05f4f03f1cd942ab1305daf330140, type: 3}
+    bus: 2
+    volume: 0.45
+    muted: 0
+    pitch: 1
+    loop: 1
+    fadeIn: 0
+    fadeOut: 0
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 500
+    rolloff: 0
+    externalTransport: 0
+    retainClip: 0
+  - id: door.knock
+    description: Accepted knock at the actual door
+    scenes: Ch2_Dev,Ch3_Dev
+    clip: {fileID: 8300000, guid: 3d0169b808a46194e8829ec4636f28b8, type: 3}
+    bus: 2
+    volume: 0.7
+    muted: 0
+    pitch: 1
+    loop: 0
+    fadeIn: 0
+    fadeOut: 0
+    spatialBlend: 1
+    minDistance: 1
+    maxDistance: 12
+    rolloff: 0
+    externalTransport: 0
+    retainClip: 0
+  - id: door.open
+    description: Actual opening; replaces the old SFX clip
+    scenes: Ch2_Dev,Ch3_Dev
+    clip: {fileID: 8300000, guid: f4119b3987baf9541afb720f28e3d890, type: 3}
+    bus: 2
+    volume: 0.65
+    muted: 0
+    pitch: 1
+    loop: 0
+    fadeIn: 0
+    fadeOut: 0
+    spatialBlend: 1
+    minDistance: 1
+    maxDistance: 12
+    rolloff: 0
+    externalTransport: 0
+    retainClip: 0
+  - id: door.close
+    description: Actual closing, never silent pose reset
+    scenes: Ch2_Dev,Ch3_Dev
+    clip: {fileID: 8300000, guid: 0fcf64603cb7ded44bc86dfa01578913, type: 3}
+    bus: 2
+    volume: 0.65
+    muted: 0
+    pitch: 1
+    loop: 0
+    fadeIn: 0
+    fadeOut: 0
+    spatialBlend: 1
+    minDistance: 1
+    maxDistance: 12
+    rolloff: 0
+    externalTransport: 0
+    retainClip: 0
+  - id: letter.flip
+    description: Accepted front/back flip in Ch2 and Ch3
+    scenes: Ch2_Dev,Ch3_Dev
+    clip: {fileID: 8300000, guid: 0d302424919a7114e970898a180d05ca, type: 3}
+    bus: 2
+    volume: 0.7
+    muted: 0
+    pitch: 1
+    loop: 0
+    fadeIn: 0
+    fadeOut: 0
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 500
+    rolloff: 0
+    externalTransport: 0
+    retainClip: 0
+  - id: ch2.street
+    description: Ch2 street ambience from letter tutorial into exploration
+    scenes: Ch2_Dev
+    clip: {fileID: 8300000, guid: b67392ce42d13294a980d431b244eb83, type: 3}
+    bus: 1
+    volume: 0.35
+    muted: 0
+    pitch: 1
+    loop: 1
+    fadeIn: 2
+    fadeOut: 0.2
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 500
+    rolloff: 0
+    externalTransport: 0
+    retainClip: 0
+  - id: ch2.tram
+    description: Actual moving tram, positional
+    scenes: Ch2_Dev
+    clip: {fileID: 8300000, guid: 8d315caca6179634ea7e1820c7082ee5, type: 3}
+    bus: 1
+    volume: 0.5
+    muted: 0
+    pitch: 1
+    loop: 1
+    fadeIn: 0.7
+    fadeOut: 0
+    spatialBlend: 1
+    minDistance: 2
+    maxDistance: 22
+    rolloff: 2
+    externalTransport: 0
+    retainClip: 0
+  - id: ch3.sea
+    description: 'Ch3 sea: fade in from letter instruction; fade out after final
+      submission'
+    scenes: Ch3_Dev
+    clip: {fileID: 8300000, guid: 5f1fad7fa2e318a418076372fa930e2d, type: 3}
+    bus: 1
+    volume: 0.25
+    muted: 0
+    pitch: 1
+    loop: 1
+    fadeIn: 2
+    fadeOut: 1.5
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 500
+    rolloff: 0
+    externalTransport: 0
+    retainClip: 0
+  - id: ch3.departure
+    description: Once per Ch3 run, no gameplay state writes
+    scenes: Ch3_Dev
+    clip: {fileID: 8300000, guid: 628e50d7120bd72449e69c24d5b20929, type: 3}
+    bus: 4
+    volume: 0.65
+    muted: 0
+    pitch: 1
+    loop: 0
+    fadeIn: 0
+    fadeOut: 0
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 500
+    rolloff: 0
+    externalTransport: 0
+    retainClip: 0
+  - id: ch3.write
+    description: Only while new note text is appearing
+    scenes: Ch3_Dev
+    clip: {fileID: 8300000, guid: 57832b8d5c46c514da0317c375ad9abf, type: 3}
+    bus: 2
+    volume: 0.45
+    muted: 0
+    pitch: 1
+    loop: 1
+    fadeIn: 0
+    fadeOut: 0
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 500
+    rolloff: 0
+    externalTransport: 0
+    retainClip: 0
+  - id: voice.shared
+    description: Existing shared/dialogue VO, clip supplied by line
+    scenes: Ch2_Dev,Ch3_Dev
+    clip: {fileID: 0}
+    bus: 3
+    volume: 1
+    muted: 0
+    pitch: 1
+    loop: 0
+    fadeIn: 0
+    fadeOut: 0
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 500
+    rolloff: 0
+    externalTransport: 0
+    retainClip: 1
+  - id: source.Ch3_Dev.Audios/SFX Player Walk.0
+    description: Authored Ch3_Dev/Audios/SFX Player Walk
+    scenes: Ch3_Dev
+    clip: {fileID: 8300000, guid: c0d05f4f03f1cd942ab1305daf330140, type: 3}
+    bus: 2
+    volume: 0.45
+    muted: 0
+    pitch: 1
+    loop: 1
+    fadeIn: 0
+    fadeOut: 0
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 500
+    rolloff: 0
+    externalTransport: 0
+    retainClip: 0
+  - id: video.V08.0
+    description: Video V08 track 0; original VO output
+    scenes: Shared / video playback
+    clip: {fileID: 0}
+    bus: 3
+    volume: 1
+    muted: 0
+    pitch: 1
+    loop: 0
+    fadeIn: 0
+    fadeOut: 0
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 500
+    rolloff: 0
+    externalTransport: 1
+    retainClip: 0
+  bindings:
+  - scene: Ch2_Dev
+    path: Audios/SFX Player Walk
+    cue: player.walk
+    component: 0
+  - scene: Ch2_Dev
+    path: Audios/AMBIENT Chapter
+    cue: ch2.street
+    component: 0
+  - scene: Ch2_Dev
+    path: TramMotion/AMBIENT Tram
+    cue: ch2.tram
+    component: 0
+  - scene: Ch3_Dev
+    path: Audios/SFX Player Walk
+    cue: source.Ch3_Dev.Audios/SFX Player Walk.0
+    component: 0
+  - scene: Ch3_Dev
+    path: Ch3Foundation
+    cue: player.walk
+    component: 0
+  - scene: Ch3_Dev
+    path: Ch3Foundation/AMBIENT Chapter
+    cue: ch3.sea
+    component: 0
+  - scene: Ch3_Dev
+    path: Ch3Foundation/PA Departure
+    cue: ch3.departure
+    component: 0

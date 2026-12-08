@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b151ddd4d8bb5a4f86be80ca0885a99, type: 3}
+  m_Name: V04Captions
+  m_EditorClassIdentifier: Assembly-CSharp::ImPossible.PostOffice.H3.PostOfficeCaptionTimeline
+  sequenceId: V04
+  captions:
+  - start: 4.2
+    end: 6.5
+    key: DLG_S03_01
+  - start: 7.1
+    end: 8.6
+    key: DLG_S03_02
+  - start: 8.8
+    end: 10.1
+    key: DLG_S03_03
+  - start: 10.3
+    end: 11.8
+    key: DLG_S03_04
+  - start: 19.8
+    end: 21.4
+    key: DLG_S03_05
+  - start: 21.6
+    end: 24.8
+    key: DLG_S03_06
+  - start: 25.2
+    end: 26.2
+    key: DLG_S03_07
+  - start: 26.4
+    end: 27.2
+    key: DLG_S03_08
+  - start: 27.4
+    end: 28.6
+    key: DLG_S03_09
+  - start: 28.8
+    end: 34.6
+    key: DLG_S03_10
+  - start: 34.8
+    end: 36.8
+    key: DLG_S03_11
+  - start: 37
+    end: 39.2
+    key: DLG_S03_12
+  - start: 39.6
+    end: 42
+    key: DLG_S03_13
+  - start: 42.4
+    end: 45.5
+    key: DLG_S03_14
+  - start: 45.8
+    end: 47.2
+    key: DLG_S03_15
+  props:
+  - start: 17
+    end: 19.5
+    key: OST_S03_ENVELOPE
+  - start: 50
+    end: 55
+    key: OST_S03_NOTE

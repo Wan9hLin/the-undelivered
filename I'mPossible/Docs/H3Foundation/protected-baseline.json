@@ -1,0 +1,134 @@
+[
+  {
+    "path": "Assets/Scenes/CompactDistrict.unity",
+    "sha256": "1E94672C118181ABE78093A321A265B5187DB575F3C2EAD62A983EE68ABFA053"
+  },
+  {
+    "path": "Assets/Scenes/PostOffice.unity",
+    "sha256": "808D72714765D4BC2560040F2EEFA216D484D0DDDC8407D6BF0E14B4F658DF73"
+  },
+  {
+    "path": "Assets/Scripts/CompactDistrict/CompactDistrictLanguageHotkeys.cs",
+    "sha256": "567839EB95C5B3467CB689556E2D76F2157B377B35F852E4559BDF5F70531341"
+  },
+  {
+    "path": "Assets/Scripts/CompactDistrict/CompactDistrictTestPlayer.cs",
+    "sha256": "4131211E3B6A1D7D81DF70831FC64AA00434C07CD9FD5ED1EC15C6B66096D5A3"
+  },
+  {
+    "path": "Assets/Scripts/CompactDistrict/Q1/Q1DeliveryController.cs",
+    "sha256": "7651C639B35683AA2AC9C3E07CF820F80DB49CE78969127F47B1E4260150CE14"
+  },
+  {
+    "path": "Assets/Scripts/CompactDistrict/Q1/Q1InteractionTarget.cs",
+    "sha256": "01213D76494C2BA08A43206E2ED132EEA5CECD2199A4E5BF67F98A488603F4A7"
+  },
+  {
+    "path": "Assets/Scripts/CompactDistrict/Q1/Q1NavigationPresenter.cs",
+    "sha256": "5C0C949C2E01EF4E636F0E8216AD08FAA05F69AF50CB05B01173C7D7A3C61E6B"
+  },
+  {
+    "path": "Assets/Scripts/PostOffice/S1/S1PrototypeContent.cs",
+    "sha256": "A3C9D8614272353BB58BD2A001DCF0C1F194F031683621B098AF5CCADD95A807"
+  },
+  {
+    "path": "Assets/Scripts/PostOffice/S1/S1RunState.cs",
+    "sha256": "1A3028F180A38B05076C56CD34CD7F9E8261AFCF02F1A4F7260FF48506331FF6"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Audio/SharedAudioRouter.cs",
+    "sha256": "0A105836C7E22E94BE752C22472FC362FA7682CA52BCA040E52E817A01700614"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Capture/MemoryCaptureService.cs",
+    "sha256": "A551ABA8482924B6E3A8848C7ED1A721CCB056FA2149C72FBCD3F92C473E2DBD"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Dialogue/DialogueLine.cs",
+    "sha256": "38D7D47D821DD04FF218A7CABB51B46DAFD9C630DAC9C932C22008E265FD3C8F"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Dialogue/DialogueSequencePlayer.cs",
+    "sha256": "996961FB92B45F13697C9E586A0FF51A761A628CF9EE57654D03B4F3C00B18F8"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Dialogue/SharedDialogueAdapter.cs",
+    "sha256": "51125FA8AB41D2E2B39FE545AD7F91EBFF3B0C2CF5E3351EDAACE26E437670CA"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Dialogue/SharedDialogueDefinition.cs",
+    "sha256": "58A0798525B8D92736B6A1F045CA365281A709187AE02E69907C07D578A3AC2A"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Dialogue/SubtitlePresenter.cs",
+    "sha256": "19A7A98503732C9B6680DD55BBD41D91EE98AA01E6C17FC141E5000F256797E4"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Interaction/InspectionInputAdapter.cs",
+    "sha256": "14459CF157457FD6E8320409388A75E15122BEE643A414BC6C6D5ED6C734F1E8"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Interaction/InteractionZone.cs",
+    "sha256": "E41C17B7E7F28A77DAE91DB1D94EFF068F1C69D1EF684C291687A54ED155CC7F"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Interaction/ObjectInspectionPresenter.cs",
+    "sha256": "5491AD224DAAB3736C7E03269A4D127AB675F0214C66E08B969617C21C4CBB73"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Interaction/PlayerControlGate.cs",
+    "sha256": "3675D0F55E1BACBB80F99EFD0D172609F2F842FA0A4C537A7885CC29E26811CD"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Interaction/SharedInspectableTarget.cs",
+    "sha256": "59D2A8F907EB3F81D9C9B7982A89DEB9CDB94B65A791C17F67711D0988E038DF"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Interaction/SharedInteractionController.cs",
+    "sha256": "42B533BE5C0F96EAD9E81DCD661C5AE7B4DFFB5FFFB9683E18926B32CD1C59AB"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Interaction/SharedPlayerAdapter.cs",
+    "sha256": "C28DCC51762D15B6272279357BF5114F5F7A4A588DBDBEA4CFBD0C39518B01ED"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Interaction/WorldInteractionQuery.cs",
+    "sha256": "C1F15FFDAAF39B225FD63BF9E5F73502ED78B87F5E750571BAB046F7B97EE5FB"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Presentation/ConditionalUIBinding.cs",
+    "sha256": "D5D78AE79282189E3A5A61FBCD69CB7F1CB1AD0269C206A28D9CA48F4F67ABFA"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Presentation/ConditionalWorldMarker.cs",
+    "sha256": "AC542366629346BD846CF561F39D4DFE0584539A7B05704DA083C9DC57E007A1"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Presentation/SequenceHudVisibility.cs",
+    "sha256": "074331ADF2206AAB8B5189912FC415B9FA0248BFA1CAB230A21428F79D8125B0"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Presentation/SharedSequenceDefinition.cs",
+    "sha256": "0D9F051F78EDCD51FB4DD7E39006A4F0A6FF980C404457F7E114F1D3ED7F83E3"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Presentation/SharedSequencePresenter.cs",
+    "sha256": "A1B6AEE76A93679071839163B7B87970D8D94B6C657FE4EA9E0BCCDBA6EB007E"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Samples/H1SampleDriver.cs",
+    "sha256": "C10A7987FF7033F4E04132CACA76815D8C0294A2E3E873E47446880F21254A5C"
+  },
+  {
+    "path": "Assets/Scripts/Shared/Session/GameSessionState.cs",
+    "sha256": "B148730A3E28D3218FF58D9EBCD701DEBA2201A89EB7845A9CD9D2F547AF6102"
+  },
+  {
+    "path": "Assets/Scripts/Shared/State/SharedGameSession.cs",
+    "sha256": "2151A5642439D64A4AB2B60CFCFEF27392B7B31121874021537B530259B1087F"
+  },
+  {
+    "path": "Assets/Scripts/Shared/State/SharedStateStore.cs",
+    "sha256": "1263FE68AB72EA984009AC1A616E17576E565F6C2D6B1838AC5211845E92FB9F"
+  }
+]

@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4012991634423663662
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4997379669971712039, guid: cbcffb000dff36f49b9e70183619593f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2b443798ef554884a9d0fd6ca3cd37c4, type: 2}
+    - target: {fileID: 4997379669971712039, guid: cbcffb000dff36f49b9e70183619593f, type: 3}
+      propertyPath: 'm_Materials.Array.data[3]'
+      value: 
+      objectReference: {fileID: 2100000, guid: ddd045b0b187cf7498fef2ca5c53df00, type: 2}
+    - target: {fileID: 4997379669971712039, guid: cbcffb000dff36f49b9e70183619593f, type: 3}
+      propertyPath: 'm_Materials.Array.data[4]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 25f18bec50d126f4d872a1fd40c04d73, type: 2}
+    - target: {fileID: 7137528720283647736, guid: cbcffb000dff36f49b9e70183619593f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7137528720283647736, guid: cbcffb000dff36f49b9e70183619593f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7137528720283647736, guid: cbcffb000dff36f49b9e70183619593f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7137528720283647736, guid: cbcffb000dff36f49b9e70183619593f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7137528720283647736, guid: cbcffb000dff36f49b9e70183619593f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7137528720283647736, guid: cbcffb000dff36f49b9e70183619593f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7137528720283647736, guid: cbcffb000dff36f49b9e70183619593f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7137528720283647736, guid: cbcffb000dff36f49b9e70183619593f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7137528720283647736, guid: cbcffb000dff36f49b9e70183619593f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7137528720283647736, guid: cbcffb000dff36f49b9e70183619593f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7513772341597824066, guid: cbcffb000dff36f49b9e70183619593f, type: 3}
+      propertyPath: m_Name
+      value: PF_OfficeWorker_1_V4
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: cbcffb000dff36f49b9e70183619593f, type: 3}

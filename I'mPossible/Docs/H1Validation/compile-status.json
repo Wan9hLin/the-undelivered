@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "command": "command recompile_status",
+  "data": {
+    "command": "recompile_status",
+    "parameters": {},
+    "result": "{\"status\":\"completed\",\"failed\":false,\"errors\":[],\"compilationFailed\":false}",
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "D:\\p4\\depot\\etc\\projects\\2026_semester_3\\Im_Possible\\I'mPossible"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

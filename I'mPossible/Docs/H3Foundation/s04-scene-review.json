@@ -1,0 +1,117 @@
+{
+  "generatedUtc": "2026-10-03T17:56:34.8108838Z",
+  "source": "Connected Unity Editor static evaluation",
+  "sceneReview": {
+    "scene": "Assets/Scenes/PostOffice.unity",
+    "sceneDirty": false,
+    "editorPlaying": false,
+    "compiling": false,
+    "controllerCount": 1,
+    "requiredRefsAssigned": true,
+    "duration": 38,
+    "exitCoverSeconds": 0.25,
+    "days": [
+      {
+        "key": "OST_S04_MON",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "key": "OST_S04_TUE",
+        "start": 7,
+        "end": 14
+      },
+      {
+        "key": "OST_S04_WED",
+        "start": 14,
+        "end": 21
+      },
+      {
+        "key": "OST_S04_THU",
+        "start": 21,
+        "end": 28
+      },
+      {
+        "key": "OST_S04_FRI",
+        "start": 28,
+        "end": 35
+      }
+    ],
+    "events": [
+      {
+        "key": "TUE",
+        "start": 7,
+        "end": 11
+      },
+      {
+        "key": "WED",
+        "start": 14,
+        "end": 21
+      },
+      {
+        "key": "THU",
+        "start": 21,
+        "end": 24
+      },
+      {
+        "key": "FRI",
+        "start": 28,
+        "end": 33
+      },
+      {
+        "key": "VIBRATION",
+        "start": 28,
+        "end": 30
+      },
+      {
+        "key": "VOICEMAIL",
+        "start": 30,
+        "end": 38
+      }
+    ],
+    "cameras": 1,
+    "listeners": 1,
+    "newVisualColliders": 0,
+    "rainShaders": [
+      "Universal Render Pipeline/Lit",
+      "Universal Render Pipeline/Lit"
+    ],
+    "phoneWorld": "(-2.90, 0.81, 3.18)",
+    "presentationCanvasOrder": 80,
+    "sightlines": [
+      {
+        "name": "Tuesday Colleagues Sightline",
+        "yawDegrees": 64.4019241,
+        "pitchDegrees": 1.15938842,
+        "blockingColliders": []
+      },
+      {
+        "name": "Wednesday Window Sightline",
+        "yawDegrees": -72.89469,
+        "pitchDegrees": 9.862996,
+        "blockingColliders": []
+      },
+      {
+        "name": "Thursday Empty Corridor Sightline",
+        "yawDegrees": 74.36611,
+        "pitchDegrees": -1.93106461,
+        "blockingColliders": []
+      },
+      {
+        "name": "Friday Departure Sightline",
+        "yawDegrees": 31.73772,
+        "pitchDegrees": 12.9323063,
+        "blockingColliders": []
+      },
+      {
+        "name": "Phone Sightline",
+        "yawDegrees": 51.52477,
+        "pitchDegrees": -17.9553986,
+        "blockingColliders": []
+      }
+    ]
+  },
+  "playModeVerified": false,
+  "automatedTestsRun": false,
+  "interpretation": "Editor references, timing and current static visibility only; Henry must verify animation and gameplay in Play Mode."
+}

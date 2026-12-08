@@ -1,0 +1,335 @@
+{
+  "scene": "Assets/Scenes/PostOffice.unity",
+  "saved": true,
+  "playing": false,
+  "runtimeVerified": false,
+  "bindings": [
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "chapter",
+      "valid": true,
+      "instanceId": 184074,
+      "name": "H3 Chapter Flow"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "opening",
+      "valid": true,
+      "instanceId": 184558,
+      "name": "S1 Opening"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "modes",
+      "valid": true,
+      "instanceId": 184076,
+      "name": "H3 Chapter Flow"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "controlGate",
+      "valid": true,
+      "instanceId": 184562,
+      "name": "S1 Opening"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "presenter",
+      "valid": true,
+      "instanceId": 184072,
+      "name": "H3 Chapter Flow"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "video02",
+      "valid": true,
+      "instanceId": -533266,
+      "name": "V02"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "video02Captions",
+      "valid": true,
+      "instanceId": -533280,
+      "name": "V02Captions"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "door",
+      "valid": true,
+      "instanceId": -533300,
+      "name": "H3 Chapter Flow"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "timeCaption",
+      "valid": true,
+      "instanceId": -533414,
+      "name": "S02 Time"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "videoCaption",
+      "valid": true,
+      "instanceId": -533366,
+      "name": "S02 Absolute Subtitle"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "envelopeText",
+      "valid": true,
+      "instanceId": -533398,
+      "name": "Unknown Address"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "messageText",
+      "valid": true,
+      "instanceId": -533448,
+      "name": "Message Text"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "boundaryTitle",
+      "valid": true,
+      "instanceId": -533482,
+      "name": "Boundary Video Title"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "envelopePanel",
+      "valid": true,
+      "instanceId": -533368,
+      "name": "S02 Envelope Overlay"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "messagePanel",
+      "valid": true,
+      "instanceId": -533418,
+      "name": "S02 Message"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "transitionCover",
+      "valid": true,
+      "instanceId": -533466,
+      "name": "S02 Transition Cover"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "eveningSun",
+      "valid": true,
+      "instanceId": 183866,
+      "name": "Directional Light"
+    },
+    {
+      "component": "PostOfficeS02Controller",
+      "field": "eveningLamp",
+      "valid": true,
+      "instanceId": 184346,
+      "name": "Point Light"
+    },
+    {
+      "component": "PostOfficeS02Choice",
+      "field": "chapter",
+      "valid": true,
+      "instanceId": 184074,
+      "name": "H3 Chapter Flow"
+    },
+    {
+      "component": "PostOfficeS02Choice",
+      "field": "modes",
+      "valid": true,
+      "instanceId": 184076,
+      "name": "H3 Chapter Flow"
+    },
+    {
+      "component": "PostOfficeS02Choice",
+      "field": "controlGate",
+      "valid": true,
+      "instanceId": 184562,
+      "name": "S1 Opening"
+    },
+    {
+      "component": "PostOfficeS02Choice",
+      "field": "doorZone",
+      "valid": true,
+      "instanceId": -533336,
+      "name": "TRG_S02_DOOR"
+    },
+    {
+      "component": "PostOfficeS02Choice",
+      "field": "doorTrigger",
+      "valid": true,
+      "instanceId": -533328,
+      "name": "TRG_S02_DOOR"
+    },
+    {
+      "component": "PostOfficeS02Choice",
+      "field": "chairCollider",
+      "valid": true,
+      "instanceId": 183772,
+      "name": "Office_Chair"
+    },
+    {
+      "component": "PostOfficeS02Choice",
+      "field": "doorApproach",
+      "valid": true,
+      "instanceId": 184584,
+      "name": "DoorApproach"
+    },
+    {
+      "component": "PostOfficeS02Choice",
+      "field": "chairTarget",
+      "valid": true,
+      "instanceId": -533344,
+      "name": "TRG_S02_CHAIR"
+    },
+    {
+      "component": "PostOfficeDoorPresentation",
+      "field": "leaf",
+      "valid": true,
+      "instanceId": -526212,
+      "name": "Wooden_Door"
+    },
+    {
+      "component": "PostOfficeDoorPresentation",
+      "field": "knob",
+      "valid": true,
+      "instanceId": -526180,
+      "name": "Door_Knob"
+    },
+    {
+      "component": "PostOfficeDoorPresentation",
+      "field": "hinge",
+      "valid": true,
+      "instanceId": -533304,
+      "name": "Door Hinge"
+    },
+    {
+      "component": "PostOfficeDoorPresentation",
+      "field": "closedDoorCollision",
+      "valid": true,
+      "instanceId": 183968,
+      "name": "Closed Door"
+    }
+  ],
+  "cameraCount": 1,
+  "audioListenerCount": 1,
+  "timings": {
+    "evening": 10,
+    "v02": 25,
+    "v02Fade": 0,
+    "stay": 15,
+    "message": [
+      5,
+      10
+    ]
+  },
+  "timeline": {
+    "sequence": "V02",
+    "captions": [
+      {
+        "start": 2,
+        "end": 3.3,
+        "key": "DLG_S02_01"
+      },
+      {
+        "start": 3.3,
+        "end": 4.1,
+        "key": "DLG_S02_02"
+      },
+      {
+        "start": 4.1,
+        "end": 6,
+        "key": "DLG_S02_03"
+      },
+      {
+        "start": 6,
+        "end": 8.8,
+        "key": "DLG_S02_04"
+      },
+      {
+        "start": 8.8,
+        "end": 9.8,
+        "key": "DLG_S02_05"
+      },
+      {
+        "start": 9.8,
+        "end": 10.5,
+        "key": "DLG_S02_06"
+      },
+      {
+        "start": 10.5,
+        "end": 12,
+        "key": "DLG_S02_07"
+      },
+      {
+        "start": 12,
+        "end": 13.8,
+        "key": "DLG_S02_08"
+      },
+      {
+        "start": 13.8,
+        "end": 15,
+        "key": "DLG_S02_09"
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "key": "DLG_S02_10"
+      }
+    ],
+    "props": [
+      {
+        "start": 6,
+        "end": 12,
+        "key": "OST_S02_ENVELOPE"
+      }
+    ]
+  },
+  "choice": {
+    "doorId": "TRG_S02_DOOR",
+    "zoneBoundToActualPlayer": true,
+    "doorMetres": 2,
+    "colliderRadius": 2,
+    "isTrigger": true,
+    "kinematic": true,
+    "initiallyDisabled": true,
+    "seatOutsideDoor": true,
+    "chairMetres": 3,
+    "chairHalfAngle": 5,
+    "rayFromStandHitChair": true,
+    "rayHit": "Office_Chair",
+    "chairDistance": 0.7139789,
+    "chairPitch": 56.32303
+  },
+  "door": {
+    "leaf": "Wooden_Door",
+    "knob": "Door_Knob",
+    "hinge": [
+      -5.8,
+      0.056,
+      -4.975
+    ],
+    "closedPosition": [
+      -5.07,
+      1.72099984,
+      -4.97500038
+    ],
+    "calculatedOpenPosition": [
+      -5.80000067,
+      1.72099984,
+      -5.705
+    ],
+    "openingOutward": true,
+    "closedProxy": "Closed Door"
+  },
+  "presentation": {
+    "sortingOrder": 80,
+    "separateSubtitleOwner": true,
+    "entryCoverInitiallyHidden": true,
+    "messageInitiallyHidden": true
+  }
+}

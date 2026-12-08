@@ -1,0 +1,490 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kshuai" at "2026-09-15T20:33:36.4539007Z"
+Built from '6000.4/staging' branch; Version is '6000.4.2f1 (7a4c1aeef971) revision 8014874'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 32457 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-09-15T20:33:36Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 78072, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              b456a2c8ad4b4bf2afd6ce1ffb451636
+  Correlation Id:          f50b054269c1b4787df98273fd5cf00b
+  External correlation Id: 2332231177117920878
+  Machine Id:              +2skPyU6FiYfFi8oZo3A04FDIS4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-kshuai" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kshuai-notifications" at "2026-09-15T20:33:36.5133652Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: E4-6FB2-S829-WDXH-MKF4-XXXX
+  Product: Unity Education
+  Type: ULF
+  Expiration: 2027-08-19T20:37:33Z
+[Licensing::Module] License group:
+  Id: 20067485492278-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: E4-6FB2-S829-WDXH-MKF4-XXXX
+  Product: Unity Education
+  Type: ULF
+  Expiration: 2027-08-19T20:37:33Z
+[Licensing::Module] License group:
+  Id: 20067485492278-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Module] Licensing Background thread has ended after 0.10s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.4.2f1\Editor\Unity.exe
+-batchmode
+-projectPath
+C:\Shuaikx\GPT_modeling_demo\PostOffice\UnityProject
+-executeMethod
+BuildPostOffice.Build
+-logFile
+C:\Shuaikx\GPT_modeling_demo\PostOffice\Reports\unity_build.log
+Successfully changed project path to: C:\Shuaikx\GPT_modeling_demo\PostOffice\UnityProject
+C:/Shuaikx/GPT_modeling_demo/PostOffice/UnityProject
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [5832]  Target information:
+
+Player connection [5832]  * "[IP] 172.24.18.66 [Port] 55504 [Flags] 2 [Guid] 2714517203 [EditorId] 2714517203 [Version] 1048832 [Id] WindowsEditor(7,ETC-KSHUAI) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [5832] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [5832] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-50500" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: E4-6FB2-S829-WDXH-MKF4-XXXX
+  Product: Unity Education
+  Type: ULF
+  Expiration: 2027-08-19T20:37:33Z
+[Licensing::Module] License group:
+  Id: 20067485492278-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Artifact Garbage Collection - Removed 1 unused hashed content files
+Initialize engine version: 6000.4.2f1 (7a4c1aeef971)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.4.2f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Shuaikx/GPT_modeling_demo/PostOffice/UnityProject/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4080 SUPER (ID=0x2702)
+    Vendor:   NVIDIA
+    VRAM:     16045 MB
+    Driver:   32.0.15.9595
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.4.2f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.4.2f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.4.2f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56500
+CodeReloadManager initialized
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.2f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: E4-6FB2-S829-WDXH-MKF4-XXXX
+  Product: Unity Education
+  Type: ULF
+  Expiration: 2027-08-19T20:37:33Z
+[Licensing::Module] License group:
+  Id: 20067485492278-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.2f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: E4-6FB2-S829-WDXH-MKF4-XXXX
+  Product: Unity Education
+  Type: ULF
+  Expiration: 2027-08-19T20:37:33Z
+[Licensing::Module] License group:
+  Id: 20067485492278-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.2f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.008699 seconds.
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.275 seconds
+Domain Reload Profiling: 618ms
+	BeginReloadAssembly (115ms)
+		CreateAndSetChildDomain (21ms)
+	RebuildCommonClasses (25ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (58ms)
+	LoadAllAssembliesAndSetupDomain (136ms)
+		LoadAssemblies (92ms)
+		AnalyzeDomain (129ms)
+			TypeCache.Refresh (128ms)
+				TypeCache.ScanAssembly (118ms)
+	FinalizeReload (276ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (38ms)
+			BeforeProcessingInitializeOnLoad (59ms)
+			ProcessInitializeOnLoadAttributes (70ms)
+			ProcessInitializeOnLoadMethodAttributes (65ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: E4-6FB2-S829-WDXH-MKF4-XXXX
+  Product: Unity Education
+  Type: ULF
+  Expiration: 2027-08-19T20:37:33Z
+[Licensing::Module] License group:
+  Id: 20067485492278-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 5 packages:
+  Built-in packages:
+    com.unity.modules.physics@1.0.0 (location: C:\Shuaikx\GPT_modeling_demo\PostOffice\UnityProject\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Shuaikx\GPT_modeling_demo\PostOffice\UnityProject\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Shuaikx\GPT_modeling_demo\PostOffice\UnityProject\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.ui@1.0.0 (location: C:\Shuaikx\GPT_modeling_demo\PostOffice\UnityProject\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.imgui@1.0.0 (location: C:\Shuaikx\GPT_modeling_demo\PostOffice\UnityProject\Library\PackageCache\com.unity.modules.imgui)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.00 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.4.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aEDbg.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Shuaikx/GPT_modeling_demo/PostOffice/UnityProject
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 1s258ms
+[151/154    1s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Editor\BuildPostOffice.cs(59,4): warning CS0618: 'Lightmapping.giWorkflowMode' is obsolete: 'Lightmapping.giWorkflowMode is obsolete.'
+[152/154    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[153/154    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+*** Tundra build success (1.21 seconds), 3 items updated, 154 evaluated
+Assets\Editor\BuildPostOffice.cs(59,4): warning CS0618: 'Lightmapping.giWorkflowMode' is obsolete: 'Lightmapping.giWorkflowMode is obsolete.'
+AssetDatabase: script compilation time: 1.662241s
+Begin MonoManager ReloadAssembly
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp.dll at Library/ScriptAssemblies/Assembly-CSharp.dll not valid. Loading of assembly skipped.
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.300 seconds
+Domain Reload Profiling: 659ms
+	BeginReloadAssembly (270ms)
+		DisableScriptedObjects (23ms)
+		CreateAndSetChildDomain (141ms)
+	RebuildCommonClasses (25ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (36ms)
+	LoadAllAssembliesAndSetupDomain (18ms)
+		LoadAssemblies (80ms)
+		AnalyzeDomain (10ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (4ms)
+	FinalizeReload (302ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (23ms)
+			BeforeProcessingInitializeOnLoad (75ms)
+			ProcessInitializeOnLoadAttributes (53ms)
+			ProcessInitializeOnLoadMethodAttributes (33ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (19ms)
+Start importing Assets/PostOffice/Models/PostOffice_Interior.fbx using Guid(4b5fc380f861e144e85ae63dd67d8171) (FBXImporter) -> (Import Result ID: '25cd7d1dd3864a4ce0e3ab939a56f4ea') in 0.1743311 seconds [static dependencies only]. Details - ImportResultOutputID=a751da0571881fc2ccca7ff0434b8b24 DependenciesID=b917c4d61eccea81a37d4aa2bdd01385 StaticDependenciesID=02d39120c75c0744b75d0b2516ca5f40 
+Start importing Assets/PostOffice/Prefabs/PostOffice_Interior.prefab using Guid(553cc83354f4a1a49a90a99597ae5211) (PrefabImporter) -> (Import Result ID: 'a9ff0a3c4f1d9efc580716393d8997ad') in 0.0351992 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=82a91542413e22e27e96a824aa6fe2d3 DependenciesID=b0a300f9aaf62e48960c946bad232fa5 StaticDependenciesID=7f7adfb407847b02658dd6334908bfeb 
+(Values over 0.050ms)
+Asset Pipeline Refresh (id=97603837f7e3e61469e3c460d00db30f): Total: 2.666 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=2 (actual=2, local cache=0, cache server=0)
+		Asset DB Process Time: managed=6 ms, native=577 ms
+		Asset DB Callback time: managed=45 ms, native=7 ms
+		Scripting: domain reloads=1, domain reload time=360 ms, compile time=1663 ms, other=4 ms
+		Project Asset Count: scripts=37, non-scripts=35
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 7.358ms
+	ApplyChangesToAssetFolders: 0.211ms
+	Scan: 14.802ms
+	OnSourceAssetsModified: 0.588ms
+	ProcessAssetsWithTransientArtifactChanges: 0.126ms
+	CategorizeAssets: 0.253ms
+	CompileScripts: 1663.354ms
+	ImportOutOfDateAssets: 518.703ms (301.908ms without children)
+		ImportManagerImport: 216.604ms (6.389ms without children)
+		UnloadImportedAssets: 0.068ms
+		OnDemandSchedulerStart: 0.103ms
+	PostProcessAllAssets: 46.764ms
+		VCAutoAddAssetPostprocess 0.691ms
+		MonoPostProcessAllAssets: 44.550ms
+			AssetPostprocessor.OnPostprocessAllAssets 14.597ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 10.285ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 5.223ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 2.939ms
+			SyncVS.PostprocessSyncProject 1.693ms
+			AssetChangedListener.OnPostprocessAllAssets 1.045ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.667ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.507ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.407ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.351ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.182ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.173ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.166ms
+			AssetEvents.OnPostprocessAllAssets 0.153ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.145ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.117ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.106ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.105ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.062ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.059ms
+	PostAssetChangesProfiler: 0.477ms
+	UnloadStreamsBegin: 1.024ms
+	PersistCurrentRevisions: 0.092ms
+	Untracked: 405.476ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 0.838ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-UnityProject
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (0.5 MB). Loaded Objects now: 653.
+Memory consumption went from 153.8 MB to 153.3 MB.
+Total: 3.323400 ms (FindLiveObjects: 0.026700 ms CreateObjectMapping: 0.003100 ms MarkObjects: 3.131600 ms  DeleteObjects: 0.157700 ms)
+
+Asset Pipeline Refresh (id=e11573c97e4e89343b1fde2534e24123): Total: 0.011 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Start importing Assets/PostOffice/Models/PostOffice_Interior.fbx using Guid(4b5fc380f861e144e85ae63dd67d8171) (FBXImporter) -> (Import Result ID: '25cd7d1dd3864a4ce0e3ab939a56f4ea') in 0.1582601 seconds [static dependencies only]. Details - ImportResultOutputID=a751da0571881fc2ccca7ff0434b8b24 DependenciesID=b917c4d61eccea81a37d4aa2bdd01385 StaticDependenciesID=02d39120c75c0744b75d0b2516ca5f40 
+Asset Pipeline Refresh (id=8a7536e1ffd743440a162e468e860943): Total: 0.177 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/PostOffice/Materials/Base_Dark.mat using Guid(a07d8a404ce60f14784dda63bb4ad2a6) (NativeFormatImporter) -> (Import Result ID: 'c3bb7b7215453075969830a07312066b') in 0.0024235 seconds [static dependencies only]. Details - ImportResultOutputID=2ade6cda2a8570313e7d6089f06205b5 DependenciesID=e40afb456e7965a759dd726ced77ea6f StaticDependenciesID=102d7d39b0404daabdf4ae96466f56a2 
+Start importing Assets/PostOffice/Materials/Packing_Tape.mat using Guid(c02e76d200b72a3419d5b972bd9aaa96) (NativeFormatImporter) -> (Import Result ID: 'bf349884d483afb1661e15846650434d') in 0.0017689 seconds [static dependencies only]. Details - ImportResultOutputID=459ed56c393f1c7e6abf5eee189bbb60 DependenciesID=e5cb098e0e1538aa77eb4a0342f39a5f StaticDependenciesID=2546261492f58ff968830d8d2aef239d 
+Start importing Assets/PostOffice/Materials/Floor_Sand.mat using Guid(f01834133ab08e84fb64238c319acd9a) (NativeFormatImporter) -> (Import Result ID: '0b824b148ad4ead02546a1e83a172b26') in 0.0016969 seconds [static dependencies only]. Details - ImportResultOutputID=82b5ebe6a73379e16e179a5b011cff23 DependenciesID=b3e3ce79dc471aae7ce037e0ba688e31 StaticDependenciesID=dd4539ef9c740db5561f8d69d6f33f12 
+Start importing Assets/PostOffice/Materials/Note_Pink.mat using Guid(615ee2c428841ec4eaa8abb636167a54) (NativeFormatImporter) -> (Import Result ID: '53ac9f8ac15d5c964732d12a0f5155b0') in 0.0016808 seconds [static dependencies only]. Details - ImportResultOutputID=ecb1dc2a1aae070f36363ca57ceb2e6b DependenciesID=f077fbb316474e21e16879959f852be1 StaticDependenciesID=cc0f1b0d44b3470d328fc1ffa46eba9d 
+Start importing Assets/PostOffice/Materials/Floor_Alternate.mat using Guid(8135f75df8e92d848ba89493f0b7cdb3) (NativeFormatImporter) -> (Import Result ID: '6e631812e10162ecd5ca4488a23bb636') in 0.0016734 seconds [static dependencies only]. Details - ImportResultOutputID=4a44a51c5955caecda995a168eeff908 DependenciesID=699cfb4a7d05cbfed41606ea809a7544 StaticDependenciesID=a489ef5c938dcb5442999fd183f2e7ad 
+Start importing Assets/PostOffice/Materials/Brushed_Metal.mat using Guid(81b789173ccaa1642b97249a9e43e5d6) (NativeFormatImporter) -> (Import Result ID: '03e87cbc59986aab5bdae162aac836cc') in 0.0018002 seconds [static dependencies only]. Details - ImportResultOutputID=2c71e1316725a992536365b01443039f DependenciesID=b65085c1952a890878d36bd66341d31b StaticDependenciesID=e53ab39310f915e4d568a6abaab0bcbd 
+Start importing Assets/PostOffice/Materials/CRT_Glass.mat using Guid(32ddc6c638e18ad4eb9e5c4435042bec) (NativeFormatImporter) -> (Import Result ID: '74789cfdcf8bc523e04e00ae4c8e58e7') in 0.0018886 seconds [static dependencies only]. Details - ImportResultOutputID=8452b547c7dda2c5a25ae121234c12e9 DependenciesID=83d26fe85c1e9a16dc6e2b352cdcff35 StaticDependenciesID=977be02aa69ab1ad938f45f9f91d6b17 
+Start importing Assets/PostOffice/Materials/Warm_Plaster.mat using Guid(b2854f623816a274eabd70e305a949ff) (NativeFormatImporter) -> (Import Result ID: 'c08cb89a3404e979d20d6496b2e106d6') in 0.0017322 seconds [static dependencies only]. Details - ImportResultOutputID=7a500aff4b1eec8047cfcc628ab3f6e0 DependenciesID=19c599388657ef63738bf95b7eb963c2 StaticDependenciesID=96d5ff25a4bdb20c45d2115174d4a6fe 
+Start importing Assets/PostOffice/Materials/Paper_White.mat using Guid(e2d6dcc5845931c48b6f799a16ac6edd) (NativeFormatImporter) -> (Import Result ID: '7b18af53518c43264a57626ca80014e0') in 0.0017502 seconds [static dependencies only]. Details - ImportResultOutputID=4b0b30f7f9c559b269edf07921be6a79 DependenciesID=24acdf008438fea87c1662276870ba6b StaticDependenciesID=8b47145e279bccd5ab50870a08b4203e 
+Start importing Assets/PostOffice/Materials/Wood_Edge.mat using Guid(233832eaaba9f0543ac115102c056ee6) (NativeFormatImporter) -> (Import Result ID: '9451a40e0d45beea70941575ce191c33') in 0.0016781 seconds [static dependencies only]. Details - ImportResultOutputID=c867e162e1ce9a5a6c2fdb3e78726c9b DependenciesID=58790d688547bf8f0de06f83489a1c64 StaticDependenciesID=fd47f3809c114b33ad586015aa99f207 
+Start importing Assets/PostOffice/Materials/Cream_Trim.mat using Guid(d4979c59598795f46a5f04c81831c840) (NativeFormatImporter) -> (Import Result ID: 'd15e33bebe887de5c53ed7c9457dfd85') in 0.0018781 seconds [static dependencies only]. Details - ImportResultOutputID=204c62b188b0abd77f79bac6359623a9 DependenciesID=4677e21e6bfb7e68cdc9bf6c2ed301e2 StaticDependenciesID=993281ae534e0d9d6a2f0ef015e9f3b1 
+Start importing Assets/PostOffice/Materials/Leaf_Light.mat using Guid(f5acab35e16b5134099cb1a38ed6f309) (NativeFormatImporter) -> (Import Result ID: 'ea16f99cd75789958ed02c26257c5975') in 0.0018682 seconds [static dependencies only]. Details - ImportResultOutputID=45bb0b703a21272f25a0dad3cccc62b5 DependenciesID=3724f71a639f82d7ab5879276da2e6da StaticDependenciesID=e44ab4d886a52b1040198257e2295ea3 
+Start importing Assets/PostOffice/Materials/Postal_Teal.mat using Guid(0891747c1e8f76b438bf32efa38ad1d6) (NativeFormatImporter) -> (Import Result ID: '78c7caf60974c23b71e372e6f68d4d8c') in 0.0017317 seconds [static dependencies only]. Details - ImportResultOutputID=f57bee4e13d939813abfb8a3e6006011 DependenciesID=7d2d5f9f42b6fb0c38704c9a59507ed7 StaticDependenciesID=5e4841775d2a152c635b620c9fb234d2 
+Start importing Assets/PostOffice/Materials/Ochre.mat using Guid(c890e09228891fc42a03d14728518420) (NativeFormatImporter) -> (Import Result ID: 'f1a35c1f8415211bc5d3a024ced5000d') in 0.0019036 seconds [static dependencies only]. Details - ImportResultOutputID=09bc328ee611db3889d04fbd6582aa62 DependenciesID=7de18ac24d73d0a1e9e8adf63fd678c5 StaticDependenciesID=32fa7ee0d50f2e07f65a638a88a7df21 
+Start importing Assets/PostOffice/Materials/Postal_Red.mat using Guid(19e2b8abaa216b1488345bc2af105a37) (NativeFormatImporter) -> (Import Result ID: '4c1497ca0a47e8f8ebeb91cd54861e13') in 0.0017836 seconds [static dependencies only]. Details - ImportResultOutputID=820e57e3eab72d7d4d82ba25c7fe879d DependenciesID=4ee5802546c483e79799108847432894 StaticDependenciesID=490e9059135d885b30ee384438ee85ed 
+Start importing Assets/PostOffice/Materials/Terracotta.mat using Guid(f955bf04edb9dc644b3ff4cca7c5c90c) (NativeFormatImporter) -> (Import Result ID: '022e04d116f48b54d7a208fabdcdd932') in 0.0017201 seconds [static dependencies only]. Details - ImportResultOutputID=9873103848f7d70d695d5ac2a2974e45 DependenciesID=623ecf472609f4b893128656b4c2ec71 StaticDependenciesID=75d4f8ba9a7d97340d2e68eb333c15e6 
+Start importing Assets/PostOffice/Materials/Water_Blue.mat using Guid(4a7c06d156517cd45875dd616a594b9e) (NativeFormatImporter) -> (Import Result ID: '08c94c467dc2f7410f002600739e9450') in 0.0018741 seconds [static dependencies only]. Details - ImportResultOutputID=0eda9d5a3d30aedb0b4486743bbcca4e DependenciesID=67f215b085eb6d9eae888cf696df6a45 StaticDependenciesID=dd90376db3b00310b1bc1f5e17064ff2 
+Start importing Assets/PostOffice/Materials/Honey_Wood.mat using Guid(bbd20ead74de1f54f9fda42d894d9ee8) (NativeFormatImporter) -> (Import Result ID: '562a3248b9b6d12e5403a5c1aa28f162') in 0.0029814 seconds [static dependencies only]. Details - ImportResultOutputID=f7802ce1dcc58d313109fbd7cc223202 DependenciesID=a48ad018cc56d773f440f353c01a233b StaticDependenciesID=1c2061f89000e4b0f689b5cb37cee440 
+Start importing Assets/PostOffice/Materials/Ink.mat using Guid(aca4f603743762b4489873bc5e5cd7cf) (NativeFormatImporter) -> (Import Result ID: '6bae4c2afe5df2e67ddc9590678f6a4d') in 0.0017102 seconds [static dependencies only]. Details - ImportResultOutputID=9224423133f30a947cf2d807aec18688 DependenciesID=4a4a9b22fbbb98d74894f9684cc8a6c2 StaticDependenciesID=a98e0077469c622ce4f5032e8ddf0e03 
+Start importing Assets/PostOffice/Materials/Leaf_Green.mat using Guid(ccfad3dff470176438181798170963ef) (NativeFormatImporter) -> (Import Result ID: '10e5c8a2ee249aa47536300022880dbd') in 0.0017481 seconds [static dependencies only]. Details - ImportResultOutputID=fae40c8ad170775218883d12a356fcfe DependenciesID=466e8f5fbb1ee52968a1ce60a64b0bff StaticDependenciesID=acdfae05b74695f3ba7262cf2c121683 
+Start importing Assets/PostOffice/Materials/Graphite.mat using Guid(6d8bc9aca7c9a174e98172d4935055b4) (NativeFormatImporter) -> (Import Result ID: '5f38a1440303c4785d55f4fc2a696375') in 0.0017679 seconds [static dependencies only]. Details - ImportResultOutputID=3bec0afb6c8c94ce31ed61795dae9d5f DependenciesID=2852c365a7a1e0fc0a0779cb20b92ad9 StaticDependenciesID=50cc8ea0a3f0906c67fc7e821b9b9773 
+Start importing Assets/PostOffice/Materials/Cardboard.mat using Guid(3e48c90e048a68c46afc0b0656ebf57a) (NativeFormatImporter) -> (Import Result ID: 'e5843ae802a91876db8a0926c7988857') in 0.0019503 seconds [static dependencies only]. Details - ImportResultOutputID=aace07df9e73ef2e6f92d320a7430c86 DependenciesID=5d59f62cb36693d2fc94944113f8ff1b StaticDependenciesID=bf6063de9dc68d6ddb61ee7b90f68494 
+Start importing Assets/PostOffice/Materials/Computer_Ivory.mat using Guid(fe741000d9ddb7e4c8ed772a2ab6888b) (NativeFormatImporter) -> (Import Result ID: '5d0da78dd2da205351a2f040247789d4') in 0.0016376 seconds [static dependencies only]. Details - ImportResultOutputID=7ee560a2edb402b83bb875d73ac34b55 DependenciesID=8f0e5ccba269b06df2d41a695cf13bb3 StaticDependenciesID=d311ae63338d8894d9526fe86535d7fc 
+Start importing Assets/PostOffice/Materials/Office_Blue.mat using Guid(0f7bb2078cd78ec409a6e502fb7aaba5) (NativeFormatImporter) -> (Import Result ID: '317e09c65fae7b94a01e654c39526fe3') in 0.0016859 seconds [static dependencies only]. Details - ImportResultOutputID=ba36dd778d1a4c6c9f4b26e0b564bc6f DependenciesID=a9499b76d5bb247442f9640d6e6aaca2 StaticDependenciesID=7289d1fdb1e00efcf03f4bd65481cbf3 
+Start importing Assets/PostOffice/Materials/Paper_Cream.mat using Guid(7f1d37086fab22e468b59525d2cd96a2) (NativeFormatImporter) -> (Import Result ID: 'fa176a1ba01d3c1c2ab6279077c64656') in 0.0016518 seconds [static dependencies only]. Details - ImportResultOutputID=7dbb6baf691791e847b2e67e7aca4129 DependenciesID=b464af0b67dbdbf47913c92e0a01ace1 StaticDependenciesID=7e85ac91cb27ffb76983cfc9a5101962 
+Asset Pipeline Refresh (id=92a15bbba3b49b2458e1831b2da7917d): Total: 0.067 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 27 unused Assets / (33.8 KB). Loaded Objects now: 653.
+Memory consumption went from 150.9 MB to 150.9 MB.
+Total: 2.872000 ms (FindLiveObjects: 0.024000 ms CreateObjectMapping: 0.002900 ms MarkObjects: 2.820000 ms  DeleteObjects: 0.024500 ms)
+
+Asset Pipeline Refresh (id=1fd2fe2bddc296b448727752c5e6a700): Total: 0.008 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/PostOffice/Scenes/PostOffice_Interior.unity using Guid(821880dc066fac446a9a3b13c26baf4a) (DefaultImporter) -> (Import Result ID: '11e35617ad6d7c6b858942875d76c9fb') in 0.000946 seconds [static dependencies only]. Details - ImportResultOutputID=8a8ef8664c3dd28c7a111d1b97a80741 DependenciesID=1c1fecb82e972de82803593043db2288 StaticDependenciesID=13edce7b4fa2557f5bbb9f59fa1a6203 
+Asset Pipeline Refresh (id=7a5ff4ba8f236064e80f7de64a980e78): Total: 0.008 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/PostOffice/Materials/CRT_Glass.mat using Guid(32ddc6c638e18ad4eb9e5c4435042bec) (NativeFormatImporter) -> (Import Result ID: '2135806cc765c962b3b7d699307d8206') in 0.0024939 seconds [static dependencies only]. Details - ImportResultOutputID=8452b547c7dda2c5a25ae121234c12e9 DependenciesID=33c646e9c63009046f12588957ff87de StaticDependenciesID=a2486e72a5fd6572fd9d8a6241e11c9c 
+Asset Pipeline Refresh (id=ccc7b3e132481c1458c4f4214dd8548a): Total: 0.010 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Starting new worker id: 0 with log in C:/Shuaikx/GPT_modeling_demo/PostOffice/UnityProject/Logs/AssetImportWorker0.log
+Starting new worker id: 1 with log in C:/Shuaikx/GPT_modeling_demo/PostOffice/UnityProject/Logs/AssetImportWorker1.log
+Worker ready: AssetImportWorker1 1
+Worker ready: AssetImportWorker0 0
+[Worker1] Start importing Assets/PostOffice/Materials/Leaf_Green.mat using Guid(ccfad3dff470176438181798170963ef) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker1] (PreviewImporter)
+[Worker1]  -> (Import Result ID: '4add60a3e39c6aa34031013ce9a69867') in 0.1781245 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dbc80b73b4518890269457a1262dd7ce DependenciesID=bf6c3da9fcc88872a407dea6002ff943 StaticDependenciesID=cde2f10102635a9b8d3ba9c250237657 
+[Worker0] Start importing Assets/PostOffice/Materials using Guid(9581f33da472cbd46ba24ca7b93f8a07) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '6e62ed6c5a2ab0c18d6484ea8368b401') in 0.0042175 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=36b05a04b74bb548a937f563075d73ba DependenciesID=2015d05660d6f8c81706d235c4e6fa02 StaticDependenciesID=ad86426df9abb75b2112717bd996aefc 
+[Worker0] Start importing Assets/PostOffice/Materials/Ink.mat using Guid(aca4f603743762b4489873bc5e5cd7cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: 'c9de403b575fc652523ceb45276ba88b') in 0.1745616 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ee14bc8802f27f357cec9b8d9dc8cb38 DependenciesID=8f27352d0de9fee4e3db88281b908082 StaticDependenciesID=ebc7ae69f816b19e648efc2246b18387 
+[Worker0] Start importing Assets/PostOffice/Materials/Postal_Teal.mat using Guid(0891747c1e8f76b438bf32efa38ad1d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: 'f7903abdb08d0686d195d92d2e91da01') in 0.0056663 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=23d6e329c5a83c91381510d1e8587452 DependenciesID=dedb74c52c36b2455d4663a3829bbd33 StaticDependenciesID=0f13f7b65647de8c6f6198c17b6b94d9 
+[Worker0] Start importing Assets/PostOffice/Materials/Floor_Alternate.mat using Guid(8135f75df8e92d848ba89493f0b7cdb3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '43ec30e72c080d4fb4a96ce623444fb3') in 0.0050628 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d5440c25233bc2b9dc22f8d7a43e8b02 DependenciesID=26b8a182b1615b17368136f60fcdc92b StaticDependenciesID=13fe171832966f8181c9016aa99e9053 
+[Worker0] Start importing Assets/PostOffice/Materials/Brushed_Metal.mat using Guid(81b789173ccaa1642b97249a9e43e5d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: 'd2a3c02ce8d8a7ab360cb4d0972a0020') in 0.0052661 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1433fa2f148fe2c63f4481906f5d4764 DependenciesID=e2c3f3b92581b55be58cd228769bcb67 StaticDependenciesID=6207892f29cddfc4b647cb5c5c596f77 
+[Worker0] Start importing Assets/PostOffice/Materials/Floor_Sand.mat using Guid(f01834133ab08e84fb64238c319acd9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '7d06af17ce247cbc193c49092e7e48cf') in 0.0054061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c7737e794ef8390ce5218ee3fab34a16 DependenciesID=9ff4b56b4f427d5066294678a6730266 StaticDependenciesID=f93b73cead78c5002bd5730d7ce3258b 
+[Worker0] Start importing Assets/PostOffice/Materials/Paper_Cream.mat using Guid(7f1d37086fab22e468b59525d2cd96a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '27e0602b4246eaf4247780e8bfe34d33') in 0.0053146 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bf2cd2c2cc028b23e290cf5cbf0568f0 DependenciesID=6ecfec0496b01fd0cd1ddddddbaea0ec StaticDependenciesID=630746c7661ebff68d7c7c1e94815ba3 
+[Worker0] Start importing Assets/PostOffice/Materials/Terracotta.mat using Guid(f955bf04edb9dc644b3ff4cca7c5c90c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: 'b59919350d222bc5220c9ee1af740bbc') in 0.0056475 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7b23d8d05eb724536cd7dab71a457232 DependenciesID=0c7054cb3711fc6b6e694d08a3000d13 StaticDependenciesID=df18ac6d6274405d0f2757b7704e0f6d 
+[Worker0] Start importing Assets/PostOffice/Scenes/PostOffice_Interior.unity using Guid(821880dc066fac446a9a3b13c26baf4a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: 'f89f428e873c9974de6be93edff19db3') in 0.0004772 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=baabb5cbf81e9bfd701a80e154aaa884 DependenciesID=fc1c9d8abbb95ac88492a23d3bcb4f91 StaticDependenciesID=4928ac4bb585f18e490069389e4d8b00 
+[Worker0] Start importing Assets/PostOffice/Materials/Computer_Ivory.mat using Guid(fe741000d9ddb7e4c8ed772a2ab6888b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '838ac5a8292185c7ea09e761195d7011') in 0.0058333 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cdb89660eb6e1816ac2ad4524abcf58f DependenciesID=cb885681c625ff19fc82acfcc7b16207 StaticDependenciesID=d49e854fd351633ae0618a052a42fd83 
+[Worker0] Start importing Assets/PostOffice/Materials/CRT_Glass.mat using Guid(32ddc6c638e18ad4eb9e5c4435042bec) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: 'adfc456f777bbb22fdc1dda76e76aad9') in 0.0060378 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e1c88f705144c3bb2631f8f27e40c318 DependenciesID=2b6b6346b6269b63bfcd8d2d7e85ccad StaticDependenciesID=9e66d519bab3cb982c389f9f25fbd92d 
+[Worker0] Start importing Assets/PostOffice/Scenes using Guid(ae2febe5f4d6a754f8ede3ed4bd59b5d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: 'dcc7657f1e647cc6ae400574374ce49f') in 0.0002913 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fd74311c2d363d395126b416b8b8bb49 DependenciesID=e798b2e96a5755d781f611049d4573a9 StaticDependenciesID=7ddbc27b4fee5716745d5d1e1696e9eb 
+[Worker0] Start importing Assets/PostOffice/Materials/Graphite.mat using Guid(6d8bc9aca7c9a174e98172d4935055b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '1cbafe574b86dd6ce737305147737038') in 0.0061893 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dfbcb7b4ef0deee7bbae190221218ff8 DependenciesID=64b30d7205bd57adb71137b16c7cb3c4 StaticDependenciesID=1ba7a071bcf0a72182939408d77a5b86 
+[Worker0] Start importing Assets/PostOffice/Materials/Wood_Edge.mat using Guid(233832eaaba9f0543ac115102c056ee6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: 'dfbfc968e43609d22961e02b55bd9c63') in 0.0057426 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=386e6d51c3324cc43c0ead1e5ddc94c2 DependenciesID=acdb6eddc096b28cbd67fd0580dd0f1f StaticDependenciesID=ff5675e24cbe46960a7406fb9d9d1382 
+[Worker0] Start importing Assets/PostOffice/Models using Guid(bf22a68947a3cb04abdde904a095aa17) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: 'dac5490e2d0ba5d043716e2cb5b57a3d') in 0.0003341 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9fdc3edc37cfb1e17d9cb180407664fb DependenciesID=2880f97ec2476cd098553f87cd32d8bd StaticDependenciesID=f449d3dc5aff727809157151787cef01 
+[Worker0] Start importing Assets/PostOffice/Materials/Packing_Tape.mat using Guid(c02e76d200b72a3419d5b972bd9aaa96) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: 'fc3d618fb2d5e4a007985892c472a328') in 0.0054142 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ce8feb9b45743aae618f2d490f9190d8 DependenciesID=90ff1ba7aa8cc707899337f8dce3f24c StaticDependenciesID=d5033c7a2e138e5473e0742a401448a2 
+[Worker0] Start importing Assets/PostOffice/Materials/Office_Blue.mat using Guid(0f7bb2078cd78ec409a6e502fb7aaba5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '6e93ba23917aacb17ccf397ae9d950bf') in 0.0058205 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b6fd07657c86b302fae8b7f3712bd0f7 DependenciesID=0a5871c28c464e2d76420617fd67a4a0 StaticDependenciesID=596f0ff49b6acaff8a5a2a1f031291d9 
+[Worker0] Start importing Assets/PostOffice/Prefabs/PostOffice_Interior.prefab using Guid(553cc83354f4a1a49a90a99597ae5211) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '952700ab1c7c02d2b9ff1f6b360df7ad') in 0.0709372 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3a22af7087f95b8ae02d637fe40ff3e7 DependenciesID=9f8eea877eff0d8f7e140f01025fb779 StaticDependenciesID=98ed7a5213b54529b97f9baa97da3bd5 
+[Worker0] Start importing Assets/PostOffice/Materials/Cream_Trim.mat using Guid(d4979c59598795f46a5f04c81831c840) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '11f0553ab791644923f6712932ba81f0') in 0.0080857 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1b1c94380c69ee2046271e6db91ea794 DependenciesID=8d30e56df7a7b8460b650506281bc45d StaticDependenciesID=11befb79f578bc547fd8f0843742481a 
+[Worker0] Start importing Assets/PostOffice/Materials/Ochre.mat using Guid(c890e09228891fc42a03d14728518420) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: 'd6f72673ec754531043dd587f801a311') in 0.0056658 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d481a17f18a9a7ea69d4a286217d84b3 DependenciesID=870d24d935d48ec01313a0ee21799bd6 StaticDependenciesID=33acb1ef02d2c1a6cc2ae1b061c5c344 
+[Worker0] Start importing Assets/PostOffice/Prefabs using Guid(f04d47e6c6b10c341be688da6f2993c3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '9bac75abe478b8c4b5ca6ee4d078060e') in 0.0003081 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7a983ef2aea99012e8bc03514e59fd7c DependenciesID=4e8bfed1e7081311ca0a1f3f5b984711 StaticDependenciesID=5c4897e4c911dfc939a194baeb38c865 
+[Worker0] Start importing Assets/PostOffice/Materials/Warm_Plaster.mat using Guid(b2854f623816a274eabd70e305a949ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '83dae2c705aa68a3724a91aa69161ee8') in 0.0052935 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=732e7b7d2177d61d0f3364ee9217f460 DependenciesID=9eae4c0d77c43b994e040e5c53ccac5a StaticDependenciesID=8f5b9003179ebf3519c860aa5151bf02 
+[Worker0] Start importing Assets/PostOffice/materials.json using Guid(e463f2b3cdec7144cb2e883c3271d26b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: 'f05583ea7f273b69c7135e3471fdddf7') in 0.0007198 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b44bda68f97cb3926f2d0f07fda14d4b DependenciesID=6cb50ef3e4c74d8248ad921529e4f7be StaticDependenciesID=d27a5d78feeeaf82e83ab64d911a0304 
+[Worker0] Start importing Assets/PostOffice using Guid(976fddb1f59b71d42b53bbcaba9607ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '140e0c669e7b4e3ca77e089cbee48323') in 0.0002707 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d56920dd2a495c5d74715b3adc9ff16c DependenciesID=50435bc9a10b12c9bab3a30aa97465f4 StaticDependenciesID=0b60a1d18c8052da45870b1d5b1ed32c 
+[Worker0] Start importing Assets/PostOffice/Materials/Honey_Wood.mat using Guid(bbd20ead74de1f54f9fda42d894d9ee8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: 'bd76aa166f5d0b97ddf6f0f74f672547') in 0.0055492 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4076074244ae8307243c6831b6946676 DependenciesID=e049061ce59ae4767b22231626ba42e6 StaticDependenciesID=11de45976d98e7e4fbc1928decae5565 
+[Worker0] Start importing Assets/PostOffice/Materials/Leaf_Light.mat using Guid(f5acab35e16b5134099cb1a38ed6f309) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: 'd572ca186c733b97e0ce90df586baa98') in 0.0055854 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bbbb5b7cf4c31e9f997fde3d4e9fa33a DependenciesID=4cad858f2be65690af950054d3ef0179 StaticDependenciesID=bffd4ff9bae4848afe695e0c6a9daf23 
+[Worker0] Start importing Assets/PostOffice/Materials/Paper_White.mat using Guid(e2d6dcc5845931c48b6f799a16ac6edd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '9dde7c2a716b97109fcc5340262a38b8') in 0.0051204 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b552287a6ea1e3a9f37a8bef37dcb8de DependenciesID=9003e5ab5b2a61fbe09e0a96ad4f9f69 StaticDependenciesID=7d253a5ab6bee8d81707251906a30d0b 
+[Worker0] Start importing Assets/PostOffice/Materials/Water_Blue.mat using Guid(4a7c06d156517cd45875dd616a594b9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '6bd1db6fc1e02bd9b8e0928d19e58373') in 0.005134 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e40602ce7a769d9c99cc9e14cb9f075 DependenciesID=26ebc7d953476f4c90409b89617c244e StaticDependenciesID=3f10167738a29bd2cec3d9cc33d8cea1 
+[Worker0] Start importing Assets/PostOffice/Materials/Cardboard.mat using Guid(3e48c90e048a68c46afc0b0656ebf57a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '5c35a650e17c84827512d4b88a2db06b') in 0.0053399 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d1c2b925d6afaaeb259f004f7bbfafed DependenciesID=dfc830094862db1aaf7ed65c306e9a90 StaticDependenciesID=abafa3918a87421182ade103cba1635a 
+[Worker0] Start importing Assets/PostOffice/Materials/Note_Pink.mat using Guid(615ee2c428841ec4eaa8abb636167a54) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '715fa6a9333629f0e1501dda24199523') in 0.005306 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=34f37636ef7c0a0b189b47ef2e3b4a55 DependenciesID=6a0004b8fc186f05f33d2a67de6ea2c6 StaticDependenciesID=b30846a48a3e73dfafad93538cd0cdc3 
+[Worker0] Start importing Assets/PostOffice/Materials/Postal_Red.mat using Guid(19e2b8abaa216b1488345bc2af105a37) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '7c654ed9777d28348d61c9c9b689b505') in 0.0056645 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6676e7bb59d69a163ce2afa659686e67 DependenciesID=3a4a726330caf4460ed0fe1acf89cd5f StaticDependenciesID=5d385843a627bb4b9ca0a3c2922d0352 
+[Worker0] Start importing Assets/PostOffice/Models/PostOffice_Interior.fbx using Guid(4b5fc380f861e144e85ae63dd67d8171) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '3a1346f3d4209ddc0e03ff687aa97c6d') in 1.7909236 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ab0800e88e8c1c415185972a2f9ad889 DependenciesID=6c5ac5c5cdd17e5ff373251d147aed94 StaticDependenciesID=ff5d1ee89632013de163c26a7864b3bd 
+[Worker0] Start importing Assets/PostOffice/Materials/Base_Dark.mat using Guid(a07d8a404ce60f14784dda63bb4ad2a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) 
+[Worker0] (PreviewImporter)
+[Worker0]  -> (Import Result ID: '2b203c6672a693354077e7bbfadca71a') in 0.0080918 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=37b7b4b06146cad4ed2a2d70cbb2df87 DependenciesID=547f33524a8406ec12d32e61614c3e0d StaticDependenciesID=5d52be013cb9227aa21271d6fb0d0587 
+POST_OFFICE_UNITY_VALIDATION_PASSED (8.44, 4.47, 6.59)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildPostOffice:Build () (at Assets/Editor/BuildPostOffice.cs:71)
+
+(Filename: Assets/Editor/BuildPostOffice.cs Line: 71)
+
+Killing ADB server in 2.0892285 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-kshuai-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-kshuai channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1789504431363,"processId":50500,"allocatedMemory":10832944,"memoryLabels":[{"Default":171581},{"Permanent":15276},{"NewDelete":98787},{"Thread":4230344},{"Manager":50277},{"VertexData":632},{"Geometry":816},{"Texture":24},{"Shader":832250},{"Material":24},{"GfxDevice":55753},{"Animation":392},{"Audio":3008},{"FreeType":8},{"FontEngine":736},{"Physics":2090},{"Physics2D":16},{"Serialization":952},{"Input":9880},{"JobScheduler":33024},{"TextLib":216},{"Mono":32},{"ScriptingNativeRuntime":155052},{"BaseObject":1620432},{"Resource":1184},{"Renderer":3008},{"Transform":4685},{"File":18634},{"WebCam":616},{"Culling":32},{"Terrain":11394},{"Wind":24},{"STL":40},{"String":19816},{"StaticString":6718},{"Utility":2675494},{"Curl":2478},{"PoolAlloc":2072},{"AI":80},{"TypeTree":18045},{"ScriptManager":448},{"RuntimeInitializeOnLoadManager":64},{"SpriteAtlas":120},{"GI":7792},{"Director":8320},{"CloudService":9104},{"WebRequest":808},{"VR":48050},{"SceneManager":504},{"Video":64},{"LazyScriptCache":32},{"Camera":17},{"Secure":2113},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":640},{"Hierarchy":608},{"CoreStats":13032},{"Identifiers":12960},{"Gui":128},{"EditorUtility":88971},{"VersionControl":4},{"Undo":931},{"AssetDatabase":189416},{"EditorGi":328},{"UnityConnect":37753},{"Upm":1912},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":262},{"ProfilerEditor":9746},{"CoreBusinessMetrics":2911},{"Windowing":456},{"Licensing":776},{"AssetReference":32},{"IPCStream":32}]}

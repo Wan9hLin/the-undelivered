@@ -1,0 +1,76 @@
+{
+  "scene": "Assets/Scenes/PostOffice.unity",
+  "playing": true,
+  "fov": 65,
+  "cameraAspect": 2.10382152,
+  "poses": [
+    {
+      "name": "SeatPose",
+      "position": [
+        -1.37,
+        1.854,
+        4.106
+      ],
+      "rotation": [
+        20,
+        180,
+        0
+      ]
+    },
+    {
+      "name": "DoorView",
+      "position": [
+        -1.37,
+        1.854,
+        4.106
+      ],
+      "rotation": [
+        0,
+        202.245575,
+        0
+      ]
+    },
+    {
+      "name": "FinalStampView",
+      "position": [
+        -1.37,
+        1.854,
+        4.106
+      ],
+      "rotation": [
+        20,
+        180,
+        0
+      ]
+    }
+  ],
+  "crane": {
+    "name": "Paper Crane Table",
+    "position": [
+      -0.68,
+      0.825,
+      3.02
+    ],
+    "activeEditor": false
+  },
+  "lights": [
+    {
+      "name": "Directional Light",
+      "intensity": 10,
+      "color": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Point Light",
+      "intensity": 1.88,
+      "color": [
+        1,
+        0.757990658,
+        0.430817544
+      ]
+    }
+  ]
+}

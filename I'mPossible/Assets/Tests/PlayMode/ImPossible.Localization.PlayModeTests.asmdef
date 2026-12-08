@@ -1,0 +1,17 @@
+{
+  "name": "ImPossible.Localization.PlayModeTests",
+  "rootNamespace": "ImPossible.Localization.Tests",
+  "references": [
+    "ImPossible.Localization",
+    "Unity.TextMeshPro"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,1721 @@
+{
+  "coordinate_system": "Blender metres; Z up. FBX files are exported for Unity Y up.",
+  "instances": [
+    {
+      "name": "Window_1",
+      "asset": "Arched_Window",
+      "position_xyz_m": [
+        -6.94,
+        -1.72,
+        0.0
+      ],
+      "rotation_z_degrees": 90.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Window_2",
+      "asset": "Arched_Window",
+      "position_xyz_m": [
+        -6.94,
+        2.29,
+        0.0
+      ],
+      "rotation_z_degrees": 90.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Staff_Only_Door",
+      "asset": "Staff_Door",
+      "position_xyz_m": [
+        5.55,
+        4.94,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Sorting_Bay_01",
+      "asset": "Sorting_Shelf_Bay",
+      "position_xyz_m": [
+        -2.0,
+        4.61,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Cubby_Mail_1_1",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        -2.12,
+        4.54,
+        0.45
+      ],
+      "rotation_z_degrees": -2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_1_2",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        -2.04,
+        4.54,
+        0.87
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Parcel",
+      "asset": "Parcel_2",
+      "position_xyz_m": [
+        -1.84,
+        4.64,
+        0.85
+      ],
+      "rotation_z_degrees": 5.72958,
+      "uniform_scale": 0.45
+    },
+    {
+      "name": "Cubby_Mail_1_3",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        -2.12,
+        4.54,
+        1.29
+      ],
+      "rotation_z_degrees": 2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_1_4",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        -2.04,
+        4.54,
+        1.71
+      ],
+      "rotation_z_degrees": -2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Parcel.001",
+      "asset": "Parcel_1",
+      "position_xyz_m": [
+        -1.84,
+        4.64,
+        1.69
+      ],
+      "rotation_z_degrees": 5.72958,
+      "uniform_scale": 0.45
+    },
+    {
+      "name": "Cubby_Mail_1_5",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        -2.12,
+        4.54,
+        2.13
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Sorting_Bay_02",
+      "asset": "Sorting_Shelf_Bay",
+      "position_xyz_m": [
+        -1.21,
+        4.61,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Cubby_Mail_2_1",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        -1.33,
+        4.54,
+        0.45
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Colored_Mail",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        -1.05,
+        4.64,
+        0.43
+      ],
+      "rotation_z_degrees": 3.43775,
+      "uniform_scale": 0.48
+    },
+    {
+      "name": "Cubby_Mail_2_2",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        -1.25,
+        4.54,
+        0.87
+      ],
+      "rotation_z_degrees": 2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_2_3",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        -1.33,
+        4.54,
+        1.29
+      ],
+      "rotation_z_degrees": -2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Colored_Mail.001",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        -1.05,
+        4.64,
+        1.27
+      ],
+      "rotation_z_degrees": 3.43775,
+      "uniform_scale": 0.48
+    },
+    {
+      "name": "Cubby_Mail_2_4",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        -1.25,
+        4.54,
+        1.71
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_2_5",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        -1.33,
+        4.54,
+        2.13
+      ],
+      "rotation_z_degrees": 2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Colored_Mail.002",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        -1.05,
+        4.64,
+        2.11
+      ],
+      "rotation_z_degrees": 3.43775,
+      "uniform_scale": 0.48
+    },
+    {
+      "name": "Sorting_Bay_03",
+      "asset": "Sorting_Shelf_Bay",
+      "position_xyz_m": [
+        -0.42,
+        4.61,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Cubby_Mail_3_1",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        -0.54,
+        4.54,
+        0.45
+      ],
+      "rotation_z_degrees": 2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_3_2",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        -0.46,
+        4.54,
+        0.87
+      ],
+      "rotation_z_degrees": -2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Parcel.002",
+      "asset": "Parcel_1",
+      "position_xyz_m": [
+        -0.26,
+        4.64,
+        0.85
+      ],
+      "rotation_z_degrees": 5.72958,
+      "uniform_scale": 0.45
+    },
+    {
+      "name": "Cubby_Mail_3_3",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        -0.54,
+        4.54,
+        1.29
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_3_4",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        -0.46,
+        4.54,
+        1.71
+      ],
+      "rotation_z_degrees": 2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Parcel.003",
+      "asset": "Parcel_3",
+      "position_xyz_m": [
+        -0.26,
+        4.64,
+        1.69
+      ],
+      "rotation_z_degrees": 5.72958,
+      "uniform_scale": 0.45
+    },
+    {
+      "name": "Sorting_Bay_04",
+      "asset": "Sorting_Shelf_Bay",
+      "position_xyz_m": [
+        0.37,
+        4.61,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Cubby_Mail_4_1",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        0.25,
+        4.54,
+        0.45
+      ],
+      "rotation_z_degrees": -2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_4_2",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        0.33,
+        4.54,
+        0.87
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_4_3",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        0.25,
+        4.54,
+        1.29
+      ],
+      "rotation_z_degrees": 2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_4_4",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        0.33,
+        4.54,
+        1.71
+      ],
+      "rotation_z_degrees": -2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_4_5",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        0.25,
+        4.54,
+        2.13
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Sorting_Bay_05",
+      "asset": "Sorting_Shelf_Bay",
+      "position_xyz_m": [
+        1.16,
+        4.61,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Cubby_Mail_5_1",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        1.04,
+        4.54,
+        0.45
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Colored_Mail.003",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        1.32,
+        4.64,
+        0.43
+      ],
+      "rotation_z_degrees": 3.43775,
+      "uniform_scale": 0.48
+    },
+    {
+      "name": "Cubby_Mail_5_2",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        1.12,
+        4.54,
+        0.87
+      ],
+      "rotation_z_degrees": 2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Parcel.004",
+      "asset": "Parcel_3",
+      "position_xyz_m": [
+        1.32,
+        4.64,
+        0.85
+      ],
+      "rotation_z_degrees": 5.72958,
+      "uniform_scale": 0.45
+    },
+    {
+      "name": "Cubby_Mail_5_3",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        1.04,
+        4.54,
+        1.29
+      ],
+      "rotation_z_degrees": -2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Colored_Mail.004",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        1.32,
+        4.64,
+        1.27
+      ],
+      "rotation_z_degrees": 3.43775,
+      "uniform_scale": 0.48
+    },
+    {
+      "name": "Cubby_Mail_5_4",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        1.12,
+        4.54,
+        1.71
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Parcel.005",
+      "asset": "Parcel_2",
+      "position_xyz_m": [
+        1.32,
+        4.64,
+        1.69
+      ],
+      "rotation_z_degrees": 5.72958,
+      "uniform_scale": 0.45
+    },
+    {
+      "name": "Cubby_Mail_5_5",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        1.04,
+        4.54,
+        2.13
+      ],
+      "rotation_z_degrees": 2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Colored_Mail.005",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        1.32,
+        4.64,
+        2.11
+      ],
+      "rotation_z_degrees": 3.43775,
+      "uniform_scale": 0.48
+    },
+    {
+      "name": "Sorting_Bay_06",
+      "asset": "Sorting_Shelf_Bay",
+      "position_xyz_m": [
+        1.95,
+        4.61,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Cubby_Mail_6_1",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        1.83,
+        4.54,
+        0.45
+      ],
+      "rotation_z_degrees": 2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_6_2",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        1.91,
+        4.54,
+        0.87
+      ],
+      "rotation_z_degrees": -2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_6_3",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        1.83,
+        4.54,
+        1.29
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_6_4",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        1.91,
+        4.54,
+        1.71
+      ],
+      "rotation_z_degrees": 2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_6_5",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        1.83,
+        4.54,
+        2.13
+      ],
+      "rotation_z_degrees": -2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Sorting_Bay_07",
+      "asset": "Sorting_Shelf_Bay",
+      "position_xyz_m": [
+        2.74,
+        4.61,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Cubby_Mail_7_1",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        2.62,
+        4.54,
+        0.45
+      ],
+      "rotation_z_degrees": -2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_7_2",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        2.7,
+        4.54,
+        0.87
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Parcel.006",
+      "asset": "Parcel_2",
+      "position_xyz_m": [
+        2.9,
+        4.64,
+        0.85
+      ],
+      "rotation_z_degrees": 5.72958,
+      "uniform_scale": 0.45
+    },
+    {
+      "name": "Cubby_Mail_7_3",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        2.62,
+        4.54,
+        1.29
+      ],
+      "rotation_z_degrees": 2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_7_4",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        2.7,
+        4.54,
+        1.71
+      ],
+      "rotation_z_degrees": -2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Parcel.007",
+      "asset": "Parcel_1",
+      "position_xyz_m": [
+        2.9,
+        4.64,
+        1.69
+      ],
+      "rotation_z_degrees": 5.72958,
+      "uniform_scale": 0.45
+    },
+    {
+      "name": "Sorting_Bay_08",
+      "asset": "Sorting_Shelf_Bay",
+      "position_xyz_m": [
+        3.53,
+        4.61,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Cubby_Mail_8_1",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        3.41,
+        4.54,
+        0.45
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Colored_Mail.006",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        3.69,
+        4.64,
+        0.43
+      ],
+      "rotation_z_degrees": 3.43775,
+      "uniform_scale": 0.48
+    },
+    {
+      "name": "Cubby_Mail_8_2",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        3.49,
+        4.54,
+        0.87
+      ],
+      "rotation_z_degrees": 2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_8_3",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        3.41,
+        4.54,
+        1.29
+      ],
+      "rotation_z_degrees": -2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Colored_Mail.007",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        3.69,
+        4.64,
+        1.27
+      ],
+      "rotation_z_degrees": 3.43775,
+      "uniform_scale": 0.48
+    },
+    {
+      "name": "Cubby_Mail_8_4",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        3.49,
+        4.54,
+        1.71
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Mail_8_5",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        3.41,
+        4.54,
+        2.13
+      ],
+      "rotation_z_degrees": 2.29183,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Cubby_Colored_Mail.008",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        3.69,
+        4.64,
+        2.11
+      ],
+      "rotation_z_degrees": 3.43775,
+      "uniform_scale": 0.48
+    },
+    {
+      "name": "Parcel_1",
+      "asset": "Parcel_1",
+      "position_xyz_m": [
+        -1.35,
+        4.56,
+        2.83
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Parcel_2",
+      "asset": "Parcel_2",
+      "position_xyz_m": [
+        0.2,
+        4.56,
+        2.83
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Parcel_3",
+      "asset": "Parcel_3",
+      "position_xyz_m": [
+        1.35,
+        4.56,
+        2.83
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.1
+    },
+    {
+      "name": "Parcel_2.001",
+      "asset": "Parcel_2",
+      "position_xyz_m": [
+        3.5,
+        4.56,
+        2.83
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.75
+    },
+    {
+      "name": "Globe",
+      "asset": "Globe",
+      "position_xyz_m": [
+        2.75,
+        4.5,
+        2.82
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Plant_1",
+      "asset": "Plant_1",
+      "position_xyz_m": [
+        -1.9,
+        4.58,
+        2.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.78
+    },
+    {
+      "name": "Filing_Cabinet_Tall",
+      "asset": "Filing_Cabinet_Tall",
+      "position_xyz_m": [
+        -5.15,
+        3.92,
+        0.0
+      ],
+      "rotation_z_degrees": 1.71887,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Filing_Cabinet_Short",
+      "asset": "Filing_Cabinet_Short",
+      "position_xyz_m": [
+        -4.3,
+        3.86,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Narrow_Bookcase",
+      "asset": "Narrow_Bookcase",
+      "position_xyz_m": [
+        -5.95,
+        2.02,
+        0.0
+      ],
+      "rotation_z_degrees": 90.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Plant_2",
+      "asset": "Plant_2",
+      "position_xyz_m": [
+        -5.94,
+        2.02,
+        1.55
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.77
+    },
+    {
+      "name": "Plant_2.001",
+      "asset": "Plant_2",
+      "position_xyz_m": [
+        -5.4,
+        4.57,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Plant_1.001",
+      "asset": "Plant_1",
+      "position_xyz_m": [
+        -6.0,
+        -1.73,
+        0.76
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.83
+    },
+    {
+      "name": "Plant_1.002",
+      "asset": "Plant_1",
+      "position_xyz_m": [
+        -6.0,
+        2.3,
+        0.76
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.83
+    },
+    {
+      "name": "Mountain_Poster_Quad",
+      "asset": "Poster_1",
+      "position_xyz_m": [
+        -6.93,
+        0.48,
+        1.18
+      ],
+      "rotation_z_degrees": 90.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Map_Poster_Quad",
+      "asset": "Poster_2",
+      "position_xyz_m": [
+        -6.93,
+        -4.02,
+        1.22
+      ],
+      "rotation_z_degrees": 90.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Service_Cart",
+      "asset": "Service_Cart",
+      "position_xyz_m": [
+        -1.15,
+        0.66,
+        0.0
+      ],
+      "rotation_z_degrees": 8.59437,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Mail_Stack_1",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        -1.38,
+        0.48,
+        0.88
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.89
+    },
+    {
+      "name": "Mail_Stack_2",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        -0.92,
+        0.73,
+        0.88
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.78
+    },
+    {
+      "name": "Parcel_3.001",
+      "asset": "Parcel_3",
+      "position_xyz_m": [
+        -1.33,
+        0.55,
+        0.9
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.65
+    },
+    {
+      "name": "Parcel_1.001",
+      "asset": "Parcel_1",
+      "position_xyz_m": [
+        -0.87,
+        0.48,
+        0.2
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.65
+    },
+    {
+      "name": "Ladder",
+      "asset": "Ladder",
+      "position_xyz_m": [
+        3.62,
+        3.54,
+        0.0
+      ],
+      "rotation_z_degrees": -8.59437,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Filing_Cabinet_Tall.001",
+      "asset": "Filing_Cabinet_Tall",
+      "position_xyz_m": [
+        5.09,
+        3.22,
+        0.0
+      ],
+      "rotation_z_degrees": 1.71887,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Parcel_1.002",
+      "asset": "Parcel_1",
+      "position_xyz_m": [
+        5.1,
+        3.2,
+        2.22
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.86
+    },
+    {
+      "name": "Parcel_2.002",
+      "asset": "Parcel_2",
+      "position_xyz_m": [
+        4.65,
+        4.65,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.77
+    },
+    {
+      "name": "Printed_Face_Wall_Clock",
+      "asset": "Wall_Clock",
+      "position_xyz_m": [
+        4.57,
+        4.82,
+        2.66
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.17
+    },
+    {
+      "name": "Coat_Rack",
+      "asset": "Coat_Rack",
+      "position_xyz_m": [
+        6.48,
+        2.0,
+        0.0
+      ],
+      "rotation_z_degrees": 8.59437,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Parcel_3.002",
+      "asset": "Parcel_3",
+      "position_xyz_m": [
+        6.48,
+        1.08,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.05
+    },
+    {
+      "name": "Notice_Board_Quad",
+      "asset": "Poster_3",
+      "position_xyz_m": [
+        5.77,
+        -2.15,
+        1.48
+      ],
+      "rotation_z_degrees": 90.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Main_Service_Desk",
+      "asset": "Desk_Large",
+      "position_xyz_m": [
+        0.25,
+        -3.28,
+        0.0
+      ],
+      "rotation_z_degrees": 1.14592,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Office_Chair",
+      "asset": "Office_Chair",
+      "position_xyz_m": [
+        -0.55,
+        -4.65,
+        0.0
+      ],
+      "rotation_z_degrees": 6.87549,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Desk_Lamp",
+      "asset": "Desk_Lamp",
+      "position_xyz_m": [
+        1.4,
+        -2.98,
+        0.81
+      ],
+      "rotation_z_degrees": -11.45916,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Stamp_Set",
+      "asset": "Stamp_Set",
+      "position_xyz_m": [
+        0.52,
+        -3.02,
+        0.81
+      ],
+      "rotation_z_degrees": 8.59437,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Pen_Cup",
+      "asset": "Pen_Cup",
+      "position_xyz_m": [
+        -0.62,
+        -3.07,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Coffee_Cup",
+      "asset": "Coffee_Cup",
+      "position_xyz_m": [
+        -1.02,
+        -3.33,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.9
+    },
+    {
+      "name": "Mail_Stack_1.001",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        -1.17,
+        -3.96,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.95
+    },
+    {
+      "name": "Mail_Stack_3",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        1.23,
+        -3.98,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Mail_Stack_2.001",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        0.86,
+        -3.74,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.7
+    },
+    {
+      "name": "Book_Stack",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        1.48,
+        -3.52,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.67
+    },
+    {
+      "name": "Envelope_2",
+      "asset": "Envelope_2",
+      "position_xyz_m": [
+        -0.05,
+        -3.57,
+        0.815
+      ],
+      "rotation_z_degrees": 8.59437,
+      "uniform_scale": 1.2
+    },
+    {
+      "name": "Sorting_Bin_Deliver",
+      "asset": "Bin_Deliver",
+      "position_xyz_m": [
+        -1.15,
+        -2.89,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Sorting_Bin_Hold",
+      "asset": "Bin_Hold",
+      "position_xyz_m": [
+        -0.4,
+        -2.89,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Sorting_Bin_Return",
+      "asset": "Bin_Return",
+      "position_xyz_m": [
+        0.35,
+        -2.89,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Sorting_Bin_Close",
+      "asset": "Bin_Close",
+      "position_xyz_m": [
+        1.1,
+        -2.89,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Wastebasket",
+      "asset": "Wastebasket",
+      "position_xyz_m": [
+        1.72,
+        -4.17,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.88
+    },
+    {
+      "name": "Left_Desk_Front",
+      "asset": "Desk_Small",
+      "position_xyz_m": [
+        -4.91,
+        -0.2,
+        0.0
+      ],
+      "rotation_z_degrees": 90.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Office_Chair.001",
+      "asset": "Office_Chair",
+      "position_xyz_m": [
+        -4.67,
+        -1.43,
+        0.0
+      ],
+      "rotation_z_degrees": -24.06423,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Desk_Lamp.001",
+      "asset": "Desk_Lamp",
+      "position_xyz_m": [
+        -5.0,
+        0.5,
+        0.81
+      ],
+      "rotation_z_degrees": 31.51268,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Mail_Stack_2.002",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        -5.26,
+        -0.34,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.82
+    },
+    {
+      "name": "Mail_Stack_1.002",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        -5.39,
+        0.01,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.63
+    },
+    {
+      "name": "Mail_Stack_3.001",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        -4.76,
+        0.18,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Envelope_1",
+      "asset": "Envelope_1",
+      "position_xyz_m": [
+        -4.39,
+        -0.31,
+        0.81
+      ],
+      "rotation_z_degrees": -11.45916,
+      "uniform_scale": 1.16
+    },
+    {
+      "name": "Book_Stack.001",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        -5.47,
+        0.29,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.84
+    },
+    {
+      "name": "Plant_1.003",
+      "asset": "Plant_1",
+      "position_xyz_m": [
+        -6.18,
+        -3.74,
+        0.72
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Narrow_Bookcase.001",
+      "asset": "Narrow_Bookcase",
+      "position_xyz_m": [
+        -6.26,
+        -3.64,
+        0.0
+      ],
+      "rotation_z_degrees": 90.0,
+      "uniform_scale": 0.88
+    },
+    {
+      "name": "Left_Desk_Back",
+      "asset": "Desk_Small",
+      "position_xyz_m": [
+        -4.36,
+        1.75,
+        0.0
+      ],
+      "rotation_z_degrees": 2.86479,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Desk_Lamp.002",
+      "asset": "Desk_Lamp",
+      "position_xyz_m": [
+        -4.96,
+        1.93,
+        0.81
+      ],
+      "rotation_z_degrees": 40.10704,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Mail_Stack_1.003",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        -4.12,
+        1.73,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.84
+    },
+    {
+      "name": "Mail_Stack_3.002",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        -4.35,
+        2.05,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.58
+    },
+    {
+      "name": "Mail_Stack_2.003",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        -3.93,
+        2.01,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.61
+    },
+    {
+      "name": "Book_Stack.002",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        -4.05,
+        1.46,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.73
+    },
+    {
+      "name": "Parcel_3.003",
+      "asset": "Parcel_3",
+      "position_xyz_m": [
+        -3.67,
+        2.05,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.86
+    },
+    {
+      "name": "Plant_1.004",
+      "asset": "Plant_1",
+      "position_xyz_m": [
+        -5.05,
+        2.33,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.82
+    },
+    {
+      "name": "Right_Packing_Table",
+      "asset": "Desk_Small",
+      "position_xyz_m": [
+        4.58,
+        -0.93,
+        0.0
+      ],
+      "rotation_z_degrees": -2.86479,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Wood_Stool",
+      "asset": "Wood_Stool",
+      "position_xyz_m": [
+        5.25,
+        -1.58,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Mail_Stack_2.004",
+      "asset": "Mail_Stack_2",
+      "position_xyz_m": [
+        4.46,
+        -0.7,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Mail_Stack_1.004",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        4.92,
+        -1.0,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.76
+    },
+    {
+      "name": "Mail_Stack_3.003",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        4.79,
+        -0.51,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.69
+    },
+    {
+      "name": "Book_Stack.003",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        4.07,
+        -0.81,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.57
+    },
+    {
+      "name": "Parcel_1.003",
+      "asset": "Parcel_1",
+      "position_xyz_m": [
+        4.19,
+        -1.32,
+        0.81
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.6
+    },
+    {
+      "name": "Parcel_3.004",
+      "asset": "Parcel_3",
+      "position_xyz_m": [
+        3.87,
+        -0.59,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.1
+    },
+    {
+      "name": "Parcel_2.003",
+      "asset": "Parcel_2",
+      "position_xyz_m": [
+        5.24,
+        -0.44,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.76
+    },
+    {
+      "name": "Tea_Shelf",
+      "asset": "Tea_Shelf",
+      "position_xyz_m": [
+        6.53,
+        -2.66,
+        0.0
+      ],
+      "rotation_z_degrees": 90.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Coffee_Pot",
+      "asset": "Coffee_Pot",
+      "position_xyz_m": [
+        6.46,
+        -2.58,
+        0.97
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.66
+    },
+    {
+      "name": "Coffee_Cup.001",
+      "asset": "Coffee_Cup",
+      "position_xyz_m": [
+        6.36,
+        -2.95,
+        0.97
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.85
+    },
+    {
+      "name": "Plant_1.005",
+      "asset": "Plant_1",
+      "position_xyz_m": [
+        6.56,
+        -2.19,
+        0.98
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.67
+    },
+    {
+      "name": "Book_Stack.004",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        6.56,
+        -2.77,
+        0.49
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.72
+    },
+    {
+      "name": "Plant_3",
+      "asset": "Plant_3",
+      "position_xyz_m": [
+        6.57,
+        -4.24,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.85
+    },
+    {
+      "name": "Narrow_Bookcase.002",
+      "asset": "Narrow_Bookcase",
+      "position_xyz_m": [
+        -3.94,
+        -4.72,
+        0.0
+      ],
+      "rotation_z_degrees": 90.0,
+      "uniform_scale": 0.76
+    },
+    {
+      "name": "Mail_Stack_3.004",
+      "asset": "Mail_Stack_3",
+      "position_xyz_m": [
+        -3.98,
+        -4.71,
+        1.2
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.78
+    },
+    {
+      "name": "Parcel_2.004",
+      "asset": "Parcel_2",
+      "position_xyz_m": [
+        -4.94,
+        -4.54,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.35
+    },
+    {
+      "name": "Parcel_1.004",
+      "asset": "Parcel_1",
+      "position_xyz_m": [
+        -5.59,
+        -4.58,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.2
+    },
+    {
+      "name": "Plant_2.002",
+      "asset": "Plant_2",
+      "position_xyz_m": [
+        -2.98,
+        -4.62,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.74
+    },
+    {
+      "name": "Mail_Stack_1.005",
+      "asset": "Mail_Stack_1",
+      "position_xyz_m": [
+        -3.76,
+        -4.42,
+        0.7
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.63
+    },
+    {
+      "name": "Parcel_3.005",
+      "asset": "Parcel_3",
+      "position_xyz_m": [
+        -4.71,
+        -4.75,
+        0.51
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.93
+    },
+    {
+      "name": "Filing_Cabinet_Short.001",
+      "asset": "Filing_Cabinet_Short",
+      "position_xyz_m": [
+        2.72,
+        -4.48,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.15
+    },
+    {
+      "name": "Book_Stack.005",
+      "asset": "Book_Stack",
+      "position_xyz_m": [
+        2.72,
+        -4.5,
+        1.39
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.85
+    },
+    {
+      "name": "Plant_2.003",
+      "asset": "Plant_2",
+      "position_xyz_m": [
+        3.39,
+        -4.55,
+        0.0
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 0.87
+    },
+    {
+      "name": "Pendant_Lamp_Instance_1",
+      "asset": "Pendant_Lamp",
+      "position_xyz_m": [
+        -1.45,
+        2.98,
+        1.15
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Pendant_Lamp_Instance_2",
+      "asset": "Pendant_Lamp",
+      "position_xyz_m": [
+        2.42,
+        2.82,
+        1.15
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    },
+    {
+      "name": "Pendant_Lamp_Instance_3",
+      "asset": "Pendant_Lamp",
+      "position_xyz_m": [
+        5.58,
+        2.65,
+        1.15
+      ],
+      "rotation_z_degrees": 0.0,
+      "uniform_scale": 1.0
+    }
+  ]
+}

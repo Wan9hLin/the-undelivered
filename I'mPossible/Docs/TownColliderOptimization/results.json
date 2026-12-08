@@ -1,0 +1,261 @@
+{
+  "unityVersion": "6000.3.23f1",
+  "before": {
+    "total": 11820,
+    "enabled": 11819,
+    "effective": 8636,
+    "meshTriangleInstances": 277936,
+    "effectiveMeshTriangleInstances": 244968,
+    "effectiveTypes": {
+      "BoxCollider": 8070,
+      "MeshCollider": 566
+    }
+  },
+  "after": {
+    "total": 5179,
+    "enabled": 5179,
+    "effective": 2198,
+    "meshTriangleInstances": 73748,
+    "effectiveMeshTriangleInstances": 73748,
+    "effectiveTypes": {
+      "BoxCollider": 2020,
+      "MeshCollider": 178
+    }
+  },
+  "disableReasons": {
+    "facade-detail-supported-by-retained-wall": 3612,
+    "continuous-box-surface-merge": 1825,
+    "duplicate-planar-dirt-box-retain-mesh": 20,
+    "decorative-grass-no-gameplay-reference": 556,
+    "decorative-potted-leaf-retain-pot": 197
+  },
+  "scenes": [
+    {
+      "scene": "Assets/Scenes/CompactDistrict_dev.unity",
+      "beforeTotal": 11820,
+      "beforeEffective": 8636,
+      "afterTotal": 5179,
+      "afterEffective": 2198,
+      "originalMonoBehaviourReferencesPreserved": true,
+      "totalBeforeDisabledRemoval": 12073
+    },
+    {
+      "scene": "Assets/Scenes/FPS-dev.unity",
+      "beforeTotal": 11820,
+      "beforeEffective": 8636,
+      "afterTotal": 5179,
+      "afterEffective": 2198,
+      "originalMonoBehaviourReferencesPreserved": true,
+      "totalBeforeDisabledRemoval": 12073
+    },
+    {
+      "scene": "Assets/Scenes/TownArt3.unity",
+      "beforeTotal": 11820,
+      "beforeEffective": 8636,
+      "afterTotal": 5179,
+      "afterEffective": 2198,
+      "originalMonoBehaviourReferencesPreserved": true,
+      "totalBeforeDisabledRemoval": 12073
+    },
+    {
+      "scene": "Assets/Scenes/SeashoreArt 1.unity",
+      "beforeTotal": 12311,
+      "beforeEffective": 8692,
+      "afterTotal": 5605,
+      "afterEffective": 2491,
+      "originalMonoBehaviourReferencesPreserved": true,
+      "totalBeforeDisabledRemoval": 12564
+    }
+  ],
+  "placement": [
+    {
+      "scene": "Assets/Scenes/CompactDistrict_dev.unity",
+      "groups": 47,
+      "maxMatrixError": 3.898143e-06,
+      "activationMismatches": 0
+    },
+    {
+      "scene": "Assets/Scenes/FPS-dev.unity",
+      "groups": 47,
+      "maxMatrixError": 6.26208657e-06,
+      "activationMismatches": 0
+    },
+    {
+      "scene": "Assets/Scenes/TownArt3.unity",
+      "groups": 47,
+      "maxMatrixError": 3.898143e-06,
+      "activationMismatches": 0
+    },
+    {
+      "scene": "Assets/Scenes/SeashoreArt 1.unity",
+      "groups": 47,
+      "maxMatrixError": 3.162622e-06,
+      "activationMismatches": 0
+    }
+  ],
+  "runtimePerformanceStatus": "not measured; user verification pending",
+  "originalColliderIdentitiesPreserved": 4917,
+  "afterDisableOnly": {
+    "total": 12073,
+    "enabled": 5862,
+    "effective": 2679,
+    "meshTriangleInstances": 273976,
+    "effectiveMeshTriangleInstances": 241008,
+    "effectiveTypes": {
+      "BoxCollider": 2113,
+      "MeshCollider": 566
+    }
+  },
+  "removedDisabledComponents": 6211,
+  "removedDisabledTypes": {
+    "BoxCollider": 6210,
+    "MeshCollider": 1
+  },
+  "disabledComponentsRemaining": 0,
+  "originalColliderIdentitiesPreservedBeforeRemoval": 11820,
+  "latestUserInstruction": "Remove all building MeshColliders; user will assign BoxColliders.",
+  "removalVerification": {
+    "gameObjectsPreserved": 15028,
+    "enabledColliderIdentitiesAndPropertiesPreserved": 5862,
+    "sceneFilesUnchanged": true,
+    "runtimeTestsPerformed": false
+  },
+  "afterDisabledRemoval": {
+    "total": 5862,
+    "enabled": 5862,
+    "effective": 2679,
+    "meshTriangleInstances": 273900,
+    "effectiveMeshTriangleInstances": 241008,
+    "effectiveTypes": {
+      "BoxCollider": 2113,
+      "MeshCollider": 566
+    }
+  },
+  "beforeBuildingMeshRemoval": {
+    "total": 5769,
+    "enabled": 5769,
+    "effective": 2586,
+    "meshTriangleInstances": 273900,
+    "effectiveMeshTriangleInstances": 241008,
+    "effectiveTypes": {
+      "BoxCollider": 2020,
+      "MeshCollider": 566
+    }
+  },
+  "firstStageHistoricalMetrics": {
+    "fixedCandidateBefore": 6230,
+    "fixedCandidateAfter": 273,
+    "fixedCandidateReductionPercent": 95.6179775280899,
+    "wholeTownReductionPercent": 68.97869383974063,
+    "originalArtObjectsPreserved": 14726
+  },
+  "buildingMeshRemoval": {
+    "removedTotal": 670,
+    "perResource": {
+      "town": {
+        "removed": 590,
+        "beforeComponents": 5769,
+        "afterComponents": 5179,
+        "afterEffective": 2198,
+        "remainingMeshColliders": 178,
+        "boxCollidersPreserved": 5001,
+        "gameObjectsPreserved": 15028
+      },
+      "target": {
+        "removed": 15,
+        "beforeComponents": 335,
+        "afterComponents": 320,
+        "afterEffective": 302,
+        "remainingMeshColliders": 0,
+        "boxCollidersPreserved": 320,
+        "gameObjectsPreserved": 497
+      },
+      "sea": {
+        "removed": 65,
+        "beforeComponents": 5670,
+        "afterComponents": 5605,
+        "afterEffective": 2491,
+        "remainingMeshColliders": 179,
+        "boxCollidersPreserved": 5426,
+        "gameObjectsPreserved": 15636
+      }
+    },
+    "scenes": [
+      {
+        "scene": "Assets/Scenes/CompactDistrict_dev.unity",
+        "scopes": [
+          {
+            "name": "Buildings",
+            "mesh": 0,
+            "samples": []
+          },
+          {
+            "name": "TargetBuildings",
+            "mesh": 0,
+            "samples": []
+          }
+        ]
+      },
+      {
+        "scene": "Assets/Scenes/FPS-dev.unity",
+        "scopes": [
+          {
+            "name": "TargetBuildings",
+            "mesh": 0,
+            "samples": []
+          },
+          {
+            "name": "Buildings",
+            "mesh": 0,
+            "samples": []
+          }
+        ]
+      },
+      {
+        "scene": "Assets/Scenes/TownArt3.unity",
+        "scopes": [
+          {
+            "name": "Buildings",
+            "mesh": 0,
+            "samples": []
+          },
+          {
+            "name": "TargetBuildings",
+            "mesh": 0,
+            "samples": []
+          }
+        ]
+      },
+      {
+        "scene": "Assets/Scenes/SeashoreArt 1.unity",
+        "scopes": [
+          {
+            "name": "Buildings",
+            "mesh": 0,
+            "samples": []
+          },
+          {
+            "name": "TargetBuildings",
+            "mesh": 0,
+            "samples": []
+          }
+        ]
+      }
+    ],
+    "targetBuildingsAfter": {
+      "total": 320,
+      "enabled": 320,
+      "effective": 302,
+      "meshTriangleInstances": 0,
+      "effectiveMeshTriangleInstances": 0,
+      "effectiveTypes": {
+        "BoxCollider": 302
+      }
+    },
+    "userWillAssignBoxColliders": true,
+    "boxCollidersAutomaticallyAdded": 0,
+    "boxCollidersPreserved": true,
+    "allSceneScriptReferencesPreserved": true,
+    "runtimeCollisionCoverageValidated": false
+  }
+}

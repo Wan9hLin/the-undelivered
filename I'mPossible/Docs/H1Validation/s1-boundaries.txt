@@ -1,0 +1,12 @@
+PASS Front left drag moves left edge back
+PASS Front right drag moves right edge back
+PASS Back left drag moves left edge back
+PASS Back right drag moves right edge back
+PASS 20s with 0 extra letters waits for active drag
+PASS Drag release safely enters time card with 0 extras
+PASS 20s with 1 extra letters waits for active drag
+PASS Drag release safely enters time card with 1 extras
+PASS 20s with 2 extra letters waits for active drag
+PASS Drag release safely enters time card with 2 extras
+PASS Completion listener restarting cannot advance old tutorial
+COMPLETE S01 boundary supplement

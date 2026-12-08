@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b3924d2ca3dfe24f9086cf32df89cab, type: 3}
+  m_Name: V03Storyboard
+  m_EditorClassIdentifier: Assembly-CSharp::ImPossible.PostOffice.H3.PostOfficeStoryboardTimeline
+  sequenceId: V03
+  frames:
+  - start: 0
+    end: 2
+    image: {fileID: 2800000, guid: 743910808970ecb409fa51754b7a9d77, type: 3}
+    aspectRatio: 1.7768332
+  - start: 2
+    end: 6
+    image: {fileID: 2800000, guid: 58966899639d11741b164dc9c351eda4, type: 3}
+    aspectRatio: 1.7768332
+  - start: 6
+    end: 10
+    image: {fileID: 2800000, guid: a3627f11d3cbbbb4bacd44a110da07b4, type: 3}
+    aspectRatio: 1.7768332
+  - start: 10
+    end: 15
+    image: {fileID: 2800000, guid: ef88296b6a339874ba553bb2260a86a5, type: 3}
+    aspectRatio: 1.7768332
+  - start: 15
+    end: 20
+    image: {fileID: 2800000, guid: 88519aa761b083742a130cb3cd056ce9, type: 3}
+    aspectRatio: 1.7768332

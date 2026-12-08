@@ -1,0 +1,51 @@
+{
+  "source": "Saved PostOffice scene; static serialized-reference and capsule/box geometry inspection. No Play Mode or Unity tests.",
+  "requiredReferenceCount": 25,
+  "missingReferences": [],
+  "entryMode": "ContinuousChapterOne",
+  "seat": [
+    -1.37,
+    1.854,
+    4.106
+  ],
+  "stand": [
+    -2.25,
+    0.045,
+    3.8
+  ],
+  "doorDistanceFromSeat": 9.676260486365587,
+  "walkColliderCount": 34,
+  "standObstructions": [],
+  "sampledRoute": [
+    [
+      -2.25,
+      0.045,
+      3.8
+    ],
+    [
+      -4.75,
+      0.045,
+      3.8
+    ],
+    [
+      -5.25,
+      0.045,
+      2
+    ],
+    [
+      -5.25,
+      0.045,
+      -3.3
+    ]
+  ],
+  "routeSampleSpacingMeters": 0.03,
+  "routeObstructions": [],
+  "cameraCount": 1,
+  "audioListenerCount": 1,
+  "standingPlayerInitiallyEnabled": "0",
+  "bodyInitiallyEnabled": "0",
+  "protectedFilesChanged": [
+    "Assets/Scenes/PostOffice.unity"
+  ],
+  "runtimeVerified": false
+}
