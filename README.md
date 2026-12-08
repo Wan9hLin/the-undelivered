@@ -1,40 +1,37 @@
 # The Undelivered
 
-《The Undelivered》是 Carnegie Mellon University Entertainment Technology Center 的 2026 年秋季团队项目，Unity 工程代号为 **I'mPossible**。玩家扮演邮局职员 Bodhi，接手 Emilia 未完成的投递，在三章故事中检查、分拣并送出信件，最后由码头选择决定回到邮局看到的尾声。
+*The Undelivered* is a first-person narrative game made by a five-person team at Carnegie Mellon University's Entertainment Technology Center in Fall 2026. You play as postal clerk Bodhi, who takes up Emilia's unfinished deliveries. The story leads from the post office through a neighborhood to a ferry terminal, where your choice determines which epilogue plays back at the post office. [Project website](https://projects.etc.cmu.edu/im-possible/)
 
-![从实机盖章和自动入篮接入场内演出](media/post-office-gameplay.gif)
+![Bodhi stamps and sorts a letter before the game transitions into an in-engine cinematic](media/post-office-gameplay.gif)
 
-## 在另一台电脑运行
+## Key Technologies
 
-1. 安装 Git、[Git LFS](https://git-lfs.com/) 和 [Unity Hub](https://unity.com/download)。在 Hub 中安装 **Unity 6000.3.23f1**。下载需要登录有权访问本私有仓库的 GitHub 账号。
-2. 检出工程并下载大文件。GitHub Desktop 也可用于 Clone。
+- **Unity 6.3, C#, and URP** power first-person navigation, mail inspection, and stamp-and-sort gameplay.
+- **Unity Timeline and VideoPlayer** connect playable sequences, in-engine cinematics, and prerecorded cutscenes.
+- **Shared session state** carries delivery progress and the final choice across scene loads so the post office can play the matching epilogue.
+- **Unity Audio Mixer and TextMesh Pro** support dialogue, sound cues, and localized interface text. [Engineering notes](docs/engineering-notes.md)
 
-   ```powershell
-   git lfs install
-   git clone --no-checkout https://github.com/Wan9hLin/the-undelivered-portfolio.git
-   cd the-undelivered-portfolio
-   git checkout main
-   git lfs pull
-   ```
+## Run Locally
 
-3. 在 Unity Hub 选择 **Add project from disk**，添加仓库内的 **`I'mPossible`** 文件夹。首次导入需要联网解析 Packages 并生成 `Library/` 缓存。
-4. 打开 [PostOffice.unity](I'mPossible/Assets/Scenes/PostOffice.unity)，进入 Play Mode 后点击游戏开始界面的 **Play**。
-5. 如果需要 Windows 可执行文件，在 **File → Build Profiles** 选择 Windows x64，检查正式场景列表后执行 **Build And Run**。正式顺序是 `PostOffice → Ch2_Dev_withNPCs → Ch3_Dev_withNPCs`，尾声重新加载 `PostOffice`。 [EditorBuildSettings.asset](I'mPossible/ProjectSettings/EditorBuildSettings.asset)
+Install Git, Git LFS, and Unity Hub. Use Unity Hub to install **Unity 6000.3.23f1**, then sign in to GitHub with an account that can access this repository.
 
-工程包含约 4 GiB 的原始资源，首次下载和导入需要时间及额外磁盘空间。若 GitHub 下载的 ZIP 中大文件只有指针，请使用上面的 Git LFS 检出命令。 [Git LFS 说明](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage)
+```bash
+git lfs install
+git clone --no-checkout https://github.com/Wan9hLin/the-undelivered.git
+cd the-undelivered
+git checkout main
+git lfs pull
+```
 
-## 技术资料
+1. In Unity Hub, choose **Add project from disk** and select the `I'mPossible` folder inside the clone. The first import needs internet access to resolve packages.
+2. Open `Assets/Scenes/PostOffice.unity`, enter Play Mode, and click **Play** on the game's start screen.
 
-| 查找内容 | 入口 |
-| --- | --- |
-| 完整 Unity 工程 | [Assets](I'mPossible/Assets/)、[Packages](I'mPossible/Packages/)、[ProjectSettings](I'mPossible/ProjectSettings/) |
-| 邮局、街区、码头与双结局源码入口 | [技术索引](docs/engineering-notes.md) |
-| OpenSpec、项目技能和测试 | [开发工作流](docs/development-workflow.md) |
-| 设计、范围与历史 | [游戏设计](docs/ImPossible_TheUndelivered_GameDesign_ZH.md)、[开发计划](docs/ImPossible_TheUndelivered_DevPlan_Simple.md)、[主规格](I'mPossible/openspec/specs/)、[变更及归档](I'mPossible/openspec/changes/) |
-| 分工与个人项目记录 | [Henry 项目总结](I'mPossible/Docs/Henry_TheUndelivered_FinalSummary.md)、[旧作品集代码摘选](samples/) |
+For a standalone Windows build, open **File > Build Profiles**, select **Windows x64**, and choose **Build And Run**.
 
-让 AI 帮你解释游戏技术时，在 Codex 或其他编辑器中打开**整个仓库根目录**。根目录的 [AGENTS.md](AGENTS.md) 指向正式场景、关键脚本、规格与设计文档。
+## Team
 
-## 团队
-
-Henry Wang 负责邮局玩法与系统整合。Kexiang Shuai 负责街区、投递及码头。Felix Choi 负责叙事、UI/UX 和场内演出。Ivy Hu 负责美术与环境。Zhimiao Sun 负责制作、音效与视频。 [项目官网](https://projects.etc.cmu.edu/im-possible/) · [CMU ETC 项目页](https://etc.cmu.edu/our-work/projects/finder/impossible)
+- **Henry Wang** — Post office gameplay and systems integration
+- **Kexiang Shuai** — Neighborhood gameplay, delivery quests, and ferry chapter
+- **Felix Choi** — Narrative, UI/UX, and in-engine cinematics
+- **Ivy Hu** — Art and environments
+- **Zhimiao Sun** — Production, sound, and video
